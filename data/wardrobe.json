@@ -1,0 +1,1646 @@
+{
+  "version": "v6-forge-wardrobe-55",
+  "title": "積木鍛造屋・忍者更衣室 55 件裝備與隨身配件",
+  "basePath": "/workspace/spinjitzu-lego-assets/v6-forge-wardrobe/",
+  "iconFormat": "PNG RGBA 256x256 transparent, content normalized to max 232px, centered",
+  "coordinateSpace": "512x512 hero sprite frame pixels (frames-20/individual/hero-*-idle-0.png), origin top-left. overlayAnchor is hero-relative: the 256x256 icon CENTER is placed at slots[].anchorReference (alignTo) + (dx, dy) of the CURRENT hero and frame; scale is relative to the 256px icon. x,y give the same center resolved on hero-fire idle-0 for convenience.",
+  "currency": "coins",
+  "rarity": {
+    "common": {
+      "label": "普通",
+      "borderColor": "#B0BEC5"
+    },
+    "rare": {
+      "label": "稀有",
+      "borderColor": "#42A5F5"
+    },
+    "epic": {
+      "label": "史詩",
+      "borderColor": "#AB47BC"
+    },
+    "legendary": {
+      "label": "傳說",
+      "borderColor": "#FFB300"
+    }
+  },
+  "slots": [
+    {
+      "id": "weapon",
+      "label": "武器庫",
+      "emoji": "⚔️",
+      "count": 12,
+      "equipable": true,
+      "consumable": false,
+      "layer": "above_hero",
+      "defaultAnchor": {
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero"
+      },
+      "follow": "weaponAuraAnchor（沿用 v5-gear manifest 各角色逐幀 weaponAura 座標；圖示中心對齊手持武器中心）",
+      "note": "裝備後取代角色預設武器外觀；v5 的 Lv2/Lv3 武器光暈仍可疊在武器上",
+      "anchorReference": "weaponAuraAnchor（v5-gear 逐幀）"
+    },
+    {
+      "id": "headgear",
+      "label": "頭飾與面罩",
+      "emoji": "🎀",
+      "count": 10,
+      "equipable": true,
+      "consumable": false,
+      "layer": "above_hero",
+      "defaultAnchor": {
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": 6,
+        "scale": 0.5,
+        "zIndex": 40,
+        "layer": "above_hero"
+      },
+      "follow": "頭部：idle0 頭頂中心；逐幀 = 基準 + v5-gear headDelta",
+      "note": "hd-01~03 頭帶為飄帶，改用 behind_hero 圖層並對齊 v5-gear headbandAnchor（見各 item overlayAnchor）",
+      "anchorReference": "headTopCenter = (headbandAnchor.x + 48, 角色 idle 外框頂端 y)；逐幀加 headDelta"
+    },
+    {
+      "id": "back",
+      "label": "披風與背飾",
+      "emoji": "🧣",
+      "count": 10,
+      "equipable": true,
+      "consumable": false,
+      "layer": "behind_hero",
+      "defaultAnchor": {
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero"
+      },
+      "follow": "身體：逐幀 = 基準 + v5-gear headDelta（身體位移與頭部相近）",
+      "note": "披風／翅膀／背包畫在角色後面，角色面向右，背飾偏左",
+      "anchorReference": "bodyCenter = (headbandAnchor.x + 40, headbandAnchor.y + 110)；逐幀加 headDelta"
+    },
+    {
+      "id": "aura",
+      "label": "元素光環與腳底特效",
+      "emoji": "✨",
+      "count": 8,
+      "equipable": true,
+      "consumable": false,
+      "layer": "behind_hero",
+      "defaultAnchor": {
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero"
+      },
+      "follow": "腳底：固定在地面位置（不跟 headDelta），角色閃避時跟隨角色 x 位移",
+      "note": "腳底橢圓光環，建議 blendMode source-over，透明度 0.9",
+      "anchorReference": "feetCenter = (角色外框水平中心, 外框底端 y - 8)，固定於地面"
+    },
+    {
+      "id": "companion",
+      "label": "隨身小夥伴／肩上配件",
+      "emoji": "🐉",
+      "count": 8,
+      "equipable": true,
+      "consumable": false,
+      "layer": "above_hero",
+      "defaultAnchor": {
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero"
+      },
+      "follow": "左肩後方漂浮：逐幀 = 基準 + v5-gear headDelta",
+      "note": "建議加上下浮動動畫 bobPx 4、periodSec 1.8",
+      "anchorReference": "leftShoulder = (itemCharmAnchors[0].x - 10, itemCharmAnchors[0].y + 10)；逐幀加 headDelta"
+    },
+    {
+      "id": "consumable",
+      "label": "戰鬥隨身道具",
+      "emoji": "🎒",
+      "count": 7,
+      "equipable": false,
+      "consumable": true,
+      "layer": null,
+      "defaultAnchor": null,
+      "follow": null,
+      "note": "不穿戴；放在戰鬥道具欄，可用金幣重複購買補充，建議每種上限 9 個",
+      "anchorReference": null
+    }
+  ],
+  "items": [
+    {
+      "id": "wpn-01-fire-katana",
+      "name": "火龍赤焰刀",
+      "slot": "weapon",
+      "rarity": "common",
+      "priceCoins": 60,
+      "kidDescription": "火龍造型的紅色火焰刀，揮下去超有氣勢！",
+      "statEffect": {
+        "type": "attackDamageBonus",
+        "value": 1
+      },
+      "icon": "icons/wpn-01-fire-katana.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-02-lightning-nunchaku",
+      "name": "閃電雙節棍",
+      "slot": "weapon",
+      "rarity": "common",
+      "priceCoins": 80,
+      "kidDescription": "藍色閃電雙節棍，轉起來咻咻咻！",
+      "statEffect": {
+        "type": "attackSpeedBonusPct",
+        "value": 5
+      },
+      "icon": "icons/wpn-02-lightning-nunchaku.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-03-ice-shuriken",
+      "name": "寒冰雙手裡劍",
+      "slot": "weapon",
+      "rarity": "common",
+      "priceCoins": 80,
+      "kidDescription": "兩顆冰冰亮亮的手裡劍，丟出去會閃閃發光。",
+      "statEffect": {
+        "type": "projectileSlowPct",
+        "value": 5
+      },
+      "icon": "icons/wpn-03-ice-shuriken.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-04-earth-scythe",
+      "name": "岩神大地鐮",
+      "slot": "weapon",
+      "rarity": "rare",
+      "priceCoins": 100,
+      "kidDescription": "大地岩石做的大鐮刀，又穩又有力量。",
+      "statEffect": {
+        "type": "shieldWindowMs",
+        "value": 80
+      },
+      "icon": "icons/wpn-04-earth-scythe.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-05-jade-sword",
+      "name": "翡翠旋風劍",
+      "slot": "weapon",
+      "rarity": "rare",
+      "priceCoins": 120,
+      "kidDescription": "翠綠色的旋風寶劍，轉圈攻擊更帥氣。",
+      "statEffect": {
+        "type": "spinjitzuDurationBonusPct",
+        "value": 8
+      },
+      "icon": "icons/wpn-05-jade-sword.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-06-bamboo-staff",
+      "name": "吳大師竹韻長杖",
+      "slot": "weapon",
+      "rarity": "rare",
+      "priceCoins": 120,
+      "kidDescription": "吳大師的竹杖，拿著它答題更有智慧。",
+      "statEffect": {
+        "type": "hintCooldownReducePct",
+        "value": 10
+      },
+      "icon": "icons/wpn-06-bamboo-staff.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.56,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-07-pirate-glove",
+      "name": "海賊巨力拳套",
+      "slot": "weapon",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "海賊船長的紅色巨力拳套，一拳伸長打出去！（沒有火焰）",
+      "statEffect": {
+        "type": "attackRangeBonusPct",
+        "value": 10
+      },
+      "icon": "icons/wpn-07-pirate-glove.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-08-leaf-kunai",
+      "name": "木葉雙刃苦無",
+      "slot": "weapon",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "木葉忍者的雙刃苦無，忍者必備的帥氣武器。",
+      "statEffect": {
+        "type": "attackSpeedBonusPct",
+        "value": 8
+      },
+      "icon": "icons/wpn-08-leaf-kunai.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-09-thunder-spear",
+      "name": "雷神電光長槍",
+      "slot": "weapon",
+      "rarity": "epic",
+      "priceCoins": 220,
+      "kidDescription": "雷神的電光長槍，刺出去會閃出小閃電。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 10
+      },
+      "icon": "icons/wpn-09-thunder-spear.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.56,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-10-starlight-blades",
+      "name": "星辰夜影雙刃",
+      "slot": "weapon",
+      "rarity": "epic",
+      "priceCoins": 250,
+      "kidDescription": "夜晚星光打造的雙刃，揮動時星星跟著飛。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 10
+      },
+      "icon": "icons/wpn-10-starlight-blades.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-11-dragon-halberd",
+      "name": "赤金龍神戟",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "priceCoins": 350,
+      "kidDescription": "紅金龍神大戟，傳說中龍的力量都在這裡。",
+      "statEffect": {
+        "type": "attackDamageBonus",
+        "value": 2
+      },
+      "icon": "icons/wpn-11-dragon-halberd.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "wpn-12-spinjitzu-blade",
+      "name": "傳說旋風神劍",
+      "slot": "weapon",
+      "rarity": "legendary",
+      "priceCoins": 500,
+      "kidDescription": "傳說中的旋風神劍，金色旋風圍繞，最強的一把！",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 20
+      },
+      "icon": "icons/wpn-12-spinjitzu-blade.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 384,
+        "y": 311,
+        "scale": 0.5,
+        "zIndex": 30,
+        "layer": "above_hero",
+        "alignTo": "weaponAuraAnchor",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-01-green-headband",
+      "name": "初學綠頭帶",
+      "slot": "headgear",
+      "rarity": "common",
+      "priceCoins": 30,
+      "kidDescription": "剛加入道場的綠色頭帶，飄呀飄的。",
+      "statEffect": {
+        "type": "cosmetic"
+      },
+      "icon": "icons/hd-01-green-headband.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 174,
+        "y": 250,
+        "scale": 0.5,
+        "zIndex": 8,
+        "layer": "behind_hero",
+        "alignTo": "headbandAnchor",
+        "dx": -40,
+        "dy": 6
+      },
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-gear/gear-headband-green.png"
+    },
+    {
+      "id": "hd-02-flame-headband",
+      "name": "赤焰紅頭帶",
+      "slot": "headgear",
+      "rarity": "rare",
+      "priceCoins": 70,
+      "kidDescription": "紅色火焰頭帶，看起來就像真正的火忍者。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 5
+      },
+      "icon": "icons/hd-02-flame-headband.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 174,
+        "y": 250,
+        "scale": 0.5,
+        "zIndex": 8,
+        "layer": "behind_hero",
+        "alignTo": "headbandAnchor",
+        "dx": -40,
+        "dy": 6
+      },
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-gear/gear-headband-flame.png"
+    },
+    {
+      "id": "hd-03-gold-headband",
+      "name": "傳說金頭帶",
+      "slot": "headgear",
+      "rarity": "epic",
+      "priceCoins": 180,
+      "kidDescription": "金色大師頭帶，只有很厲害的忍者才戴。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 8
+      },
+      "icon": "icons/hd-03-gold-headband.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 174,
+        "y": 250,
+        "scale": 0.5,
+        "zIndex": 8,
+        "layer": "behind_hero",
+        "alignTo": "headbandAnchor",
+        "dx": -40,
+        "dy": 6
+      },
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-gear/gear-headband-gold.png"
+    },
+    {
+      "id": "hd-04-bamboo-hat",
+      "name": "吳大師竹斗笠",
+      "slot": "headgear",
+      "rarity": "common",
+      "priceCoins": 90,
+      "kidDescription": "吳大師的竹斗笠，戴上變得聰明又有耐心。",
+      "statEffect": {
+        "type": "hintCooldownReducePct",
+        "value": 5
+      },
+      "icon": "icons/hd-04-bamboo-hat.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 262,
+        "y": 197,
+        "scale": 0.56,
+        "zIndex": 40,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": 4
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-05-straw-hat",
+      "name": "草帽船長帽",
+      "slot": "headgear",
+      "rarity": "rare",
+      "priceCoins": 140,
+      "kidDescription": "海賊船長的黃色草帽，冒險就要戴它！",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 5
+      },
+      "icon": "icons/hd-05-straw-hat.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 262,
+        "y": 195,
+        "scale": 0.58,
+        "zIndex": 40,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": 2
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-06-leaf-protector",
+      "name": "木葉金屬護額",
+      "slot": "headgear",
+      "rarity": "rare",
+      "priceCoins": 140,
+      "kidDescription": "木葉忍者的金屬護額，綁在頭上超帥氣。",
+      "statEffect": {
+        "type": "shieldWindowMs",
+        "value": 60
+      },
+      "icon": "icons/hd-06-leaf-protector.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 264,
+        "y": 227,
+        "scale": 0.44,
+        "zIndex": 41,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 2,
+        "dy": 34
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-07-shadow-mask",
+      "name": "夜忍月牙面罩",
+      "slot": "headgear",
+      "rarity": "rare",
+      "priceCoins": 160,
+      "kidDescription": "黑色夜忍面罩，上面有銀色月牙。",
+      "statEffect": {
+        "type": "dodgeCooldownReducePct",
+        "value": 8
+      },
+      "icon": "icons/hd-07-shadow-mask.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 274,
+        "y": 284,
+        "scale": 0.36,
+        "zIndex": 41,
+        "layer": "above_hero",
+        "alignTo": "faceCenter",
+        "dx": 0,
+        "dy": 4
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-08-pirate-bandana",
+      "name": "海賊眼罩頭巾",
+      "slot": "headgear",
+      "rarity": "rare",
+      "priceCoins": 160,
+      "kidDescription": "海賊的黑色頭巾加眼罩，像在海上尋寶。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 6
+      },
+      "icon": "icons/hd-08-pirate-bandana.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 262,
+        "y": 215,
+        "scale": 0.5,
+        "zIndex": 40,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": 22
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-09-ice-crown",
+      "name": "寒冰水晶皇冠",
+      "slot": "headgear",
+      "rarity": "epic",
+      "priceCoins": 280,
+      "kidDescription": "冰晶做成的皇冠，亮晶晶像冰雪王國。",
+      "statEffect": {
+        "type": "projectileSlowPct",
+        "value": 8
+      },
+      "icon": "icons/hd-09-ice-crown.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 262,
+        "y": 187,
+        "scale": 0.46,
+        "zIndex": 40,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "hd-10-dragon-helm",
+      "name": "黃金龍角戰盔",
+      "slot": "headgear",
+      "rarity": "legendary",
+      "priceCoins": 420,
+      "kidDescription": "有兩支龍角的黃金戰盔，龍騎士登場！",
+      "statEffect": {
+        "type": "shieldWindowMs",
+        "value": 120
+      },
+      "icon": "icons/hd-10-dragon-helm.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 262,
+        "y": 237,
+        "scale": 0.5,
+        "zIndex": 41,
+        "layer": "above_hero",
+        "alignTo": "headTopCenter",
+        "dx": 0,
+        "dy": 44
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-01-red-cape",
+      "name": "赤焰忍者披風",
+      "slot": "back",
+      "rarity": "common",
+      "priceCoins": 50,
+      "kidDescription": "紅色火焰邊的忍者披風，跑步時會飛起來。",
+      "statEffect": {
+        "type": "cosmetic"
+      },
+      "icon": "icons/bk-01-red-cape.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 220,
+        "y": 348,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-02-scroll-pack",
+      "name": "迷你忍術卷軸包",
+      "slot": "back",
+      "rarity": "common",
+      "priceCoins": 70,
+      "kidDescription": "背著兩個小卷軸的背包，裝滿忍術秘密。",
+      "statEffect": {
+        "type": "reviewChestBonusPct",
+        "value": 5
+      },
+      "icon": "icons/bk-02-scroll-pack.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 210,
+        "y": 354,
+        "scale": 0.5,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -44,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-03-dual-scabbard",
+      "name": "木葉雙刀背鞘",
+      "slot": "back",
+      "rarity": "rare",
+      "priceCoins": 100,
+      "kidDescription": "背上交叉的兩把刀鞘，木葉忍者的帥氣背影。",
+      "statEffect": {
+        "type": "attackSpeedBonusPct",
+        "value": 5
+      },
+      "icon": "icons/bk-03-dual-scabbard.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 224,
+        "y": 344,
+        "scale": 0.6,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -30,
+        "dy": -10
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-04-bamboo-cloak",
+      "name": "竹林智者鬥篷",
+      "slot": "back",
+      "rarity": "rare",
+      "priceCoins": 110,
+      "kidDescription": "竹葉花紋的綠色鬥篷，像竹林裡的智者。",
+      "statEffect": {
+        "type": "hintCooldownReducePct",
+        "value": 8
+      },
+      "icon": "icons/bk-04-bamboo-cloak.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 220,
+        "y": 348,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-05-ice-cape",
+      "name": "寒冰水晶披風",
+      "slot": "back",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "透明冰晶披風，閃著藍藍的光。",
+      "statEffect": {
+        "type": "projectileSlowPct",
+        "value": 6
+      },
+      "icon": "icons/bk-05-ice-cape.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 220,
+        "y": 348,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-06-pirate-coat",
+      "name": "海賊船長大衣",
+      "slot": "back",
+      "rarity": "epic",
+      "priceCoins": 180,
+      "kidDescription": "紅色金邊的船長長大衣，海賊王的氣勢！",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 8
+      },
+      "icon": "icons/bk-06-pirate-coat.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 220,
+        "y": 348,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-07-star-cloak",
+      "name": "星辰夜影披風",
+      "slot": "back",
+      "rarity": "epic",
+      "priceCoins": 200,
+      "kidDescription": "深紫色披風上有好多黃色星星。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 8
+      },
+      "icon": "icons/bk-07-star-cloak.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 220,
+        "y": 348,
+        "scale": 0.66,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -34,
+        "dy": -6
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-08-lightning-wings",
+      "name": "閃電能量光翼",
+      "slot": "back",
+      "rarity": "epic",
+      "priceCoins": 260,
+      "kidDescription": "藍色閃電做成的光翼，好像要飛起來。",
+      "statEffect": {
+        "type": "dodgeCooldownReducePct",
+        "value": 10
+      },
+      "icon": "icons/bk-08-lightning-wings.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 214,
+        "y": 334,
+        "scale": 0.78,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -40,
+        "dy": -20
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-09-brick-jetpack",
+      "name": "積木火箭噴射背包",
+      "slot": "back",
+      "rarity": "legendary",
+      "priceCoins": 320,
+      "kidDescription": "積木火箭背包，噴火咻一下飛上天！",
+      "statEffect": {
+        "type": "jumpHeightBonusPct",
+        "value": 10
+      },
+      "icon": "icons/bk-09-brick-jetpack.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 204,
+        "y": 344,
+        "scale": 0.55,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -50,
+        "dy": -10
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "bk-10-golden-dragon-wings",
+      "name": "黃金龍神雙翼",
+      "slot": "back",
+      "rarity": "legendary",
+      "priceCoins": 480,
+      "kidDescription": "金色龍神翅膀，傳說忍者的最高榮耀。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 15
+      },
+      "icon": "icons/bk-10-golden-dragon-wings.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 210,
+        "y": 330,
+        "scale": 0.84,
+        "zIndex": 10,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": -44,
+        "dy": -24
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-01-fire-ring",
+      "name": "烈焰腳印光環",
+      "slot": "aura",
+      "rarity": "common",
+      "priceCoins": 80,
+      "kidDescription": "腳下出現一圈火焰和小火腳印。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 4
+      },
+      "icon": "icons/au-01-fire-ring.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-02-lightning-arc",
+      "name": "閃電電弧氣場",
+      "slot": "aura",
+      "rarity": "rare",
+      "priceCoins": 100,
+      "kidDescription": "腳邊有藍色閃電一直啪滋啪滋。",
+      "statEffect": {
+        "type": "attackSpeedBonusPct",
+        "value": 4
+      },
+      "icon": "icons/au-02-lightning-arc.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-03-ice-snowflakes",
+      "name": "寒冰雪花光環",
+      "slot": "aura",
+      "rarity": "rare",
+      "priceCoins": 100,
+      "kidDescription": "腳下的冰圈飄著白白的雪花。",
+      "statEffect": {
+        "type": "projectileSlowPct",
+        "value": 4
+      },
+      "icon": "icons/au-03-ice-snowflakes.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-04-earth-runes",
+      "name": "大地岩陣光環",
+      "slot": "aura",
+      "rarity": "rare",
+      "priceCoins": 100,
+      "kidDescription": "石頭圈上有發光的大地符文。",
+      "statEffect": {
+        "type": "shieldWindowMs",
+        "value": 50
+      },
+      "icon": "icons/au-04-earth-runes.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-05-emerald-whirl",
+      "name": "翠綠旋風氣流",
+      "slot": "aura",
+      "rarity": "epic",
+      "priceCoins": 160,
+      "kidDescription": "綠色小旋風繞著腳轉呀轉。",
+      "statEffect": {
+        "type": "spinjitzuDurationBonusPct",
+        "value": 8
+      },
+      "icon": "icons/au-05-emerald-whirl.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 254,
+        "y": 414,
+        "scale": 0.95,
+        "zIndex": 6,
+        "layer": "behind_hero",
+        "alignTo": "bodyCenter",
+        "dx": 0,
+        "dy": 60
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-06-sakura-petals",
+      "name": "木葉櫻花飄落氣場",
+      "slot": "aura",
+      "rarity": "epic",
+      "priceCoins": 180,
+      "kidDescription": "粉紅色櫻花花瓣在身邊飄落。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 6
+      },
+      "icon": "icons/au-06-sakura-petals.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-07-starlight-dust",
+      "name": "星辰銀河星塵",
+      "slot": "aura",
+      "rarity": "epic",
+      "priceCoins": 240,
+      "kidDescription": "腳下出現閃亮的小銀河和星星。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 8
+      },
+      "icon": "icons/au-07-starlight-dust.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "au-08-golden-dragon-halo",
+      "name": "黃金龍神聖光",
+      "slot": "aura",
+      "rarity": "legendary",
+      "priceCoins": 400,
+      "kidDescription": "金色光環和金龍繞著你，神聖又帥氣。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 12
+      },
+      "icon": "icons/au-08-golden-dragon-halo.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 314,
+        "y": 473,
+        "scale": 0.85,
+        "zIndex": 5,
+        "layer": "behind_hero",
+        "alignTo": "feetCenter",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-01-mini-fire-dragon",
+      "name": "迷你火龍寶寶",
+      "slot": "companion",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "紅色小火龍寶寶，會停在肩膀旁邊陪你。",
+      "statEffect": {
+        "type": "ultChargeBonus",
+        "value": 5
+      },
+      "icon": "icons/cp-01-mini-fire-dragon.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-02-mini-lightning-dragon",
+      "name": "迷你雷龍寶寶",
+      "slot": "companion",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "藍色小雷龍寶寶，身上有黃色閃電。",
+      "statEffect": {
+        "type": "attackSpeedBonusPct",
+        "value": 4
+      },
+      "icon": "icons/cp-02-mini-lightning-dragon.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-03-mini-ice-dragon",
+      "name": "迷你冰龍寶寶",
+      "slot": "companion",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "淺藍色小冰龍寶寶，冰冰涼涼的。",
+      "statEffect": {
+        "type": "projectileSlowPct",
+        "value": 4
+      },
+      "icon": "icons/cp-03-mini-ice-dragon.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-04-mini-earth-dragon",
+      "name": "迷你岩龍寶寶",
+      "slot": "companion",
+      "rarity": "rare",
+      "priceCoins": 150,
+      "kidDescription": "咖啡色小岩龍寶寶，很穩重可靠。",
+      "statEffect": {
+        "type": "shieldWindowMs",
+        "value": 50
+      },
+      "icon": "icons/cp-04-mini-earth-dragon.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-05-mini-energy-dragon",
+      "name": "迷你翠綠小龍",
+      "slot": "companion",
+      "rarity": "epic",
+      "priceCoins": 220,
+      "kidDescription": "翠綠色小龍，旋風能量滿滿。",
+      "statEffect": {
+        "type": "spinjitzuDurationBonusPct",
+        "value": 6
+      },
+      "icon": "icons/cp-05-mini-energy-dragon.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-06-shiba-ninja",
+      "name": "樂高忍犬小柴",
+      "slot": "companion",
+      "rarity": "epic",
+      "priceCoins": 200,
+      "kidDescription": "戴紅色忍者頭帶的小柴犬，最忠誠的夥伴。",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 6
+      },
+      "icon": "icons/cp-06-shiba-ninja.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-07-wise-owl",
+      "name": "積木貓頭鷹智者",
+      "slot": "companion",
+      "rarity": "epic",
+      "priceCoins": 200,
+      "kidDescription": "聰明的貓頭鷹，會提醒你複習錯題。",
+      "statEffect": {
+        "type": "hintCooldownReducePct",
+        "value": 10
+      },
+      "icon": "icons/cp-07-wise-owl.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cp-08-golden-parrot",
+      "name": "海賊黃金鸚鵡",
+      "slot": "companion",
+      "rarity": "legendary",
+      "priceCoins": 260,
+      "kidDescription": "金黃色的海賊鸚鵡，找到寶物會大叫！",
+      "statEffect": {
+        "type": "coinBonusPct",
+        "value": 12
+      },
+      "icon": "icons/cp-08-golden-parrot.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": {
+        "x": 140,
+        "y": 178,
+        "scale": 0.34,
+        "zIndex": 35,
+        "layer": "above_hero",
+        "alignTo": "leftShoulder",
+        "dx": 0,
+        "dy": 0
+      },
+      "source": "generated v6 3x3 grid"
+    },
+    {
+      "id": "cs-01-hourglass",
+      "name": "時光沙漏",
+      "slot": "consumable",
+      "rarity": "common",
+      "priceCoins": 30,
+      "kidDescription": "讓飛過來的火球停住 2 秒，慢慢閃躲！",
+      "statEffect": {
+        "type": "consumable",
+        "action": "freezeProjectiles",
+        "durationSec": 2
+      },
+      "icon": "icons/cs-01-hourglass.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-items/item-hourglass.png",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-02-bento",
+      "name": "愛心便當",
+      "slot": "consumable",
+      "rarity": "common",
+      "priceCoins": 30,
+      "kidDescription": "吃一個愛心便當，補回 1 顆愛心。",
+      "statEffect": {
+        "type": "consumable",
+        "action": "healHeart",
+        "value": 1
+      },
+      "icon": "icons/cs-02-bento.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-items/item-bento.png",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-03-magnifier",
+      "name": "吳大師放大鏡",
+      "slot": "consumable",
+      "rarity": "common",
+      "priceCoins": 40,
+      "kidDescription": "答題時放大關鍵字並顯示注音。",
+      "statEffect": {
+        "type": "consumable",
+        "action": "magnifyQuestionWithZhuyin"
+      },
+      "icon": "icons/cs-03-magnifier.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-items/item-magnifier.png",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-04-substitute-log",
+      "name": "忍者替身木",
+      "slot": "consumable",
+      "rarity": "rare",
+      "priceCoins": 50,
+      "kidDescription": "被打中時自動變出替身木，這一次不會受傷。",
+      "statEffect": {
+        "type": "consumable",
+        "action": "autoSubstituteNoDamage",
+        "usesPerBattle": 1
+      },
+      "icon": "icons/cs-04-substitute-log.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "reused: /workspace/spinjitzu-lego-assets/v5-items/item-substitute-log.png",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-05-double-coin-charm",
+      "name": "雙倍金幣護符",
+      "slot": "consumable",
+      "rarity": "rare",
+      "priceCoins": 60,
+      "kidDescription": "這一關得到的金幣變成兩倍！",
+      "statEffect": {
+        "type": "consumable",
+        "action": "doubleCoinsThisStage"
+      },
+      "icon": "icons/cs-05-double-coin-charm.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "generated v6 3x3 grid",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-06-chi-orb",
+      "name": "元素集氣丹",
+      "slot": "consumable",
+      "rarity": "rare",
+      "priceCoins": 60,
+      "kidDescription": "吃下集氣丹，大招能量條立刻集滿 1 格。",
+      "statEffect": {
+        "type": "consumable",
+        "action": "fillUltBar",
+        "bars": 1
+      },
+      "icon": "icons/cs-06-chi-orb.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "generated v6 3x3 grid",
+      "repurchasable": true,
+      "maxStack": 9
+    },
+    {
+      "id": "cs-07-lucky-clover",
+      "name": "幸運四葉草符",
+      "slot": "consumable",
+      "rarity": "epic",
+      "priceCoins": 80,
+      "kidDescription": "幸運四葉草！寶箱出現更好的獎勵，錯題提示多一次。",
+      "statEffect": {
+        "type": "consumable",
+        "action": "luckyDropBoost",
+        "extraHint": 1
+      },
+      "icon": "icons/cs-07-lucky-clover.png",
+      "iconSize": [
+        256,
+        256
+      ],
+      "overlayAnchor": null,
+      "source": "generated v6 3x3 grid",
+      "repurchasable": true,
+      "maxStack": 9
+    }
+  ],
+  "counts": {
+    "total": 55,
+    "weapon": 12,
+    "headgear": 10,
+    "back": 10,
+    "aura": 8,
+    "companion": 8,
+    "consumable": 7
+  }
+}

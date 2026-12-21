@@ -1,0 +1,2758 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-21T07:28:49.054Z",
+  "totalCount": 50,
+  "countsByWorld": {
+    "ninja": 19,
+    "pirate": 16,
+    "leaf": 15
+  },
+  "countsByStatus": {
+    "live": 15,
+    "future": 35
+  },
+  "worldLabels": {
+    "ninja": "一年級・忍者世界",
+    "pirate": "二年級・海賊世界",
+    "leaf": "三年級・木葉世界"
+  },
+  "factionLabels": {
+    "hero": "正派英雄",
+    "mentor": "導師",
+    "beast": "神獸夥伴",
+    "minion": "壞人小兵",
+    "boss": "魔王"
+  },
+  "atlases": {
+    "note": "正式遊戲推薦直接分檔載入 portraitPath 並搭配 loading=lazy（避免大圖集佔手機記憶體）；若需快速測試也附有 6 張 3x3 圖集",
+    "mobileJpeg": [
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-1.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-2.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-3.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-4.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-5.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mobile-atlas-6.jpg"
+    ],
+    "fullResJpeg": [
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-1.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-2.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-3.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-4.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-5.jpg",
+      "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/atlas-6.jpg"
+    ],
+    "mappingPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/atlas/mapping.json"
+  },
+  "uiNotesFromMobileTesting": [
+    "未解鎖角色顯示完整角色圖檔但以灰階 filter: grayscale(100%) + 未解鎖徽章呈現",
+    "本名每字上方標注音（<ruby><rt>），純文字搜尋可匹配本名與舊稱號",
+    "點擊開啟角色詳情時在 click handler 內同步呼叫 speechSynthesis (zh-TW, rate 0.9, pitch 1.05)，並用 try/catch 包覆且於開啟詳情後再播音",
+    "手機版避免使用覆蓋全頁的 position: fixed 遮罩彈窗、min-height: 100vh、sticky 工具列與雙層重複圖片，改單層圖片＋自然捲動或詳情視圖切換"
+  ],
+  "characters": [
+    {
+      "index": 1,
+      "id": "kai",
+      "name": "赤地",
+      "zhuyin": "ㄔˋ ㄉㄧˋ",
+      "alias": "火焰忍者",
+      "nick": "赤地・熱情的紅忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/hero-fire.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#FF7043",
+        "#C62828"
+      ],
+      "stars": 4,
+      "story": "個性像火焰一樣熱情的紅忍者！一看到漢字就衝第一個，最喜歡用火焰雙刀把難題「燒」開。他的好夥伴烈焰火龍總是飛在他斜後方。",
+      "quote": "火焰燃燒吧！這個字我認得！",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "一開始就能選的忍者",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "火焰雙刀斬",
+          "desc": "答對題目時揮出燃燒的雙刀，對寒冰屬性敵人傷害 ×1.5。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "烈焰衝刺",
+          "desc": "左右快速衝刺閃開火球，火屬性讓他越打越有精神。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "烈焰旋風斬",
+          "desc": "能量條集滿後化身火焰龍捲風，再和烈焰火龍合體噴出烈焰吐息！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/kai.png"
+    },
+    {
+      "index": 2,
+      "id": "jay",
+      "name": "阿光",
+      "zhuyin": "ㄚ ㄍㄨㄤ",
+      "alias": "閃電忍者",
+      "nick": "阿光・愛說笑的藍忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/hero-lightning.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#42A5F5",
+        "#1565C0"
+      ],
+      "stars": 4,
+      "story": "藍色忍者阿光又快又愛開玩笑，腦袋轉得跟閃電一樣快。遇到不會的字，他會先深呼吸，再用閃電手裡劍一口氣解決！",
+      "quote": "咻——！比閃電還快答對！",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "一開始就能選的忍者",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "閃電手裡劍",
+          "desc": "丟出帶電的手裡劍，對水流屬性敵人傷害 ×1.5。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "電光跳躍",
+          "desc": "輕輕一跳就越過低空橫掃波，速度快到留下藍色殘影。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "十萬伏特手裡劍",
+          "desc": "旋風變成藍色閃電龍捲風，閃電雷龍同步降下十萬伏特雷擊！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/jay.png"
+    },
+    {
+      "index": 3,
+      "id": "zane",
+      "name": "冰忍",
+      "zhuyin": "ㄅㄧㄥ ㄖㄣˇ",
+      "alias": "寒冰忍者",
+      "nick": "冰忍・冷靜的白忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/hero-ice.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 2,
+        "row": 0
+      },
+      "colors": [
+        "#B3E5FC",
+        "#4FC3F7"
+      ],
+      "stars": 4,
+      "story": "白色忍者冰忍總是冷靜又有禮貌，越緊張越能專心看清楚每個字。他的冰晶武器可以把敵人凍住，爭取多一點思考時間。",
+      "quote": "冷靜下來，仔細看看這個字。",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "一開始就能選的忍者",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "冰晶苦無",
+          "desc": "射出閃亮冰晶，對大地屬性敵人傷害 ×1.5。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "冰面滑行",
+          "desc": "像溜冰一樣滑開攻擊，冷靜特性讓提示更容易看懂。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "絕對零度冰封",
+          "desc": "冰霜龍捲風席捲全場，寒冰霜龍再吐出極凍冰息把敵人凍成冰塊！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 3,
+        "defense": 4,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/zane.png"
+    },
+    {
+      "index": 4,
+      "id": "cole",
+      "name": "阿剛",
+      "zhuyin": "ㄚ ㄍㄤ",
+      "alias": "大地忍者",
+      "nick": "阿剛・力氣最大的黑忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/hero-earth.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 0,
+        "row": 1
+      },
+      "colors": [
+        "#8D6E63",
+        "#3E2723"
+      ],
+      "stars": 4,
+      "story": "黑衣忍者阿剛是隊伍裡力氣最大的一位，個性穩重可靠。就算被火球打到也不容易倒下，最適合喜歡「穩穩答對」的小朋友。",
+      "quote": "站穩腳步，像大山一樣！",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "一開始就能選的忍者",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "巨岩戰鐮",
+          "desc": "揮動沉重戰鐮，對雷電屬性敵人傷害 ×1.5。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "岩石護身",
+          "desc": "防禦力最高，被打中時比較不容易痛，閃避時腳下震出碎石。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "地震重擊波",
+          "desc": "大地旋風捲起岩塊，大地岩龍從天而降發動地震衝擊！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 2,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/cole.png"
+    },
+    {
+      "index": 5,
+      "id": "lloyd",
+      "name": "勞埃德",
+      "zhuyin": "ㄌㄠˊ ㄞ ㄉㄜˊ",
+      "alias": "能量忍者",
+      "nick": "勞埃德・傳說的綠忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/hero-energy.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#9CCC65",
+        "#2E7D32"
+      ],
+      "stars": 5,
+      "story": "傳說中的綠色忍者，身上有金光閃閃的能量。他對所有屬性都有一點點加成，是大家心中最帥氣的隊長！",
+      "quote": "大家一起上，沒有認不得的字！",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "通過第一個道場後解鎖",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "能量光刃",
+          "desc": "綠色能量劍一揮，對所有屬性敵人都能造成穩定傷害。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "全能加成",
+          "desc": "全屬性微幅加成，閃避和彈反都很好上手。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "黃金飛龍終極波",
+          "desc": "綠金色旋風爆發，翠綠能量龍噴出黃金能量吐息橫掃全場！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/lloyd.png"
+    },
+    {
+      "index": 6,
+      "id": "sensei",
+      "name": "吳大師",
+      "zhuyin": "ㄨˊ ㄉㄚˋ ㄕ",
+      "alias": "吳大師",
+      "nick": "白鬍子・最可靠的老師",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "mentor",
+      "factionLabel": "導師",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/sensei.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#FFE082",
+        "#B8860B"
+      ],
+      "stars": 5,
+      "story": "戴著斗笠、留著長白鬍子的吳大師，是忍者之家長大的老師。遇到不會的字時按「吳大師」，他就會幫你朗讀、顯示注音或刪掉錯誤選項。",
+      "quote": "慢慢來，每個字都有它的故事。",
+      "place": "一年級・旋風忍者道場",
+      "unlockCondition": "一直陪在你身邊",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "竹杖點字",
+          "desc": "用竹杖輕輕一點，題目的關鍵字就會亮起來。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "暫停教學",
+          "desc": "打開提示時戰鬥會暫停，讓你安心想一想（v5 新功能）。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "大師智慧三提示",
+          "desc": "朗讀發音、開啟注音、刪去兩個錯誤選項，每場可以使用 2 次。"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/sensei.png"
+    },
+    {
+      "index": 7,
+      "id": "shadow",
+      "name": "暗影忍者",
+      "zhuyin": "ㄢˋ ㄧㄥˇ ㄖㄣˇ ㄓㄜˇ",
+      "alias": "暗影忍者",
+      "nick": "黑影兵・偷偷摸摸的壞忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "minion",
+      "factionLabel": "壞人小兵",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/enemy-shadow.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#5E35B1",
+        "#1A1033"
+      ],
+      "stars": 2,
+      "story": "穿著黑紫色衣服的暗影忍者，喜歡躲在陰影裡丟火球。雖然看起來兇，但其實只要認對漢字，就能輕鬆把他打退！",
+      "quote": "嘿嘿……看我的暗影火球！",
+      "place": "一年級・忍者世界小關卡",
+      "unlockCondition": "已登場的敵人",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "暗影火球",
+          "desc": "出手前地板會亮紅道，看準時機閃避或舉盾。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "影子躲藏",
+          "desc": "動作快、會左右移動，但血量不多。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "雙刀亂舞",
+          "desc": "舉起兩把紫色長刀連續揮砍，用完美彈反可以把攻擊彈回去！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 4,
+        "defense": 2,
+        "ult": 3
+      },
+      "gamePortrait": "images/encyclopedia/shadow.png"
+    },
+    {
+      "index": 8,
+      "id": "serpent",
+      "name": "蛇怪戰士",
+      "zhuyin": "ㄕㄜˊ ㄍㄨㄞˋ ㄓㄢˋ ㄕˋ",
+      "alias": "蛇怪戰士",
+      "nick": "藍蛇兵・滑溜溜的蛇人",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "minion",
+      "factionLabel": "壞人小兵",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/enemy-serpent.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#26A69A",
+        "#0D47A1"
+      ],
+      "stars": 2,
+      "story": "藍色鱗片的蛇怪戰士拿著金色長矛，動作滑溜溜的。他最喜歡趁你想題目的時候偷偷靠近，記得一邊看字一邊注意紅道喔！",
+      "quote": "嘶嘶——把漢字交出來！",
+      "place": "一年級・忍者世界小關卡",
+      "unlockCondition": "已登場的敵人",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "金矛突刺",
+          "desc": "長矛往前一刺，出手前會先閃白光提醒你。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "蛇行滑步",
+          "desc": "身體彎來彎去，不容易被打中。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "蛇尾橫掃",
+          "desc": "低空橫掃波，要用「跳」才能躲過！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 3,
+        "ult": 3
+      },
+      "gamePortrait": "images/encyclopedia/serpent.png"
+    },
+    {
+      "index": 9,
+      "id": "garmadon",
+      "name": "伽瑪當",
+      "zhuyin": "ㄑㄧㄝˊ ㄇㄚˇ ㄉㄤ",
+      "alias": "伽瑪當魔王",
+      "nick": "四臂狼面・紫刃大魔王",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/boss-samurai.png",
+      "atlasCell": {
+        "atlas": 1,
+        "col": 2,
+        "row": 2
+      },
+      "colors": [
+        "#7E57C2",
+        "#212121"
+      ],
+      "stars": 4,
+      "story": "長著狼耳朵、有四隻手臂的伽瑪當魔王，拿著四把紫色光刀。他是週末地圖的大魔王之一，最後一擊要用句卡重組才能封印他！",
+      "quote": "四把刀，看你怎麼擋！",
+      "place": "週末地圖・世界魔王",
+      "unlockCondition": "已登場的魔王",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "紫刃連斬",
+          "desc": "四把刀輪流砍過來，節奏比小兵快。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "狂暴二階段",
+          "desc": "血量剩一半時進入狂暴，攻擊變快但破綻也變多。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "四刀旋風",
+          "desc": "紫光重擊，完美彈反成功會掉落積木或補滿能量！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 4,
+        "defense": 4,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/garmadon.png"
+    },
+    {
+      "index": 10,
+      "id": "chaos",
+      "name": "混沌巨龍",
+      "zhuyin": "ㄏㄨㄣˋ ㄉㄨㄣˋ ㄐㄩˋ ㄌㄨㄥˊ",
+      "alias": "混沌巨龍",
+      "nick": "最終魔王・紫焰魔龍",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/boss-chaos-dragon.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#AB47BC",
+        "#4A148C"
+      ],
+      "stars": 5,
+      "story": "全身暗紅、翅膀上冒著紫色火焰的混沌巨龍，是整個漢字道場的最終魔王！打敗牠，就能成為真正的漢字忍者大師。",
+      "quote": "吼——！漢字的力量休想贏我！",
+      "place": "週末地圖最後一關・最終魔王",
+      "unlockCondition": "已登場的魔王",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "魔龍爪擊",
+          "desc": "巨大龍爪橫掃，範圍很大要提早閃。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "飛天盤旋",
+          "desc": "飛在空中，只有答對題目才能打到牠。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "混沌紫焰",
+          "desc": "噴出紫色火焰，最後用句卡重組加上元素龍吐息完成封印！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 3,
+        "defense": 5,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/chaos.png"
+    },
+    {
+      "index": 11,
+      "id": "dragon-fire",
+      "name": "烈焰火龍",
+      "zhuyin": "ㄌㄧㄝˋ ㄧㄢˋ ㄏㄨㄛˇ ㄌㄨㄥˊ",
+      "alias": "烈焰火龍",
+      "nick": "赤地的元素龍夥伴",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "beast",
+      "factionLabel": "神獸夥伴",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/v5-dragons/individual/dragon-fire-hover-0.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#FF8A65",
+        "#D84315"
+      ],
+      "stars": 4,
+      "story": "紅黑色的火焰神龍，是火焰忍者赤地的專屬夥伴。平常在忍者不遠處拍著翅膀飛，答對越多題，就會從幼龍慢慢長大！",
+      "quote": "吼！烈焰吐息——！",
+      "place": "跟著火焰忍者一起冒險",
+      "unlockCondition": "選火焰忍者就會一起登場",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "龍息追擊",
+          "desc": "連對 5 題時自動前衝噴火，追加傷害還會噴出金幣和積木。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "伴飛守護",
+          "desc": "一直飛在忍者斜後方，跟著忍者一起閃避。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "烈焰吐息合體",
+          "desc": "大招時俯衝到忍者上方，和火焰龍捲風一起噴出超大火龍息！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/dragon-fire.png"
+    },
+    {
+      "index": 12,
+      "id": "dragon-lightning",
+      "name": "閃電雷龍",
+      "zhuyin": "ㄕㄢˇ ㄉㄧㄢˋ ㄌㄟˊ ㄌㄨㄥˊ",
+      "alias": "閃電雷龍",
+      "nick": "阿光的元素龍夥伴",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "beast",
+      "factionLabel": "神獸夥伴",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/v5-dragons/individual/dragon-lightning-hover-0.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 2,
+        "row": 0
+      },
+      "colors": [
+        "#4FC3F7",
+        "#1A237E"
+      ],
+      "stars": 4,
+      "story": "藍紫色的雷電神龍，身上閃著電光，是閃電忍者阿光的好夥伴。飛起來速度最快，連對題目時會衝出來追加雷擊。",
+      "quote": "劈哩啪啦！十萬伏特！",
+      "place": "跟著閃電忍者一起冒險",
+      "unlockCondition": "選閃電忍者就會一起登場",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "龍息追擊",
+          "desc": "連對 5 題時自動追加一次雷擊，並噴出獎勵。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "電光伴飛",
+          "desc": "飛行速度最快，忍者閃避時也會跟著快速移動。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "十萬伏特雷擊合體",
+          "desc": "大招時從天上降下巨大雷電，和閃電龍捲風一起打擊所有敵人！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/dragon-lightning.png"
+    },
+    {
+      "index": 13,
+      "id": "dragon-ice",
+      "name": "寒冰霜龍",
+      "zhuyin": "ㄏㄢˊ ㄅㄧㄥ ㄕㄨㄤ ㄌㄨㄥˊ",
+      "alias": "寒冰霜龍",
+      "nick": "冰忍的元素龍夥伴",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "beast",
+      "factionLabel": "神獸夥伴",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/v5-dragons/individual/dragon-ice-hover-0.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 0,
+        "row": 1
+      },
+      "colors": [
+        "#E1F5FE",
+        "#4DD0E1"
+      ],
+      "stars": 4,
+      "story": "銀白色帶著冰藍光芒的霜龍，是寒冰忍者冰忍的夥伴。牠的冰息能讓敵人凍住，幫小朋友爭取看清楚題目的時間。",
+      "quote": "呼——全部凍起來！",
+      "place": "跟著寒冰忍者一起冒險",
+      "unlockCondition": "選寒冰忍者就會一起登場",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "龍息追擊",
+          "desc": "連對 5 題時自動追加一次冰息。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "冰晶伴飛",
+          "desc": "身邊飄著小冰晶，進化後會出現淡淡的冰元素光環。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "極凍冰息合體",
+          "desc": "和冰霜龍捲風一起吐出極凍冰息，把畫面上的敵人全部凍住！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 3,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/dragon-ice.png"
+    },
+    {
+      "index": 14,
+      "id": "dragon-earth",
+      "name": "大地岩龍",
+      "zhuyin": "ㄉㄚˋ ㄉㄧˋ ㄧㄢˊ ㄌㄨㄥˊ",
+      "alias": "大地岩龍",
+      "nick": "阿剛的元素龍夥伴",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "beast",
+      "factionLabel": "神獸夥伴",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/v5-dragons/individual/dragon-earth-hover-0.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#FFB74D",
+        "#5D4037"
+      ],
+      "stars": 4,
+      "story": "金褐色、身上像岩石一樣堅硬的大地岩龍，是大地忍者阿剛的夥伴。牠飛得不快，但每一次吐息都像地震一樣有力！",
+      "quote": "轟隆隆！地震衝擊！",
+      "place": "跟著大地忍者一起冒險",
+      "unlockCondition": "選大地忍者就會一起登場",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "龍息追擊",
+          "desc": "連對 5 題時自動追加一次岩石吐息。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "岩石護甲",
+          "desc": "五隻龍裡最耐打，進化後身邊會浮著小岩塊。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "地震衝擊合體",
+          "desc": "從天而降震出大地震，和大地龍捲風一起震飛所有敵人！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 2,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/dragon-earth.png"
+    },
+    {
+      "index": 15,
+      "id": "dragon-energy",
+      "name": "翠綠能量龍",
+      "zhuyin": "ㄘㄨㄟˋ ㄌㄩˋ ㄋㄥˊ ㄌㄧㄤˋ ㄌㄨㄥˊ",
+      "alias": "翠綠能量龍",
+      "nick": "勞埃德的元素龍夥伴",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "beast",
+      "factionLabel": "神獸夥伴",
+      "status": "live",
+      "unlockedByDefault": true,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/v5-dragons/individual/dragon-energy-hover-0.png",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#AED581",
+        "#1B5E20"
+      ],
+      "stars": 5,
+      "story": "翠綠色配上金色翅膀的能量龍，是綠忍者勞埃德的夥伴。傳說進化到最高階時，身邊會出現金色星光粒子，超漂亮！",
+      "quote": "黃金能量，全力發射！",
+      "place": "跟著能量忍者一起冒險",
+      "unlockCondition": "選能量忍者就會一起登場",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "龍息追擊",
+          "desc": "連對 5 題時自動追加一次能量吐息。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "能量伴飛",
+          "desc": "能力平均，進化成傳說元素龍時會閃出金色星光。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "黃金能量吐息合體",
+          "desc": "和綠金色龍捲風一起噴出黃金能量吐息，全螢幕灑滿綠金光點！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/dragon-energy.png"
+    },
+    {
+      "index": 16,
+      "id": "nya",
+      "name": "赤蘭",
+      "zhuyin": "ㄔˋ ㄌㄢˊ",
+      "alias": "水元素忍者",
+      "nick": "赤蘭・溫柔又厲害的水忍者",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/nya.jpg",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#4DD0E1",
+        "#0277BD"
+      ],
+      "stars": 4,
+      "story": "藍色忍者裝的水元素忍者赤蘭，個性聰明又勇敢。她能操控水流變成水鞭和水牆，是未來會加入忍者隊伍的新夥伴！",
+      "quote": "水能載舟，也能變成最強的水龍！",
+      "place": "一年級・旋風忍者世界",
+      "unlockCondition": "完成康軒 1下，或收集冊銅牌字達 20 個",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "水流鞭",
+          "desc": "揮出水鞭抽打敵人，對火焰屬性敵人傷害 ×1.5。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "水牆護盾",
+          "desc": "舉盾時出現水牆，完美彈反判定比較寬。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "水龍捲大浪",
+          "desc": "巨大水龍捲風把敵人捲上天，再化成大浪沖走！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 4,
+        "defense": 4,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/nya.jpg"
+    },
+    {
+      "index": 17,
+      "id": "golden",
+      "name": "黃金忍者",
+      "zhuyin": "ㄏㄨㄤˊ ㄐㄧㄣ ㄖㄣˇ ㄓㄜˇ",
+      "alias": "黃金終極忍者",
+      "nick": "金色傳說・終極形態",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/golden.jpg",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#FFF176",
+        "#F9A825"
+      ],
+      "stars": 5,
+      "story": "全身閃耀金光的終極忍者，是所有忍者努力練字後才能變身的傳說形態。只有把一年級每一關都拿到三顆星的漢字高手，才能見到他！",
+      "quote": "金光一閃，萬字皆通！",
+      "place": "一年級・旋風忍者世界",
+      "unlockCondition": "一年級全部關卡拿到三顆星",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "黃金雙刀",
+          "desc": "金色雙刀一閃，答對時傷害提高。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "金光瞬移",
+          "desc": "閃避時化成一道金光，無敵時間比較長。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "黃金旋風爆裂",
+          "desc": "巨大金色龍捲風席捲全場，並讓金幣獎勵加倍！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 5,
+        "defense": 5,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/golden.jpg"
+    },
+    {
+      "index": 18,
+      "id": "general-cryptor",
+      "name": "電子將軍",
+      "zhuyin": "ㄉㄧㄢˋ ㄗˇ ㄐㄧㄤ ㄐㄩㄣ",
+      "alias": "電子將軍",
+      "nick": "機器忍者軍團長",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/general-cryptor.jpg",
+      "atlasCell": {
+        "atlas": 2,
+        "col": 2,
+        "row": 2
+      },
+      "colors": [
+        "#90A4AE",
+        "#263238"
+      ],
+      "stars": 3,
+      "story": "全身金屬裝甲的電子將軍，帶領機器忍者軍團來搶走漢字。他的身體硬梆梆，要用連續答對的連擊才能打破裝甲！",
+      "quote": "嗶嗶——漢字資料，全部沒收！",
+      "place": "一年級・旋風忍者世界",
+      "unlockCondition": "完成康軒 1下 中魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "電子飛刀",
+          "desc": "丟出金屬飛刀，速度中等。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "鋼鐵裝甲",
+          "desc": "一般攻擊傷害減半，連對 3 題可以打破裝甲。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "機器軍團召喚",
+          "desc": "叫出機器小兵一起丟火球，要用彈反把飛刀打回去！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 5,
+        "ult": 3
+      },
+      "gamePortrait": "images/encyclopedia/general-cryptor.jpg"
+    },
+    {
+      "index": 19,
+      "id": "morro",
+      "name": "幽靈忍者",
+      "zhuyin": "ㄧㄡ ㄌㄧㄥˊ ㄖㄣˇ ㄓㄜˇ",
+      "alias": "幽靈忍者",
+      "nick": "風之幽靈・綠色鬼火",
+      "world": "ninja",
+      "worldLabel": "一年級・忍者世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/morro.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#80CBC4",
+        "#37474F"
+      ],
+      "stars": 4,
+      "story": "身上冒著綠色鬼火的幽靈忍者，能操控狂風。他會用風把字卡吹亂，只有專心看清楚每個字，才能破解他的風之術！",
+      "quote": "呼——讓狂風把你們吹走！",
+      "place": "一年級・旋風忍者世界",
+      "unlockCondition": "完成康軒 1下 世界魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "鬼火彈",
+          "desc": "綠色鬼火慢慢飄過來，可以用護盾彈反。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "幽靈穿牆",
+          "desc": "身體變透明時打不到他，要等他現身。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "狂風龍捲",
+          "desc": "召喚大龍捲風，跳起來或躲到旁邊就能避開！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/morro.jpg"
+    },
+    {
+      "index": 20,
+      "id": "luffy",
+      "name": "蒙其・D・魯夫",
+      "zhuyin": "ㄇㄥˊ ㄑㄧˊ ㄌㄨˇ ㄈㄨ",
+      "alias": "草帽船長",
+      "nick": "魯夫風・橡膠船長",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/crossover-heroes-20/individual/hero-pirate-idle-0.png",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#FFD54F",
+        "#E53935"
+      ],
+      "stars": 5,
+      "story": "戴著草帽、穿紅背心的橡膠船長，身體可以像橡皮筋一樣伸長！他夢想找到傳說中的大秘寶，也想和大家一起把漢字全部學會。",
+      "quote": "我要成為漢字海賊王！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 1上，或集滿 30 個金字",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "伸長橡皮槍",
+          "desc": "手臂咻——地伸長，從遠遠的地方一拳打中敵人！"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "橡膠彈跳閃避",
+          "desc": "身體軟Ｑ有彈性，壓低身子一閃就躲開，還會彈起小灰塵。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "三檔巨大拳頭",
+          "desc": "手臂吹氣變成超巨大拳頭，轟！一拳把敵人打飛出去！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "poses": [
+        {
+          "label": "待機姿勢",
+          "path": "/workspace/spinjitzu-lego-assets/crossover-heroes-20/individual/hero-pirate-idle-0.png",
+          "atlasCell": {
+            "atlas": 3,
+            "col": 1,
+            "row": 0
+          },
+          "gamePath": "images/encyclopedia/luffy-pose-0.png"
+        },
+        {
+          "label": "伸長橡皮槍",
+          "path": "/workspace/spinjitzu-lego-assets/crossover-style-refs/hero-pirate-attack-stretch.jpg",
+          "atlasCell": {
+            "atlas": 3,
+            "col": 2,
+            "row": 0
+          },
+          "gamePath": "images/encyclopedia/luffy-pose-1.jpg"
+        },
+        {
+          "label": "三檔巨大拳頭",
+          "path": "/workspace/spinjitzu-lego-assets/crossover-style-refs/hero-pirate-ult-giant-fist.jpg",
+          "atlasCell": {
+            "atlas": 3,
+            "col": 0,
+            "row": 1
+          },
+          "gamePath": "images/encyclopedia/luffy-pose-2.jpg"
+        }
+      ],
+      "gamePortrait": "images/encyclopedia/luffy.png"
+    },
+    {
+      "index": 21,
+      "id": "zoro",
+      "name": "羅羅亞・索隆",
+      "zhuyin": "ㄌㄨㄛˊ ㄌㄨㄛˊ ㄧㄚˋ ㄙㄨㄛˇ ㄌㄨㄥˊ",
+      "alias": "三刀流劍士",
+      "nick": "綠藻頭・迷路劍士",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/zoro.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#AED581",
+        "#33691E"
+      ],
+      "stars": 5,
+      "story": "綠色頭髮、同時使用三把刀的劍士，嘴巴還會咬著一把刀！雖然很會迷路，但揮刀又快又帥，目標是成為世界第一的大劍豪。",
+      "quote": "三刀流——鬼斬！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成二年級海賊世界第 1 座島",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "三刀流連斬",
+          "desc": "三把刀同時揮出，一次可以砍中好幾個敵人。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "鐵壁格擋",
+          "desc": "用刀擋住火球，舉盾消耗的能量比較少。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "三千世界",
+          "desc": "三把刀化成旋風，唰唰唰把敵人全部砍退！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/zoro.jpg"
+    },
+    {
+      "index": 22,
+      "id": "nami",
+      "name": "娜美",
+      "zhuyin": "ㄋㄚˋ ㄇㄟˇ",
+      "alias": "天才航海士",
+      "nick": "橘子小偷・天氣魔術師",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/nami.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#FFCC80",
+        "#EF6C00"
+      ],
+      "stars": 4,
+      "story": "橘色頭髮的天才航海士，最愛畫地圖和收集金幣。她能用天候棒召喚雷電和暴風，是海賊船上最聰明的領航員！",
+      "quote": "看我的天候棒，雷雲來了！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成二年級海賊世界第 2 座島",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "天候棒敲擊",
+          "desc": "揮動天候棒打出小電擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "海市蜃樓",
+          "desc": "製造幻影分身，敵人會打錯目標。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "雷霆萬鈞",
+          "desc": "天空降下大閃電，一次擊中所有敵人！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 4,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/nami.jpg"
+    },
+    {
+      "index": 23,
+      "id": "usopp",
+      "name": "騙人布",
+      "zhuyin": "ㄆㄧㄢˋ ㄖㄣˊ ㄅㄨˋ",
+      "alias": "神射手",
+      "nick": "長鼻子・吹牛大王",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/usopp.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#FFE082",
+        "#8D6E63"
+      ],
+      "stars": 3,
+      "story": "長鼻子的神射手，雖然有點膽小又愛吹牛，但彈弓百發百中！他會用各種神奇彈藥，例如煙霧星、火焰星幫助夥伴。",
+      "quote": "我可是勇敢的海上戰士！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成二年級海賊世界第 3 座島",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "彈弓鉛星",
+          "desc": "從很遠的地方精準射擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "煙霧星",
+          "desc": "丟出煙霧彈，讓敵人看不清楚，閃避更容易。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "必殺・火焰星",
+          "desc": "射出巨大火焰彈，命中時爆出大火花！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 2,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/usopp.jpg"
+    },
+    {
+      "index": 24,
+      "id": "sanji",
+      "name": "香吉士",
+      "zhuyin": "ㄒㄧㄤ ㄐㄧˊ ㄕˋ",
+      "alias": "黑足廚師",
+      "nick": "捲眉毛・海上廚師",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/sanji.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#FFF59D",
+        "#283593"
+      ],
+      "stars": 4,
+      "story": "金色頭髮、眉毛捲捲的海上廚師，做的飯超級好吃！他打架只用腳，踢腿快到腳會燒起來，夢想是找到傳說中的「All Blue」大海。",
+      "quote": "廚師的手是用來做菜的，戰鬥交給腳！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成二年級海賊世界第 4 座島",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "黑足踢擊",
+          "desc": "連續踢腿，速度快又俐落。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "空中漫步",
+          "desc": "在空中踩空氣跳起來，可以躲過地上的橫掃波。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "惡魔風腳",
+          "desc": "腳高速旋轉燒起火焰，一踢把敵人踢飛！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/sanji.jpg"
+    },
+    {
+      "index": 25,
+      "id": "chopper",
+      "name": "多尼多尼・喬巴",
+      "zhuyin": "ㄉㄨㄛ ㄋㄧˊ ㄉㄨㄛ ㄋㄧˊ ㄑㄧㄠˊ ㄅㄚ",
+      "alias": "船醫麋鹿",
+      "nick": "藍鼻子・可愛小醫生",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/chopper.jpg",
+      "atlasCell": {
+        "atlas": 3,
+        "col": 2,
+        "row": 2
+      },
+      "colors": [
+        "#F8BBD0",
+        "#C2185B"
+      ],
+      "stars": 3,
+      "story": "戴著粉紅色大帽子的小麋鹿醫生，吃了人人果實後會說話！他能變身成好幾種樣子，還能幫夥伴補血，超可愛又超可靠。",
+      "quote": "就算你稱讚我，我也不會高興啦！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2上 第 6 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "重量強化拳",
+          "desc": "蹄子變重重一拳打下去。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "醫生補血",
+          "desc": "每答對 3 題，有機會幫你補回一點愛心。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "怪物強化變身",
+          "desc": "變成巨大的怪物形態，用力一抱把敵人壓扁！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/chopper.jpg"
+    },
+    {
+      "index": 26,
+      "id": "robin",
+      "name": "妮可・羅賓",
+      "zhuyin": "ㄋㄧ ㄎㄜˇ ㄌㄨㄛˊ ㄅㄧㄣ",
+      "alias": "考古學家",
+      "nick": "花花果實・博學姊姊",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/robin.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#CE93D8",
+        "#4A148C"
+      ],
+      "stars": 4,
+      "story": "黑色長髮的考古學家，懂得好多古老的文字和歷史。她能在任何地方長出手腳，最適合幫忙解開難懂的漢字謎題！",
+      "quote": "我想活下去！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2上 世界關卡",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "Dos Fleurs 擒拿",
+          "desc": "敵人身上長出手臂，抓住敵人不能動。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "分身之花",
+          "desc": "製造花朵分身吸引敵人攻擊。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "千紫萬紅・巨大樹",
+          "desc": "無數手臂組成巨大身影，一口氣壓制全場！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 3,
+        "defense": 4,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/robin.jpg"
+    },
+    {
+      "index": 27,
+      "id": "franky",
+      "name": "佛朗基",
+      "zhuyin": "ㄈㄛˊ ㄌㄤˇ ㄐㄧ",
+      "alias": "鋼鐵船匠",
+      "nick": "SUPER・改造人船匠",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/franky.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#4FC3F7",
+        "#0D47A1"
+      ],
+      "stars": 4,
+      "story": "藍色飛機頭、戴著墨鏡的改造人船匠，身體裡裝滿了機關和武器！他建造了海賊船「千陽號」，擺出招牌姿勢時會大喊 SUPER！",
+      "quote": "SUPER——！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2下 第 3 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "強力右手",
+          "desc": "拳頭用鐵鍊射出去打人。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "鋼鐵身體",
+          "desc": "身體是鐵做的，防禦力很高。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "風來噴射",
+          "desc": "雙手合掌射出超強光束，轟隆一聲擊退敵人！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 2,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/franky.jpg"
+    },
+    {
+      "index": 28,
+      "id": "brook",
+      "name": "布魯克",
+      "zhuyin": "ㄅㄨˋ ㄌㄨˇ ㄎㄜˋ",
+      "alias": "靈魂音樂家",
+      "nick": "骷髏紳士・黃捲髮",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/brook.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 2,
+        "row": 0
+      },
+      "colors": [
+        "#F5F5F5",
+        "#424242"
+      ],
+      "stars": 3,
+      "story": "戴著高帽、留著黃色捲捲爆炸頭的骷髏音樂家，是吃了黃泉果實復活的紳士！他一邊拉小提琴一邊用拐杖劍戰鬥，骨頭雖然輕但跑超快。",
+      "quote": "唷呵呵呵！可以讓我看看你的內褲嗎？",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2下 第 6 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "拐杖劍突刺",
+          "desc": "又細又快的刺擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "輕盈骨頭",
+          "desc": "身體很輕，可以在水面上奔跑，閃避速度很快。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "靈魂出竅夜曲",
+          "desc": "演奏催眠曲讓敵人睡著，再用冰凍斬一口氣解決！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 5,
+        "defense": 2,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/brook.jpg"
+    },
+    {
+      "index": 29,
+      "id": "ace",
+      "name": "波特卡斯・D・艾斯",
+      "zhuyin": "ㄅㄛ ㄊㄜˋ ㄎㄚˇ ㄙ ㄞˋ ㄙ",
+      "alias": "火拳艾斯",
+      "nick": "橘色牛仔帽・火焰哥哥",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/ace.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 0,
+        "row": 1
+      },
+      "colors": [
+        "#FFAB40",
+        "#BF360C"
+      ],
+      "stars": 5,
+      "story": "戴著橘色牛仔帽的艾斯，是草帽船長最尊敬的哥哥！他吃了燒燒果實，全身能變成火焰，最有名的招式就是「火拳」。",
+      "quote": "火拳——！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "收集冊金牌字達 40 個",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "火焰指槍",
+          "desc": "手指射出小火彈。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "火焰化身",
+          "desc": "身體變成火焰，普通攻擊穿過去打不到他。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "大炎戒・炎帝",
+          "desc": "聚集成巨大火球丟出去，爆出太陽一樣的大火！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/ace.jpg"
+    },
+    {
+      "index": 30,
+      "id": "law",
+      "name": "托拉法爾加・羅",
+      "zhuyin": "ㄊㄨㄛ ㄌㄚ ㄈㄚˇ ㄦˇ ㄐㄧㄚ ㄌㄨㄛˊ",
+      "alias": "死亡外科醫生",
+      "nick": "斑點帽・手術果實",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/law.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#FFF176",
+        "#37474F"
+      ],
+      "stars": 4,
+      "story": "戴著斑點帽、身上有刺青的醫生海賊，背著一把長刀。他能做出一個透明的圓頂「ROOM」，在裡面自由交換東西的位置！",
+      "quote": "ROOM——！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "收集冊金牌字達 50 個",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "長刀斬擊",
+          "desc": "揮動長刀砍擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "換位術",
+          "desc": "和遠處的東西交換位置，瞬間躲開攻擊。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "伽瑪刀",
+          "desc": "在 ROOM 裡放出電擊刀，直接穿透敵人防禦！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 4,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/law.jpg"
+    },
+    {
+      "index": 31,
+      "id": "shanks",
+      "name": "傑克",
+      "zhuyin": "ㄐㄧㄝˊ ㄎㄜˋ",
+      "alias": "紅髮船長",
+      "nick": "紅髮・傳說四皇",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/shanks.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#EF5350",
+        "#6A1B1B"
+      ],
+      "stars": 5,
+      "story": "紅頭髮、披著黑色披風的大海賊船長，是把草帽送給魯夫的恩人！他的霸氣超強，只要一個眼神就能嚇退海怪。",
+      "quote": "這頂帽子，就先寄放在你這裡。",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2下 全部關卡",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "西洋劍斬",
+          "desc": "單手揮劍，又快又準。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "霸王色霸氣",
+          "desc": "釋放霸氣，讓弱小的敵人直接暈倒。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "神避",
+          "desc": "傳說中的一劍，連閃電都能劈開！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 5,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/shanks.jpg"
+    },
+    {
+      "index": 32,
+      "id": "buggy",
+      "name": "巴其",
+      "zhuyin": "ㄅㄚ ㄐㄧˊ",
+      "alias": "小丑海賊",
+      "nick": "紅鼻子・分裂小丑",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/buggy.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#FF8A80",
+        "#6A1B9A"
+      ],
+      "stars": 2,
+      "story": "紅鼻子、畫著小丑妝的海賊船長，吃了四分五裂果實，身體可以拆成一塊一塊飛出去！雖然愛搞笑，但也是海賊世界的魔王之一。",
+      "quote": "哈哈哈！看我的四分五裂！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "二年級海賊世界第 1 座島魔王",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "飛刀手指",
+          "desc": "手指夾著小刀飛出去攻擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "四分五裂",
+          "desc": "身體拆開躲開斬擊，很難被砍中。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "特製巴其彈",
+          "desc": "丟出大炸彈，看到紅道要趕快跳開！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 2,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/buggy.jpg"
+    },
+    {
+      "index": 33,
+      "id": "crocodile",
+      "name": "克洛克達爾",
+      "zhuyin": "ㄎㄜˋ ㄌㄨㄛˋ ㄎㄜˋ ㄉㄚˊ ㄦˇ",
+      "alias": "沙鱷魚",
+      "nick": "金鉤手・沙漠王",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/crocodile.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#FFE0B2",
+        "#BF8F3F"
+      ],
+      "stars": 4,
+      "story": "穿著毛皮大衣、左手是金色鉤子的沙漠海賊，能把身體變成沙子，還能召喚巨大沙塵暴！他是海賊世界中段的強敵。",
+      "quote": "在沙漠裡，我就是最強的！",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2上 世界魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "沙漠寶刀",
+          "desc": "手臂變成沙刃砍過來。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "沙沙果實",
+          "desc": "身體化成沙子，一般攻擊會穿過去。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "沙塵暴",
+          "desc": "召喚巨大沙塵暴橫掃場地，躲到安全區域才能避開！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 3,
+        "defense": 4,
+        "ult": 3
+      },
+      "gamePortrait": "images/encyclopedia/crocodile.jpg"
+    },
+    {
+      "index": 34,
+      "id": "mihawk",
+      "name": "鷹眼",
+      "zhuyin": "ㄧㄥ ㄧㄢˇ",
+      "alias": "鷹眼劍豪",
+      "nick": "黑刀・世界第一大劍豪",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/mihawk.jpg",
+      "atlasCell": {
+        "atlas": 4,
+        "col": 2,
+        "row": 2
+      },
+      "colors": [
+        "#FFF176",
+        "#1B1B1B"
+      ],
+      "stars": 5,
+      "story": "戴著大黑帽、眼睛像老鷹一樣銳利的劍士，背上背著全世界最大的黑刀。他是世界第一大劍豪，也是三刀流劍士最想超越的目標！",
+      "quote": "想知道你和我之間的距離嗎？",
+      "place": "二年級・海賊冒險世界",
+      "unlockCondition": "完成康軒 2下 中魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "黑刀斬擊",
+          "desc": "巨大黑刀一揮，斬擊飛得很遠。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "鷹眼觀察",
+          "desc": "看得超清楚，很難偷襲他。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "黑刀一閃",
+          "desc": "用小刀也能劈開大船的超強斬擊，一定要用完美彈反！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/mihawk.jpg"
+    },
+    {
+      "index": 35,
+      "id": "kaido",
+      "name": "凱多",
+      "zhuyin": "ㄎㄞˇ ㄉㄨㄛ",
+      "alias": "百獸海賊",
+      "nick": "雙角・海賊世界最終魔王",
+      "world": "pirate",
+      "worldLabel": "二年級・海賊世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/kaido.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#7986CB",
+        "#311B92"
+      ],
+      "stars": 5,
+      "story": "頭上長著兩支大角、身材巨大的百獸海賊，能變身成一條青色巨龍在天上飛！他是二年級海賊世界最後的大魔王。",
+      "quote": "哼！讓你們見識百獸的力量！",
+      "place": "二年級・海賊世界最後一關",
+      "unlockCondition": "完成康軒 2下 世界魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "金棒重擊",
+          "desc": "巨大金棒砸下來，地板會先亮紅圈。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "龍之變身",
+          "desc": "變成巨龍飛上天，血量剩一半時會狂暴。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "熱息",
+          "desc": "巨龍噴出超長火焰，要連續閃避加上完美彈反才能撐過去！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 3,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/kaido.jpg"
+    },
+    {
+      "index": 36,
+      "id": "naruto",
+      "name": "漩渦鳴人",
+      "zhuyin": "ㄒㄩㄢˊ ㄨㄛ ㄇㄧㄥˊ ㄖㄣˊ",
+      "alias": "木葉忍者",
+      "nick": "鳴人風・金色刺蝟頭",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/crossover-heroes-20/individual/hero-leaf-ninja-idle-0.png",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#FFB74D",
+        "#1565C0"
+      ],
+      "stars": 5,
+      "story": "金色刺蝟頭、戴著護額、穿橘色忍者服的木葉忍者！他永遠不服輸，夢想是成為村子裡最受大家尊敬的火影。",
+      "quote": "我絕對不會放棄，這是我的忍道！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 1下，或集滿 60 個金字",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "影分身苦無攻擊",
+          "desc": "丟出苦無，身邊還會出現藍色的分身一起攻擊！"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "忍者瞬身閃避",
+          "desc": "咻一下瞬間移動，留下一陣煙霧和殘影。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "螺旋能量球",
+          "desc": "手掌聚集藍色螺旋能量球，衝過去轟！一擊打飛敵人！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 5,
+        "defense": 3,
+        "ult": 5
+      },
+      "poses": [
+        {
+          "label": "待機姿勢",
+          "path": "/workspace/spinjitzu-lego-assets/crossover-heroes-20/individual/hero-leaf-ninja-idle-0.png",
+          "atlasCell": {
+            "atlas": 5,
+            "col": 1,
+            "row": 0
+          },
+          "gamePath": "images/encyclopedia/naruto-pose-0.png"
+        },
+        {
+          "label": "螺旋能量球",
+          "path": "/workspace/spinjitzu-lego-assets/crossover-style-refs/hero-leaf-ninja-ult-rasengan.jpg",
+          "atlasCell": {
+            "atlas": 5,
+            "col": 2,
+            "row": 0
+          },
+          "gamePath": "images/encyclopedia/naruto-pose-1.jpg"
+        }
+      ],
+      "gamePortrait": "images/encyclopedia/naruto.png"
+    },
+    {
+      "index": 37,
+      "id": "sasuke",
+      "name": "宇智波佐助",
+      "zhuyin": "ㄩˇ ㄓˋ ㄅㄛ ㄗㄨㄛˇ ㄓㄨˋ",
+      "alias": "黑髮天才忍者",
+      "nick": "佐助・寫輪眼少年",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/sasuke.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 0,
+        "row": 1
+      },
+      "colors": [
+        "#7986CB",
+        "#1A237E"
+      ],
+      "stars": 5,
+      "story": "黑色刺蝟頭的天才忍者，是木葉忍者最好的朋友，也是最強的對手。他能使用寫輪眼看穿動作，還會放出紫色的千鳥雷電！",
+      "quote": "千鳥——！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成三年級木葉世界第 1 區",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "獅子連彈",
+          "desc": "跳起來連續踢擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "寫輪眼看穿",
+          "desc": "看得清敵人動作，極限閃避的時間比較寬。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "千鳥",
+          "desc": "手上聚集嘰嘰叫的紫色雷電，高速衝刺一擊穿透！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 5,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/sasuke.jpg"
+    },
+    {
+      "index": 38,
+      "id": "sakura",
+      "name": "春野櫻",
+      "zhuyin": "ㄔㄨㄣ ㄧㄝˇ ㄧㄥ",
+      "alias": "粉紅醫療忍者",
+      "nick": "小櫻・怪力少女",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/sakura.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#F8BBD0",
+        "#D81B60"
+      ],
+      "stars": 4,
+      "story": "粉紅色頭髮的忍者少女，功課和考試都是第一名！她學會了醫療忍術，還有超驚人的怪力，一拳就能把地面打出大洞。",
+      "quote": "看我的怪力——呀！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成三年級木葉世界第 2 區",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "苦無投擲",
+          "desc": "精準丟出苦無。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "醫療忍術",
+          "desc": "戰鬥結束時有機會幫隊伍補回愛心。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "櫻花怪力衝擊",
+          "desc": "聚滿查克拉一拳打在地上，震波把敵人全部震飛！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 3,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/sakura.jpg"
+    },
+    {
+      "index": 39,
+      "id": "kakashi",
+      "name": "旗木卡卡西",
+      "zhuyin": "ㄑㄧˊ ㄇㄨˋ ㄎㄚˇ ㄎㄚ ㄒㄧ",
+      "alias": "面具老師",
+      "nick": "卡卡西・白髮抄寫忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "mentor",
+      "factionLabel": "導師",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/kakashi.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#B0BEC5",
+        "#37474F"
+      ],
+      "stars": 5,
+      "story": "銀色頭髮、戴著面罩的上忍老師，平常總是一邊看小說一邊教學生。他會上千種忍術，被稱為「抄寫忍者」，是木葉忍者的老師。",
+      "quote": "抱歉讓大家久等了。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 第 3 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "苦無與體術",
+          "desc": "動作俐落的連續攻擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "寫輪眼複製",
+          "desc": "看過的招式就能學會，提示時會多顯示一個字的用法。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "雷切",
+          "desc": "手中聚集藍色雷電，像閃電一樣衝刺穿過敵人！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/kakashi.jpg"
+    },
+    {
+      "index": 40,
+      "id": "hinata",
+      "name": "日向雛田",
+      "zhuyin": "ㄖˋ ㄒㄧㄤˋ ㄔㄨˊ ㄊㄧㄢˊ",
+      "alias": "白眼公主",
+      "nick": "雛田・溫柔白眼忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/hinata.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#E1BEE7",
+        "#5E35B1"
+      ],
+      "stars": 3,
+      "story": "深藍色短髮的害羞女孩，擁有能看穿一切的白眼。雖然說話小聲，但為了保護朋友時會變得非常勇敢！",
+      "quote": "我也……想變得更強！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 第 6 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "柔拳",
+          "desc": "輕柔但精準的掌擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "白眼洞察",
+          "desc": "看穿火球路線，紅道預警會提早出現。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "八卦六十四掌",
+          "desc": "連續快速出掌，一口氣打出六十四下！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 4,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/hinata.jpg"
+    },
+    {
+      "index": 41,
+      "id": "shikamaru",
+      "name": "奈良鹿丸",
+      "zhuyin": "ㄋㄞˋ ㄌㄧㄤˊ ㄌㄨˋ ㄨㄢˊ",
+      "alias": "影子軍師",
+      "nick": "鹿丸・天才小軍師",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/shikamaru.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#A1887F",
+        "#3E2723"
+      ],
+      "stars": 3,
+      "story": "綁著高高馬尾、最愛躺著看雲的聰明少年。雖然嘴巴上說「好麻煩」，但腦袋是全班最聰明的，能用影子抓住敵人！",
+      "quote": "真是的，好麻煩啊……",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 第 9 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "苦無與起爆符",
+          "desc": "丟出貼著起爆符的苦無。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "天才策略",
+          "desc": "每場多一次提示機會。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "影子模仿術",
+          "desc": "影子伸長抓住敵人，讓敵人跟著自己一起動、不能攻擊！"
+        }
+      ],
+      "stats": {
+        "power": 3,
+        "speed": 3,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/shikamaru.jpg"
+    },
+    {
+      "index": 42,
+      "id": "rocklee",
+      "name": "洛克李",
+      "zhuyin": "ㄌㄨㄛˋ ㄎㄜˋ ㄌㄧˇ",
+      "alias": "熱血體術忍者",
+      "nick": "洛克李・粗眉少年",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/rocklee.jpg",
+      "atlasCell": {
+        "atlas": 5,
+        "col": 2,
+        "row": 2
+      },
+      "colors": [
+        "#AED581",
+        "#1B5E20"
+      ],
+      "stars": 4,
+      "story": "粗眉毛、穿綠色緊身衣的熱血少年，完全不會忍術和幻術，所以每天努力練習體術！他相信只要努力，就能打敗天才。",
+      "quote": "努力就能超越天才！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 世界關卡",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "木葉旋風",
+          "desc": "快速迴旋踢。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "努力修練",
+          "desc": "閃避成功時，大招能量增加比較多。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "裏蓮華",
+          "desc": "解開負重，用超高速連續踢擊把敵人踢上天！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 5,
+        "defense": 3,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/rocklee.jpg"
+    },
+    {
+      "index": 43,
+      "id": "gaara",
+      "name": "我愛羅",
+      "zhuyin": "ㄨㄛˇ ㄞˋ ㄌㄨㄛˊ",
+      "alias": "砂之守鶴",
+      "nick": "我愛羅・紅髮砂忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "hero",
+      "factionLabel": "正派英雄",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/gaara.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 0,
+        "row": 0
+      },
+      "colors": [
+        "#FFCC80",
+        "#BF360C"
+      ],
+      "stars": 4,
+      "story": "紅色短髮、額頭上有「愛」字、背後背著大葫蘆的砂忍者。他能控制沙子自動保護自己，後來成為保護村子的風影。",
+      "quote": "我會用自己的力量，保護重要的人。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3下 第 3 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "砂手裏劍",
+          "desc": "沙子變成手裏劍射出去。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "砂之盾",
+          "desc": "沙子自動擋住攻擊，每場可以免費擋一次。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "砂瀑大葬",
+          "desc": "大量沙子像海浪一樣淹沒敵人，再用力一握！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 3,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/gaara.jpg"
+    },
+    {
+      "index": 44,
+      "id": "jiraiya",
+      "name": "自來也",
+      "zhuyin": "ㄗˋ ㄌㄞˊ ㄧㄝˇ",
+      "alias": "蛤蟆仙人",
+      "nick": "自來也・白髮仙人",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "mentor",
+      "factionLabel": "導師",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/jiraiya.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 1,
+        "row": 0
+      },
+      "colors": [
+        "#EF9A9A",
+        "#B71C1C"
+      ],
+      "stars": 5,
+      "story": "白色長髮、頭上戴著「油」字護額的仙人，是木葉忍者的師父。他能召喚巨大的蛤蟆，還教會了木葉忍者螺旋能量球！",
+      "quote": "老夫就是傳說中的蛤蟆仙人！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3下 第 6 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "針地藏",
+          "desc": "頭髮變硬像針一樣保護自己並刺向敵人。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "仙人模式",
+          "desc": "進入仙人模式後，所有能力都變強。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "蛤蟆油炎彈",
+          "desc": "和巨大蛤蟆一起噴出火油，再點燃成大火海！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 3,
+        "defense": 4,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/jiraiya.jpg"
+    },
+    {
+      "index": 45,
+      "id": "tsunade",
+      "name": "綱手",
+      "zhuyin": "ㄍㄤ ㄕㄡˇ",
+      "alias": "五代火影",
+      "nick": "綱手・最強醫療忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "mentor",
+      "factionLabel": "導師",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/tsunade.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 2,
+        "row": 0
+      },
+      "colors": [
+        "#C5E1A5",
+        "#558B2F"
+      ],
+      "stars": 4,
+      "story": "金色頭髮的五代火影，是全世界最強的醫療忍者。她的怪力比小櫻還要大，一拳就能打碎巨大的岩石，非常照顧村子裡的大家。",
+      "quote": "火影，就是要保護大家！",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3下 第 9 課",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "怪力拳",
+          "desc": "一拳打出大坑。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "百豪回復",
+          "desc": "愛心減少時會慢慢自動回復。"
+        },
+        {
+          "kind": "專屬大招",
+          "name": "蛞蝓大召喚",
+          "desc": "召喚巨大蛞蝓幫忙治療，同時用怪力震飛敵人！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 3,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/tsunade.jpg"
+    },
+    {
+      "index": 46,
+      "id": "itachi",
+      "name": "宇智波鼬",
+      "zhuyin": "ㄩˇ ㄓˋ ㄅㄛ ㄧㄡˋ",
+      "alias": "寫輪眼天才",
+      "nick": "鼬・神秘黑衣忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/itachi.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 0,
+        "row": 1
+      },
+      "colors": [
+        "#E57373",
+        "#212121"
+      ],
+      "stars": 5,
+      "story": "黑色長髮、穿著紅雲黑袍的神秘忍者，是天才忍者的哥哥。他的萬花筒寫輪眼非常強大，總是安靜又難以捉摸。",
+      "quote": "原諒我吧，這是最後一次了。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 中魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "烏鴉分身",
+          "desc": "化成一群烏鴉飛散，再從背後出現。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "幻術",
+          "desc": "讓對手看到幻覺，題目選項會晃一下，要專心看。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "天照黑炎",
+          "desc": "黑色火焰燒個不停，要看準白光用完美彈反彈回去！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 5,
+        "defense": 3,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/itachi.jpg"
+    },
+    {
+      "index": 47,
+      "id": "orochimaru",
+      "name": "大蛇丸",
+      "zhuyin": "ㄉㄚˋ ㄕㄜˊ ㄨㄢˊ",
+      "alias": "大蛇丸",
+      "nick": "金色蛇眼・蛇之忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/orochimaru.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 1,
+        "row": 1
+      },
+      "colors": [
+        "#B39DDB",
+        "#311B92"
+      ],
+      "stars": 4,
+      "story": "黑色長髮、皮膚白白、眼睛像蛇一樣的危險忍者。他會召喚巨大的蛇，還會使用各種奇怪的禁術，是木葉世界的大魔王之一。",
+      "quote": "呵呵呵……真是有趣的孩子。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3上 世界魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "潛影蛇手",
+          "desc": "袖子裡伸出好幾條蛇咬過來。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "蛇皮替身",
+          "desc": "脫皮逃走，第一次被打敗時會復活一次。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "萬蛇召喚",
+          "desc": "召喚巨大蟒蛇壓過來，要跳起來並連續答對才能擊退！"
+        }
+      ],
+      "stats": {
+        "power": 4,
+        "speed": 4,
+        "defense": 4,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/orochimaru.jpg"
+    },
+    {
+      "index": 48,
+      "id": "pain",
+      "name": "佩恩",
+      "zhuyin": "ㄆㄟˋ ㄣ",
+      "alias": "佩恩六道",
+      "nick": "橘髮・輪迴眼",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/pain.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 2,
+        "row": 1
+      },
+      "colors": [
+        "#B39DDB",
+        "#E65100"
+      ],
+      "stars": 5,
+      "story": "橘色刺蝟頭、眼睛一圈一圈的神秘首領，擁有傳說中的輪迴眼。他能控制六個身體一起作戰，力量非常可怕。",
+      "quote": "感受痛苦吧。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "完成康軒 3下 中魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "黑棒攻擊",
+          "desc": "丟出黑色長棒。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "神羅排斥",
+          "desc": "把靠近的攻擊全部彈開，要用遠距離招式。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "地爆天星",
+          "desc": "把石頭吸到天上變成大球，要連續完美彈反才能破解！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 5,
+        "ult": 4
+      },
+      "gamePortrait": "images/encyclopedia/pain.jpg"
+    },
+    {
+      "index": 49,
+      "id": "madara",
+      "name": "宇智波斑",
+      "zhuyin": "ㄩˇ ㄓˋ ㄅㄛ ㄅㄢ",
+      "alias": "宇智波斑",
+      "nick": "長髮傳說・最強忍者",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/madara.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 0,
+        "row": 2
+      },
+      "colors": [
+        "#EF5350",
+        "#4A0000"
+      ],
+      "stars": 5,
+      "story": "留著黑色長髮、穿著紅色盔甲的傳說忍者，背著一把大團扇。他是木葉忍者村的建立者之一，力量強到能和尾獸對抗。",
+      "quote": "在我面前，你們還太嫩了。",
+      "place": "三年級・木葉忍村世界",
+      "unlockCondition": "收集冊金牌字達 80 個",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "團扇揮擊",
+          "desc": "大團扇一揮，把攻擊反彈回去。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "完全體須佐能乎",
+          "desc": "巨大藍色武士鎧甲保護他，防禦力超高。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "天礙震星",
+          "desc": "從天上召喚巨大隕石，地板會出現大範圍紅圈！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 5,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/madara.jpg"
+    },
+    {
+      "index": 50,
+      "id": "kurama",
+      "name": "九尾妖狐",
+      "zhuyin": "ㄐㄧㄡˇ ㄨㄟˇ ㄧㄠ ㄏㄨˊ",
+      "alias": "九尾妖狐",
+      "nick": "九條尾巴・木葉世界最終魔王",
+      "world": "leaf",
+      "worldLabel": "三年級・木葉世界",
+      "faction": "boss",
+      "factionLabel": "魔王",
+      "status": "future",
+      "unlockedByDefault": false,
+      "portraitPath": "/workspace/spinjitzu-lego-assets/encyclopedia-portraits/kurama.jpg",
+      "atlasCell": {
+        "atlas": 6,
+        "col": 1,
+        "row": 2
+      },
+      "colors": [
+        "#FFB74D",
+        "#E65100"
+      ],
+      "stars": 5,
+      "story": "橘色毛皮、有九條巨大尾巴的妖狐，是傳說中最強的尾獸！其實牠和木葉忍者之間有很深的緣分，是三年級木葉世界最後的大魔王。",
+      "quote": "吼——！讓你見識九尾的力量！",
+      "place": "三年級・木葉世界最後一關",
+      "unlockCondition": "完成康軒 3下 世界魔王挑戰",
+      "moves": [
+        {
+          "kind": "普通攻擊",
+          "name": "狐爪連擊",
+          "desc": "巨大爪子連續揮擊。"
+        },
+        {
+          "kind": "閃避／特性",
+          "name": "九尾狂暴",
+          "desc": "血量剩一半時九條尾巴豎起，攻擊變得更猛。"
+        },
+        {
+          "kind": "魔王絕招",
+          "name": "尾獸玉",
+          "desc": "嘴前聚集巨大黑色能量球丟出來，最後用句卡重組加上螺旋能量球封印！"
+        }
+      ],
+      "stats": {
+        "power": 5,
+        "speed": 4,
+        "defense": 5,
+        "ult": 5
+      },
+      "gamePortrait": "images/encyclopedia/kurama.jpg"
+    }
+  ]
+}

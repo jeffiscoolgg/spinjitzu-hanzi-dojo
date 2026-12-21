@@ -1,0 +1,386 @@
+{
+  "version": "v6-modes",
+  "title": "《旋風漢字忍術道場》v6 三大新模式備料包（忍者切字・卷軸封印・大聲喊忍術）",
+  "status": "packed-and-qa-passed; HOLD — 等 Jeff 試玩完 v5 後再交棒給小J 開工",
+  "basePath": "/workspace/spinjitzu-lego-assets/v6-modes/",
+  "style": "glossy 3D LEGO Ninjago studio render, transparent background",
+  "spec": "/workspace/danny-game-review/v6-new-modes-spec.md",
+  "sourceWordList": "/workspace/danny-game-review/world1-g1s1-verified.json",
+  "assets": [
+    {
+      "id": "v6-slice-target",
+      "mode": "忍者切字",
+      "nameZh": "忍者切字木樁靶（完整）",
+      "file": "v6-slice-target.png",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-slice-target.png",
+      "source": "src/v6-slice-target.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "format": "PNG RGBA",
+      "usage": "飛行中的漢字木樁；遊戲在中央暖色木質空白區疊上目標字或干擾字（建議字高約木樁直徑的 40–45%，深棕色字）。",
+      "charOverlayCenterNormalized": [
+        0.5,
+        0.51
+      ],
+      "blankCenterNote": "中央為空白暖淺木色平面，去背時完整保留，未被打洞。"
+    },
+    {
+      "id": "v6-slice-target-cut",
+      "mode": "忍者切字",
+      "nameZh": "忍者切字木樁靶（斬開）",
+      "file": "v6-slice-target-cut.png",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-slice-target-cut.png",
+      "source": "src/v6-slice-target-cut.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "format": "PNG RGBA",
+      "usage": "切中正確字時替換顯示約 0.4–0.6 秒，兩半沿左上→右下斜線分離並帶金橘斬擊火花；建議兩半再各自向外位移＋旋轉做分離動畫。",
+      "slashDirection": "diagonal top-left to bottom-right"
+    },
+    {
+      "id": "v6-seal-scroll",
+      "mode": "卷軸封印",
+      "nameZh": "忍術封印卷軸（書寫底圖）",
+      "file": "v6-seal-scroll.png",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-seal-scroll.png",
+      "source": "src/v6-seal-scroll.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "PNG RGBA",
+      "writingBoxNormalized": [
+        0.172,
+        0.24,
+        0.66,
+        0.559
+      ],
+      "writingBoxPixels": [
+        176,
+        246,
+        676,
+        572
+      ],
+      "parchmentExtentNormalized": [
+        0.158,
+        0.22,
+        0.689,
+        0.596
+      ],
+      "writingBoxNote": "[x, y, w, h]，以圖片寬高正規化（0–1）。此框位於米黃色羊皮紙內、四周留有安全邊距；手指描寫畫布、淡色字底與筆順動畫請放在此框內並置中。像素座標以 1024×1024 計。",
+      "usage": "Boss 終結或開錯題寶箱時展開；在 writingBox 內顯示淡色字底＋筆順引導，寫完最後一筆召喚元素龍封印。"
+    },
+    {
+      "id": "v6-voice-mic",
+      "mode": "大聲喊忍術",
+      "nameZh": "龍紋忍術麥克風／聲波徽章",
+      "file": "v6-voice-mic.png",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-voice-mic.png",
+      "source": "src/v6-voice-mic.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "format": "PNG RGBA",
+      "usage": "3 格大招語音喊招畫面的麥克風徽章；聆聽中可做輕微縮放脈動，周圍青金聲波環已保留半透明光暈。",
+      "alphaNote": "聲波光暈為半透明 alpha，深色與淺色背景皆無白邊。"
+    }
+  ],
+  "data": [
+    {
+      "id": "v6-slice-confusables",
+      "mode": "忍者切字",
+      "file": "v6-slice-confusables.json",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-slice-confusables.json",
+      "count": 74,
+      "schema": "{ char, zy, lessonId, word, confusables: [3 個相異正體字形近／音近字], difficulty: easy|medium }"
+    },
+    {
+      "id": "v6-voice-homophones",
+      "mode": "大聲喊忍術",
+      "file": "v6-voice-homophones.json",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-voice-homophones.json",
+      "count": 74,
+      "schema": "{ char, zy, word, acceptedTexts: [char, word, 台灣國語同音／近音常用正體字...] }"
+    },
+    {
+      "id": "v6-scroll-strokes-checklist",
+      "mode": "卷軸封印",
+      "file": "v6-scroll-strokes-checklist.json",
+      "path": "/workspace/spinjitzu-lego-assets/v6-modes/v6-scroll-strokes-checklist.json",
+      "count": 74,
+      "schema": "{ char, unicode, zy, lessonId, strokeCount, tier: early(1-5)|mid(6-9)|boss(10+) }",
+      "strokeCountSource": "教育部《國語小字典》總筆畫數"
+    }
+  ],
+  "qaSheet": "/workspace/spinjitzu-lego-assets/v6-modes/qa-v6-modes-sheet.jpg",
+  "sealScrollVariants": [
+    {
+      "id": "scroll-01-fire-dragon",
+      "name": "赤焰火龍卷軸",
+      "theme": "fire-dragon",
+      "file": "scrolls/scroll-01-fire-dragon.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.186,
+        0.216,
+        0.63,
+        0.579
+      ],
+      "writingBoxPixels": [
+        190,
+        221,
+        645,
+        593
+      ],
+      "weight": 1,
+      "sampleChar": "火",
+      "bytes": 285100,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-02-lightning-storm",
+      "name": "閃電雷龍卷軸",
+      "theme": "lightning-storm",
+      "file": "scrolls/scroll-02-lightning-storm.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.191,
+        0.231,
+        0.622,
+        0.539
+      ],
+      "writingBoxPixels": [
+        196,
+        237,
+        637,
+        552
+      ],
+      "weight": 1,
+      "sampleChar": "雷",
+      "bytes": 242761,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-03-ice-frost",
+      "name": "寒冰霜雪卷軸",
+      "theme": "ice-frost",
+      "file": "scrolls/scroll-03-ice-frost.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.155,
+        0.21,
+        0.699,
+        0.589
+      ],
+      "writingBoxPixels": [
+        159,
+        215,
+        716,
+        603
+      ],
+      "weight": 1,
+      "sampleChar": "水",
+      "bytes": 284977,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-04-earth-rock",
+      "name": "大地巨岩卷軸",
+      "theme": "earth-rock",
+      "file": "scrolls/scroll-04-earth-rock.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.164,
+        0.224,
+        0.69,
+        0.571
+      ],
+      "writingBoxPixels": [
+        168,
+        229,
+        707,
+        585
+      ],
+      "weight": 1,
+      "sampleChar": "山",
+      "bytes": 271051,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-05-energy-green",
+      "name": "翠綠旋風卷軸",
+      "theme": "energy-green",
+      "file": "scrolls/scroll-05-energy-green.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.149,
+        0.219,
+        0.71,
+        0.58
+      ],
+      "writingBoxPixels": [
+        153,
+        224,
+        727,
+        594
+      ],
+      "weight": 1,
+      "sampleChar": "風",
+      "bytes": 262798,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-06-master-bamboo",
+      "name": "吳大師竹韻卷軸",
+      "theme": "master-bamboo",
+      "file": "scrolls/scroll-06-master-bamboo.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.17,
+        0.216,
+        0.667,
+        0.599
+      ],
+      "writingBoxPixels": [
+        174,
+        221,
+        683,
+        613
+      ],
+      "weight": 1,
+      "sampleChar": "木",
+      "bytes": 284366,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-07-golden-dragon",
+      "name": "黃金龍神卷軸",
+      "theme": "golden-dragon",
+      "file": "scrolls/scroll-07-golden-dragon.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.171,
+        0.203,
+        0.666,
+        0.604
+      ],
+      "writingBoxPixels": [
+        175,
+        208,
+        682,
+        619
+      ],
+      "weight": 1,
+      "sampleChar": "龍",
+      "bytes": 276916,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-08-pirate-treasure",
+      "name": "海賊寶藏卷軸",
+      "theme": "pirate-treasure",
+      "file": "scrolls/scroll-08-pirate-treasure.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.173,
+        0.21,
+        0.662,
+        0.602
+      ],
+      "writingBoxPixels": [
+        177,
+        215,
+        678,
+        616
+      ],
+      "weight": 1,
+      "sampleChar": "日",
+      "bytes": 280709,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-09-leaf-sakura",
+      "name": "木葉櫻花卷軸",
+      "theme": "leaf-sakura",
+      "file": "scrolls/scroll-09-leaf-sakura.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.203,
+        0.244,
+        0.609,
+        0.536
+      ],
+      "writingBoxPixels": [
+        208,
+        250,
+        624,
+        549
+      ],
+      "weight": 1,
+      "sampleChar": "月",
+      "bytes": 281143,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    },
+    {
+      "id": "scroll-10-starlight-shadow",
+      "name": "星辰夜忍卷軸",
+      "theme": "starlight-shadow",
+      "file": "scrolls/scroll-10-starlight-shadow.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "writingBoxNormalized": [
+        0.164,
+        0.209,
+        0.674,
+        0.607
+      ],
+      "writingBoxPixels": [
+        168,
+        214,
+        690,
+        622
+      ],
+      "weight": 1,
+      "sampleChar": "星",
+      "bytes": 286529,
+      "storedFormat": "PNG palette (P) with tRNS transparency; converts cleanly to RGBA"
+    }
+  ],
+  "sealScrollSelectionRule": "uniform-random-no-immediate-repeat",
+  "sealScrollVariantsNote": "卷軸封印模式每次隨機抽 1 款卷軸底圖（10 款等權重，且不與上一次相同）；writingBoxNormalized 為 [x, y, w, h]（0–1，1024×1024），框內 100% 像素 alpha=255 且為亮色羊皮紙，淡色字底、九宮格與筆順引導請置中放在此框內。",
+  "sealScrollVariantsQaSheet": "/workspace/spinjitzu-lego-assets/v6-modes/qa-v6-scrolls-10.jpg"
+}

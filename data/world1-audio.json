@@ -1,0 +1,4417 @@
+{
+  "version": "v5.5-world1-audio",
+  "source": "/workspace/danny-game-review/world1-g1s1-audio-script.json",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "engine": "edge-tts 7.4.2 (Microsoft neural TTS)",
+  "format": "MP3 24kHz mono 48kbps (與遊戲現有 audio/voice/*.mp3 相同規格；聲紋比對確認現有 v5 語音也是 zh-TW-HsiaoChenNeural)",
+  "pacing": {
+    "char": "-10%",
+    "others (lesson_intro/word/repeat/fill/order/world_intro/boss)": "-5%"
+  },
+  "basePath": "/workspace/spinjitzu-lego-assets/v5.5-world1-audio/",
+  "fileNaming": "沿用腳本 filename 欄位（= id + .mp3），全部平放在 basePath",
+  "totalFiles": 268,
+  "totalBytes": 3544600,
+  "categoryCounts": {
+    "lesson_intro": 6,
+    "char": 74,
+    "word": 61,
+    "repeat": 74,
+    "fill": 36,
+    "order": 15,
+    "world_intro": 1,
+    "boss": 1
+  },
+  "polyphoneNotes": [
+    "和：本課 6 段含「和」的音檔（w1_char_23、w1_word_18、w1_repeat_23、w1_fill_13、w1_fill_18、w1_order_05）TTS 原本都讀 ㄏㄜˊ；已改用同音字「漢」送入 TTS，音高曲線為下降的四聲，確認讀 ㄏㄢˋ。",
+    "什：單字 w1_char_53 與 w1_repeat_53 開頭的「什」TTS 原本讀 ㄕˊ（接近「十」）；已改用「神」讀出 ㄕㄣˊ。「什麼」一詞在詞語與句子中原本就讀 ㄕㄣˊ ˙ㄇㄜ，未更動。",
+    "麼：單字 w1_char_54 與 w1_repeat_54 開頭的「麼」TTS 原本讀成接近 ㄇㄛ；已用「那麼」中的輕聲 ˙ㄇㄜ 音節剪接替換。",
+    "誰：確認讀台灣標準 ㄕㄟˊ（二聲上升，與 ㄕㄨㄟˋ 的「水」不同）。",
+    "的／了／們：單字音檔共振峰與輕聲詞（大的、來了、你們）中的輕聲音節一致，讀 ˙ㄉㄜ、˙ㄌㄜ、˙ㄇㄣ，未更動。",
+    "長 ㄔㄤˊ、不 ㄅㄨˋ、子 ㄗˇ、個 ㄍㄜˋ、啊 ㄚ：單字讀音與 zhuyinHint 相符。",
+    "w1_repeat_55「不，不同！」：腳本 zhuyinHint 把逗號前的「不」標為 ㄅㄨˊ，但逗號前的「不」屬單念，標準讀 ㄅㄨˋ；TTS 在逗號處停頓並讀 ㄅㄨˋ（四聲下降），後面的「不同」讀 ㄅㄨˋ ㄊㄨㄥˊ。保留原音，建議之後把腳本提示改為 ㄅㄨˋ。",
+    "w1_lesson_02 原文「第二課，這是誰的?。」：送入 TTS 的文字整理為「第二課，這是誰的？」，聽起來沒有差別。",
+    "此版本 edge-tts 不支援 SSML：直接輸入 <speak><phoneme> 會被逐字唸出來，因此改用同音字與剪接處理。"
+  ],
+  "validation": {
+    "allScriptEntriesPresent": true,
+    "ffprobe": "268/268 皆為 mp3、24000Hz、mono、48kbps；檔案大小皆 > 1000 bytes；長度皆在 0.15–15 秒之間（1.848–5.352 秒，含 TTS 頭尾靜音）",
+    "zeroByteOrFailed": 0,
+    "loudness": "每檔峰值皆 >= 0.33（滿刻度 1.0），實際語音長度 0.19–4.28 秒",
+    "asr": "以 faster-whisper small 轉錄全部 268 檔做抽查；少數單字被辨識成同音字或英文（例如 拍→Bye、外→為什麼），經頻譜檢查皆為正常語音，屬辨識誤差"
+  },
+  "entries": [
+    {
+      "id": "w1_lesson_01",
+      "file": "w1_lesson_01.mp3",
+      "category": "lesson_intro",
+      "text": "第一課，拍拍手。",
+      "zhuyinHint": "ㄉㄧˋ ㄧ ㄎㄜˋ ㄆㄞ ㄆㄞ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 15696,
+      "durationSec": 2.616,
+      "spokenText": "第一課，拍拍手。",
+      "spokenOverride": null,
+      "usedBy": [
+        "lesson1_intro"
+      ],
+      "asrCheck": "第一刻,拍拍手"
+    },
+    {
+      "id": "w1_lesson_02",
+      "file": "w1_lesson_02.mp3",
+      "category": "lesson_intro",
+      "text": "第二課，這是誰的?。",
+      "zhuyinHint": "ㄉㄧˋ ㄦˋ ㄎㄜˋ ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 16848,
+      "durationSec": 2.808,
+      "spokenText": "第二課，這是誰的？",
+      "spokenOverride": {
+        "type": "punctuation-cleanup",
+        "spokenText": "第二課，這是誰的？",
+        "reason": "原稿文字「這是誰的?。」有多餘的「。」且用半形問號，朗讀文字改為「這是誰的？」；發音不變"
+      },
+      "usedBy": [
+        "lesson2_intro"
+      ],
+      "asrCheck": "第二课,这是谁的?"
+    },
+    {
+      "id": "w1_lesson_03",
+      "file": "w1_lesson_03.mp3",
+      "category": "lesson_intro",
+      "text": "第三課，秋千。",
+      "zhuyinHint": "ㄉㄧˋ ㄙㄢ ㄎㄜˋ ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 15408,
+      "durationSec": 2.568,
+      "spokenText": "第三課，秋千。",
+      "spokenOverride": null,
+      "usedBy": [
+        "lesson3_intro"
+      ],
+      "asrCheck": "第三課,求籤"
+    },
+    {
+      "id": "w1_lesson_04",
+      "file": "w1_lesson_04.mp3",
+      "category": "lesson_intro",
+      "text": "第四課，大個子，小個子。",
+      "zhuyinHint": "ㄉㄧˋ ㄙˋ ㄎㄜˋ ㄉㄚˋ ㄍㄜˋ ˙ㄗ ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 22176,
+      "durationSec": 3.696,
+      "spokenText": "第四課，大個子，小個子。",
+      "spokenOverride": null,
+      "usedBy": [
+        "lesson4_intro"
+      ],
+      "asrCheck": "第四課 大個子 小個子"
+    },
+    {
+      "id": "w1_lesson_05",
+      "file": "w1_lesson_05.mp3",
+      "category": "lesson_intro",
+      "text": "第五課，比一比。",
+      "zhuyinHint": "ㄉㄧˋ ㄨˇ ㄎㄜˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+      "rate": "-5%",
+      "bytes": 15552,
+      "durationSec": 2.592,
+      "spokenText": "第五課，比一比。",
+      "spokenOverride": null,
+      "usedBy": [
+        "lesson5_intro"
+      ],
+      "asrCheck": "第五课,笔一笔"
+    },
+    {
+      "id": "w1_lesson_06",
+      "file": "w1_lesson_06.mp3",
+      "category": "lesson_intro",
+      "text": "第六課，小路。",
+      "zhuyinHint": "ㄉㄧˋ ㄌㄧㄡˋ ㄎㄜˋ ㄒㄧㄠˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 15120,
+      "durationSec": 2.52,
+      "spokenText": "第六課，小路。",
+      "spokenOverride": null,
+      "usedBy": [
+        "lesson6_intro"
+      ],
+      "asrCheck": "第 6 课 小路"
+    },
+    {
+      "id": "w1_char_01",
+      "file": "w1_char_01.mp3",
+      "category": "char",
+      "text": "拍",
+      "zhuyinHint": "ㄆㄞ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "拍",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:拍"
+      ],
+      "asrCheck": "Bye!"
+    },
+    {
+      "id": "w1_char_02",
+      "file": "w1_char_02.mp3",
+      "category": "char",
+      "text": "手",
+      "zhuyinHint": "ㄕㄡˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "手",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:手"
+      ],
+      "asrCheck": "show"
+    },
+    {
+      "id": "w1_char_03",
+      "file": "w1_char_03.mp3",
+      "category": "char",
+      "text": "左",
+      "zhuyinHint": "ㄗㄨㄛˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "左",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:左"
+      ],
+      "asrCheck": "做"
+    },
+    {
+      "id": "w1_char_04",
+      "file": "w1_char_04.mp3",
+      "category": "char",
+      "text": "右",
+      "zhuyinHint": "ㄧㄡˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "右",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:右"
+      ],
+      "asrCheck": "有"
+    },
+    {
+      "id": "w1_char_05",
+      "file": "w1_char_05.mp3",
+      "category": "char",
+      "text": "你",
+      "zhuyinHint": "ㄋㄧˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "你",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:你"
+      ],
+      "asrCheck": "2"
+    },
+    {
+      "id": "w1_char_06",
+      "file": "w1_char_06.mp3",
+      "category": "char",
+      "text": "他",
+      "zhuyinHint": "ㄊㄚ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "他",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:他"
+      ],
+      "asrCheck": "他"
+    },
+    {
+      "id": "w1_char_07",
+      "file": "w1_char_07.mp3",
+      "category": "char",
+      "text": "也",
+      "zhuyinHint": "ㄧㄝˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "也",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:也"
+      ],
+      "asrCheck": "也"
+    },
+    {
+      "id": "w1_char_08",
+      "file": "w1_char_08.mp3",
+      "category": "char",
+      "text": "上",
+      "zhuyinHint": "ㄕㄤˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "上",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:上"
+      ],
+      "asrCheck": "上"
+    },
+    {
+      "id": "w1_char_09",
+      "file": "w1_char_09.mp3",
+      "category": "char",
+      "text": "下",
+      "zhuyinHint": "ㄒㄧㄚˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "下",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:下"
+      ],
+      "asrCheck": "下"
+    },
+    {
+      "id": "w1_char_10",
+      "file": "w1_char_10.mp3",
+      "category": "char",
+      "text": "這",
+      "zhuyinHint": "ㄓㄜˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "這",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:這"
+      ],
+      "asrCheck": "这"
+    },
+    {
+      "id": "w1_char_11",
+      "file": "w1_char_11.mp3",
+      "category": "char",
+      "text": "是",
+      "zhuyinHint": "ㄕˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "是",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:是"
+      ],
+      "asrCheck": "是"
+    },
+    {
+      "id": "w1_char_12",
+      "file": "w1_char_12.mp3",
+      "category": "char",
+      "text": "誰",
+      "zhuyinHint": "ㄕㄟˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "誰",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:誰"
+      ],
+      "asrCheck": "谁?"
+    },
+    {
+      "id": "w1_char_13",
+      "file": "w1_char_13.mp3",
+      "category": "char",
+      "text": "的",
+      "zhuyinHint": "˙ㄉㄜ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "的",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:的"
+      ],
+      "asrCheck": "的"
+    },
+    {
+      "id": "w1_char_14",
+      "file": "w1_char_14.mp3",
+      "category": "char",
+      "text": "我",
+      "zhuyinHint": "ㄨㄛˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "我",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:我"
+      ],
+      "asrCheck": "我"
+    },
+    {
+      "id": "w1_char_15",
+      "file": "w1_char_15.mp3",
+      "category": "char",
+      "text": "分",
+      "zhuyinHint": "ㄈㄣ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "分",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:分"
+      ],
+      "asrCheck": "分"
+    },
+    {
+      "id": "w1_char_16",
+      "file": "w1_char_16.mp3",
+      "category": "char",
+      "text": "好",
+      "zhuyinHint": "ㄏㄠˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "好",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:好"
+      ],
+      "asrCheck": "好"
+    },
+    {
+      "id": "w1_char_17",
+      "file": "w1_char_17.mp3",
+      "category": "char",
+      "text": "了",
+      "zhuyinHint": "˙ㄌㄜ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "了",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:了"
+      ],
+      "asrCheck": "2. 冷"
+    },
+    {
+      "id": "w1_char_18",
+      "file": "w1_char_18.mp3",
+      "category": "char",
+      "text": "啊",
+      "zhuyinHint": "ㄚ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "啊",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:啊",
+        "word:啊"
+      ],
+      "asrCheck": "啊?"
+    },
+    {
+      "id": "w1_char_19",
+      "file": "w1_char_19.mp3",
+      "category": "char",
+      "text": "多",
+      "zhuyinHint": "ㄉㄨㄛ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "多",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:多"
+      ],
+      "asrCheck": "多"
+    },
+    {
+      "id": "w1_char_20",
+      "file": "w1_char_20.mp3",
+      "category": "char",
+      "text": "個",
+      "zhuyinHint": "ㄍㄜˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "個",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:個"
+      ],
+      "asrCheck": "各"
+    },
+    {
+      "id": "w1_char_21",
+      "file": "w1_char_21.mp3",
+      "category": "char",
+      "text": "秋",
+      "zhuyinHint": "ㄑㄧㄡ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "秋",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:秋"
+      ],
+      "asrCheck": "秋"
+    },
+    {
+      "id": "w1_char_22",
+      "file": "w1_char_22.mp3",
+      "category": "char",
+      "text": "千",
+      "zhuyinHint": "ㄑㄧㄢ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "千",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:千"
+      ],
+      "asrCheck": "签"
+    },
+    {
+      "id": "w1_char_23",
+      "file": "w1_char_23.mp3",
+      "category": "char",
+      "text": "和",
+      "zhuyinHint": "ㄏㄢˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "漢",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "漢",
+        "reason": "和 單字：TTS 原讀 ㄏㄜˊ（與「河」音檔完全相同），改用同音字「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "char:和"
+      ],
+      "asrCheck": "恨"
+    },
+    {
+      "id": "w1_char_24",
+      "file": "w1_char_24.mp3",
+      "category": "char",
+      "text": "玩",
+      "zhuyinHint": "ㄨㄢˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "玩",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:玩"
+      ],
+      "asrCheck": "完"
+    },
+    {
+      "id": "w1_char_25",
+      "file": "w1_char_25.mp3",
+      "category": "char",
+      "text": "陪",
+      "zhuyinHint": "ㄆㄟˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "陪",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:陪"
+      ],
+      "asrCheck": "呸"
+    },
+    {
+      "id": "w1_char_26",
+      "file": "w1_char_26.mp3",
+      "category": "char",
+      "text": "高",
+      "zhuyinHint": "ㄍㄠ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "高",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:高"
+      ],
+      "asrCheck": "Go!"
+    },
+    {
+      "id": "w1_char_27",
+      "file": "w1_char_27.mp3",
+      "category": "char",
+      "text": "山",
+      "zhuyinHint": "ㄕㄢ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "山",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:山"
+      ],
+      "asrCheck": "山"
+    },
+    {
+      "id": "w1_char_28",
+      "file": "w1_char_28.mp3",
+      "category": "char",
+      "text": "到",
+      "zhuyinHint": "ㄉㄠˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "到",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:到"
+      ],
+      "asrCheck": "到"
+    },
+    {
+      "id": "w1_char_29",
+      "file": "w1_char_29.mp3",
+      "category": "char",
+      "text": "大",
+      "zhuyinHint": "ㄉㄚˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "大",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:大"
+      ],
+      "asrCheck": "大"
+    },
+    {
+      "id": "w1_char_30",
+      "file": "w1_char_30.mp3",
+      "category": "char",
+      "text": "海",
+      "zhuyinHint": "ㄏㄞˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "海",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:海"
+      ],
+      "asrCheck": "Hi"
+    },
+    {
+      "id": "w1_char_31",
+      "file": "w1_char_31.mp3",
+      "category": "char",
+      "text": "朋",
+      "zhuyinHint": "ㄆㄥˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "朋",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:朋"
+      ],
+      "asrCheck": "彭"
+    },
+    {
+      "id": "w1_char_32",
+      "file": "w1_char_32.mp3",
+      "category": "char",
+      "text": "友",
+      "zhuyinHint": "ㄧㄡˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "友",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:友"
+      ],
+      "asrCheck": "有"
+    },
+    {
+      "id": "w1_char_33",
+      "file": "w1_char_33.mp3",
+      "category": "char",
+      "text": "們",
+      "zhuyinHint": "˙ㄇㄣ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "們",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:們"
+      ],
+      "asrCheck": "慢"
+    },
+    {
+      "id": "w1_char_34",
+      "file": "w1_char_34.mp3",
+      "category": "char",
+      "text": "起",
+      "zhuyinHint": "ㄑㄧˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "起",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:起"
+      ],
+      "asrCheck": "起"
+    },
+    {
+      "id": "w1_char_35",
+      "file": "w1_char_35.mp3",
+      "category": "char",
+      "text": "子",
+      "zhuyinHint": "ㄗˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "子",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:子"
+      ],
+      "asrCheck": "子"
+    },
+    {
+      "id": "w1_char_36",
+      "file": "w1_char_36.mp3",
+      "category": "char",
+      "text": "小",
+      "zhuyinHint": "ㄒㄧㄠˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "小",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:小"
+      ],
+      "asrCheck": "小"
+    },
+    {
+      "id": "w1_char_37",
+      "file": "w1_char_37.mp3",
+      "category": "char",
+      "text": "課",
+      "zhuyinHint": "ㄎㄜˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "課",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:課"
+      ],
+      "asrCheck": "客"
+    },
+    {
+      "id": "w1_char_38",
+      "file": "w1_char_38.mp3",
+      "category": "char",
+      "text": "兩",
+      "zhuyinHint": "ㄌㄧㄤˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "兩",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:兩"
+      ],
+      "asrCheck": "2"
+    },
+    {
+      "id": "w1_char_39",
+      "file": "w1_char_39.mp3",
+      "category": "char",
+      "text": "人",
+      "zhuyinHint": "ㄖㄣˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "人",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:人"
+      ],
+      "asrCheck": "人"
+    },
+    {
+      "id": "w1_char_40",
+      "file": "w1_char_40.mp3",
+      "category": "char",
+      "text": "拉",
+      "zhuyinHint": "ㄌㄚ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "拉",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:拉"
+      ],
+      "asrCheck": "拉"
+    },
+    {
+      "id": "w1_char_41",
+      "file": "w1_char_41.mp3",
+      "category": "char",
+      "text": "看",
+      "zhuyinHint": "ㄎㄢˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "看",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:看"
+      ],
+      "asrCheck": "看"
+    },
+    {
+      "id": "w1_char_42",
+      "file": "w1_char_42.mp3",
+      "category": "char",
+      "text": "找",
+      "zhuyinHint": "ㄓㄠˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "找",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:找"
+      ],
+      "asrCheck": "找"
+    },
+    {
+      "id": "w1_char_43",
+      "file": "w1_char_43.mp3",
+      "category": "char",
+      "text": "隻",
+      "zhuyinHint": "ㄓ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "隻",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:隻"
+      ],
+      "asrCheck": "只"
+    },
+    {
+      "id": "w1_char_44",
+      "file": "w1_char_44.mp3",
+      "category": "char",
+      "text": "青",
+      "zhuyinHint": "ㄑㄧㄥ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "青",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:青"
+      ],
+      "asrCheck": "请"
+    },
+    {
+      "id": "w1_char_45",
+      "file": "w1_char_45.mp3",
+      "category": "char",
+      "text": "蛙",
+      "zhuyinHint": "ㄨㄚ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "蛙",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:蛙"
+      ],
+      "asrCheck": "哇"
+    },
+    {
+      "id": "w1_char_46",
+      "file": "w1_char_46.mp3",
+      "category": "char",
+      "text": "開",
+      "zhuyinHint": "ㄎㄞ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "開",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:開"
+      ],
+      "asrCheck": "开"
+    },
+    {
+      "id": "w1_char_47",
+      "file": "w1_char_47.mp3",
+      "category": "char",
+      "text": "心",
+      "zhuyinHint": "ㄒㄧㄣ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "心",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:心"
+      ],
+      "asrCheck": "新"
+    },
+    {
+      "id": "w1_char_48",
+      "file": "w1_char_48.mp3",
+      "category": "char",
+      "text": "比",
+      "zhuyinHint": "ㄅㄧˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "比",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:比"
+      ],
+      "asrCheck": "B"
+    },
+    {
+      "id": "w1_char_49",
+      "file": "w1_char_49.mp3",
+      "category": "char",
+      "text": "門",
+      "zhuyinHint": "ㄇㄣˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "門",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:門"
+      ],
+      "asrCheck": "门"
+    },
+    {
+      "id": "w1_char_50",
+      "file": "w1_char_50.mp3",
+      "category": "char",
+      "text": "裡",
+      "zhuyinHint": "ㄌㄧˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "裡",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:裡"
+      ],
+      "asrCheck": "禮"
+    },
+    {
+      "id": "w1_char_51",
+      "file": "w1_char_51.mp3",
+      "category": "char",
+      "text": "外",
+      "zhuyinHint": "ㄨㄞˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "外",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:外"
+      ],
+      "asrCheck": "為什麼?"
+    },
+    {
+      "id": "w1_char_52",
+      "file": "w1_char_52.mp3",
+      "category": "char",
+      "text": "有",
+      "zhuyinHint": "ㄧㄡˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "有",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:有"
+      ],
+      "asrCheck": "有"
+    },
+    {
+      "id": "w1_char_53",
+      "file": "w1_char_53.mp3",
+      "category": "char",
+      "text": "什",
+      "zhuyinHint": "ㄕㄣˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "神",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "神",
+        "reason": "什 單字：TTS 原讀 ㄕˊ（與「十」幾乎相同），改用同音字「神」讀出 ㄕㄣˊ"
+      },
+      "usedBy": [
+        "char:什"
+      ],
+      "asrCheck": "神"
+    },
+    {
+      "id": "w1_char_54",
+      "file": "w1_char_54.mp3",
+      "category": "char",
+      "text": "麼",
+      "zhuyinHint": "˙ㄇㄜ",
+      "rate": "-10%",
+      "bytes": 11756,
+      "durationSec": 1.92,
+      "spokenText": "麼",
+      "spokenOverride": {
+        "type": "neutral-tone splice",
+        "reason": "單念「麼」時 TTS 讀成接近「摸」ㄇㄛ（F2≈890Hz，與「摸」相近），不是輕聲 ˙ㄇㄜ（ㄜ 的 F2≈1400–1470Hz）",
+        "method": "從同一語音「那麼」的第二個字（輕聲 ˙ㄇㄜ）剪出音節，作為單字音檔",
+        "carrier": "那麼",
+        "carrierRate": "-10%",
+        "detail": {
+          "carrier": "那麼",
+          "rate": "-10%",
+          "cutFromSec": 0.44,
+          "segLenSec": 0.25,
+          "totalLenSec": 1.872,
+          "nativeLenSec": 1.872
+        }
+      },
+      "usedBy": [
+        "char:麼"
+      ],
+      "asrCheck": "嘛"
+    },
+    {
+      "id": "w1_char_55",
+      "file": "w1_char_55.mp3",
+      "category": "char",
+      "text": "不",
+      "zhuyinHint": "ㄅㄨˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "不",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:不"
+      ],
+      "asrCheck": "不"
+    },
+    {
+      "id": "w1_char_56",
+      "file": "w1_char_56.mp3",
+      "category": "char",
+      "text": "同",
+      "zhuyinHint": "ㄊㄨㄥˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "同",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:同"
+      ],
+      "asrCheck": "统"
+    },
+    {
+      "id": "w1_char_57",
+      "file": "w1_char_57.mp3",
+      "category": "char",
+      "text": "早",
+      "zhuyinHint": "ㄗㄠˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "早",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:早"
+      ],
+      "asrCheck": "早"
+    },
+    {
+      "id": "w1_char_58",
+      "file": "w1_char_58.mp3",
+      "category": "char",
+      "text": "晚",
+      "zhuyinHint": "ㄨㄢˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "晚",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:晚"
+      ],
+      "asrCheck": "1"
+    },
+    {
+      "id": "w1_char_59",
+      "file": "w1_char_59.mp3",
+      "category": "char",
+      "text": "王",
+      "zhuyinHint": "ㄨㄤˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "王",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:王"
+      ],
+      "asrCheck": "王"
+    },
+    {
+      "id": "w1_char_60",
+      "file": "w1_char_60.mp3",
+      "category": "char",
+      "text": "主",
+      "zhuyinHint": "ㄓㄨˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "主",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:主"
+      ],
+      "asrCheck": "choo"
+    },
+    {
+      "id": "w1_char_61",
+      "file": "w1_char_61.mp3",
+      "category": "char",
+      "text": "又",
+      "zhuyinHint": "ㄧㄡˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "又",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:又"
+      ],
+      "asrCheck": "有"
+    },
+    {
+      "id": "w1_char_62",
+      "file": "w1_char_62.mp3",
+      "category": "char",
+      "text": "路",
+      "zhuyinHint": "ㄌㄨˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "路",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:路"
+      ],
+      "asrCheck": "錄"
+    },
+    {
+      "id": "w1_char_63",
+      "file": "w1_char_63.mp3",
+      "category": "char",
+      "text": "長",
+      "zhuyinHint": "ㄔㄤˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "長",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:長"
+      ],
+      "asrCheck": "長"
+    },
+    {
+      "id": "w1_char_64",
+      "file": "w1_char_64.mp3",
+      "category": "char",
+      "text": "白",
+      "zhuyinHint": "ㄅㄞˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "白",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:白"
+      ],
+      "asrCheck": "拜拜!"
+    },
+    {
+      "id": "w1_char_65",
+      "file": "w1_char_65.mp3",
+      "category": "char",
+      "text": "花",
+      "zhuyinHint": "ㄏㄨㄚ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "花",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:花"
+      ],
+      "asrCheck": "花"
+    },
+    {
+      "id": "w1_char_66",
+      "file": "w1_char_66.mp3",
+      "category": "char",
+      "text": "紅",
+      "zhuyinHint": "ㄏㄨㄥˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "紅",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:紅"
+      ],
+      "asrCheck": "红"
+    },
+    {
+      "id": "w1_char_67",
+      "file": "w1_char_67.mp3",
+      "category": "char",
+      "text": "走",
+      "zhuyinHint": "ㄗㄡˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "走",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:走"
+      ],
+      "asrCheck": "走"
+    },
+    {
+      "id": "w1_char_68",
+      "file": "w1_char_68.mp3",
+      "category": "char",
+      "text": "在",
+      "zhuyinHint": "ㄗㄞˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "在",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:在"
+      ],
+      "asrCheck": "再見"
+    },
+    {
+      "id": "w1_char_69",
+      "file": "w1_char_69.mp3",
+      "category": "char",
+      "text": "向",
+      "zhuyinHint": "ㄒㄧㄤˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "向",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:向"
+      ],
+      "asrCheck": "向"
+    },
+    {
+      "id": "w1_char_70",
+      "file": "w1_char_70.mp3",
+      "category": "char",
+      "text": "說",
+      "zhuyinHint": "ㄕㄨㄛ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "說",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:說"
+      ],
+      "asrCheck": "说"
+    },
+    {
+      "id": "w1_char_71",
+      "file": "w1_char_71.mp3",
+      "category": "char",
+      "text": "朵",
+      "zhuyinHint": "ㄉㄨㄛˇ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "朵",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:朵"
+      ],
+      "asrCheck": "多"
+    },
+    {
+      "id": "w1_char_72",
+      "file": "w1_char_72.mp3",
+      "category": "char",
+      "text": "從",
+      "zhuyinHint": "ㄘㄨㄥˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "從",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:從"
+      ],
+      "asrCheck": "从"
+    },
+    {
+      "id": "w1_char_73",
+      "file": "w1_char_73.mp3",
+      "category": "char",
+      "text": "頭",
+      "zhuyinHint": "ㄊㄡˊ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "頭",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:頭"
+      ],
+      "asrCheck": "頭"
+    },
+    {
+      "id": "w1_char_74",
+      "file": "w1_char_74.mp3",
+      "category": "char",
+      "text": "那",
+      "zhuyinHint": "ㄋㄚˋ",
+      "rate": "-10%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "那",
+      "spokenOverride": null,
+      "usedBy": [
+        "char:那"
+      ],
+      "asrCheck": "那"
+    },
+    {
+      "id": "w1_word_01",
+      "file": "w1_word_01.mp3",
+      "category": "word",
+      "text": "拍手",
+      "zhuyinHint": "ㄆㄞ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "拍手",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:拍"
+      ],
+      "asrCheck": "拍手"
+    },
+    {
+      "id": "w1_word_02",
+      "file": "w1_word_02.mp3",
+      "category": "word",
+      "text": "左手",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "左手",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:手",
+        "word:左"
+      ],
+      "asrCheck": "做秀"
+    },
+    {
+      "id": "w1_word_03",
+      "file": "w1_word_03.mp3",
+      "category": "word",
+      "text": "右手",
+      "zhuyinHint": "ㄧㄡˋ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "右手",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:右"
+      ],
+      "asrCheck": "右手"
+    },
+    {
+      "id": "w1_word_04",
+      "file": "w1_word_04.mp3",
+      "category": "word",
+      "text": "你好",
+      "zhuyinHint": "ㄋㄧˇ ㄏㄠˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "你好",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:你"
+      ],
+      "asrCheck": "你好"
+    },
+    {
+      "id": "w1_word_05",
+      "file": "w1_word_05.mp3",
+      "category": "word",
+      "text": "他們",
+      "zhuyinHint": "ㄊㄚ ˙ㄇㄣ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "他們",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:他"
+      ],
+      "asrCheck": "他們"
+    },
+    {
+      "id": "w1_word_06",
+      "file": "w1_word_06.mp3",
+      "category": "word",
+      "text": "也好",
+      "zhuyinHint": "ㄧㄝˇ ㄏㄠˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "也好",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:也"
+      ],
+      "asrCheck": "也好。"
+    },
+    {
+      "id": "w1_word_07",
+      "file": "w1_word_07.mp3",
+      "category": "word",
+      "text": "上下",
+      "zhuyinHint": "ㄕㄤˋ ㄒㄧㄚˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "上下",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:上",
+        "word:下"
+      ],
+      "asrCheck": "上下"
+    },
+    {
+      "id": "w1_word_08",
+      "file": "w1_word_08.mp3",
+      "category": "word",
+      "text": "這裡",
+      "zhuyinHint": "ㄓㄜˋ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "這裡",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:這"
+      ],
+      "asrCheck": "这里。"
+    },
+    {
+      "id": "w1_word_09",
+      "file": "w1_word_09.mp3",
+      "category": "word",
+      "text": "是誰",
+      "zhuyinHint": "ㄕˋ ㄕㄟˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "是誰",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:是",
+        "word:誰"
+      ],
+      "asrCheck": "是誰?"
+    },
+    {
+      "id": "w1_word_10",
+      "file": "w1_word_10.mp3",
+      "category": "word",
+      "text": "我的",
+      "zhuyinHint": "ㄨㄛˇ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "我的",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:的"
+      ],
+      "asrCheck": "我的"
+    },
+    {
+      "id": "w1_word_11",
+      "file": "w1_word_11.mp3",
+      "category": "word",
+      "text": "我們",
+      "zhuyinHint": "ㄨㄛˇ ˙ㄇㄣ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "我們",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:我",
+        "word:們"
+      ],
+      "asrCheck": "我們"
+    },
+    {
+      "id": "w1_word_12",
+      "file": "w1_word_12.mp3",
+      "category": "word",
+      "text": "分開",
+      "zhuyinHint": "ㄈㄣ ㄎㄞ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "分開",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:分"
+      ],
+      "asrCheck": "分開"
+    },
+    {
+      "id": "w1_word_13",
+      "file": "w1_word_13.mp3",
+      "category": "word",
+      "text": "好人",
+      "zhuyinHint": "ㄏㄠˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "好人",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:好"
+      ],
+      "asrCheck": "好人!"
+    },
+    {
+      "id": "w1_word_14",
+      "file": "w1_word_14.mp3",
+      "category": "word",
+      "text": "好了",
+      "zhuyinHint": "ㄏㄠˇ ˙ㄌㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "好了",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:了"
+      ],
+      "asrCheck": "好了。"
+    },
+    {
+      "id": "w1_word_15",
+      "file": "w1_word_15.mp3",
+      "category": "word",
+      "text": "好多",
+      "zhuyinHint": "ㄏㄠˇ ㄉㄨㄛ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "好多",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:多"
+      ],
+      "asrCheck": "好多。"
+    },
+    {
+      "id": "w1_word_16",
+      "file": "w1_word_16.mp3",
+      "category": "word",
+      "text": "個子",
+      "zhuyinHint": "ㄍㄜˋ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "個子",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:個"
+      ],
+      "asrCheck": "各自"
+    },
+    {
+      "id": "w1_word_17",
+      "file": "w1_word_17.mp3",
+      "category": "word",
+      "text": "秋千",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "秋千",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:秋",
+        "word:千"
+      ],
+      "asrCheck": "秋千"
+    },
+    {
+      "id": "w1_word_18",
+      "file": "w1_word_18.mp3",
+      "category": "word",
+      "text": "我和",
+      "zhuyinHint": "ㄨㄛˇ ㄏㄢˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "我漢",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "我漢",
+        "reason": "我和：TTS 原讀 ㄨㄛˇ ㄏㄜˊ，改用「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "word:和"
+      ],
+      "asrCheck": "我憾。"
+    },
+    {
+      "id": "w1_word_19",
+      "file": "w1_word_19.mp3",
+      "category": "word",
+      "text": "好玩",
+      "zhuyinHint": "ㄏㄠˇ ㄨㄢˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "好玩",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:玩"
+      ],
+      "asrCheck": "好玩!"
+    },
+    {
+      "id": "w1_word_20",
+      "file": "w1_word_20.mp3",
+      "category": "word",
+      "text": "陪我",
+      "zhuyinHint": "ㄆㄟˊ ㄨㄛˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "陪我",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:陪"
+      ],
+      "asrCheck": "陪我"
+    },
+    {
+      "id": "w1_word_21",
+      "file": "w1_word_21.mp3",
+      "category": "word",
+      "text": "高山",
+      "zhuyinHint": "ㄍㄠ ㄕㄢ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "高山",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:高",
+        "word:山"
+      ],
+      "asrCheck": "高山"
+    },
+    {
+      "id": "w1_word_22",
+      "file": "w1_word_22.mp3",
+      "category": "word",
+      "text": "來到",
+      "zhuyinHint": "ㄌㄞˊ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "來到",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:到"
+      ],
+      "asrCheck": "来到。"
+    },
+    {
+      "id": "w1_word_23",
+      "file": "w1_word_23.mp3",
+      "category": "word",
+      "text": "大海",
+      "zhuyinHint": "ㄉㄚˋ ㄏㄞˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "大海",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:大",
+        "word:海"
+      ],
+      "asrCheck": "大海"
+    },
+    {
+      "id": "w1_word_24",
+      "file": "w1_word_24.mp3",
+      "category": "word",
+      "text": "朋友",
+      "zhuyinHint": "ㄆㄥˊ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "朋友",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:朋",
+        "word:友"
+      ],
+      "asrCheck": "朋友"
+    },
+    {
+      "id": "w1_word_25",
+      "file": "w1_word_25.mp3",
+      "category": "word",
+      "text": "起來",
+      "zhuyinHint": "ㄑㄧˇ ㄌㄞˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "起來",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:起"
+      ],
+      "asrCheck": "起来。"
+    },
+    {
+      "id": "w1_word_26",
+      "file": "w1_word_26.mp3",
+      "category": "word",
+      "text": "孩子",
+      "zhuyinHint": "ㄏㄞˊ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "孩子",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:子"
+      ],
+      "asrCheck": "孩子"
+    },
+    {
+      "id": "w1_word_27",
+      "file": "w1_word_27.mp3",
+      "category": "word",
+      "text": "小孩",
+      "zhuyinHint": "ㄒㄧㄠˇ ㄏㄞˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "小孩",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:小"
+      ],
+      "asrCheck": "小孩"
+    },
+    {
+      "id": "w1_word_28",
+      "file": "w1_word_28.mp3",
+      "category": "word",
+      "text": "上課",
+      "zhuyinHint": "ㄕㄤˋ ㄎㄜˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "上課",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:課"
+      ],
+      "asrCheck": "上課"
+    },
+    {
+      "id": "w1_word_29",
+      "file": "w1_word_29.mp3",
+      "category": "word",
+      "text": "兩個",
+      "zhuyinHint": "ㄌㄧㄤˇ ˙ㄍㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "兩個",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:兩"
+      ],
+      "asrCheck": "2個"
+    },
+    {
+      "id": "w1_word_30",
+      "file": "w1_word_30.mp3",
+      "category": "word",
+      "text": "大人",
+      "zhuyinHint": "ㄉㄚˋ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "大人",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:人"
+      ],
+      "asrCheck": "大人"
+    },
+    {
+      "id": "w1_word_31",
+      "file": "w1_word_31.mp3",
+      "category": "word",
+      "text": "拉手",
+      "zhuyinHint": "ㄌㄚ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "拉手",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:拉"
+      ],
+      "asrCheck": "拉手"
+    },
+    {
+      "id": "w1_word_32",
+      "file": "w1_word_32.mp3",
+      "category": "word",
+      "text": "看到",
+      "zhuyinHint": "ㄎㄢˋ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "看到",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:看"
+      ],
+      "asrCheck": "看到。"
+    },
+    {
+      "id": "w1_word_33",
+      "file": "w1_word_33.mp3",
+      "category": "word",
+      "text": "找到",
+      "zhuyinHint": "ㄓㄠˇ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "找到",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:找"
+      ],
+      "asrCheck": "找到。"
+    },
+    {
+      "id": "w1_word_34",
+      "file": "w1_word_34.mp3",
+      "category": "word",
+      "text": "一隻",
+      "zhuyinHint": "ㄧˋ ㄓ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "一隻",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:隻"
+      ],
+      "asrCheck": "一支"
+    },
+    {
+      "id": "w1_word_35",
+      "file": "w1_word_35.mp3",
+      "category": "word",
+      "text": "青蛙",
+      "zhuyinHint": "ㄑㄧㄥ ㄨㄚ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "青蛙",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:青",
+        "word:蛙"
+      ],
+      "asrCheck": "青蛙"
+    },
+    {
+      "id": "w1_word_36",
+      "file": "w1_word_36.mp3",
+      "category": "word",
+      "text": "開門",
+      "zhuyinHint": "ㄎㄞ ㄇㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "開門",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:開"
+      ],
+      "asrCheck": "开门"
+    },
+    {
+      "id": "w1_word_37",
+      "file": "w1_word_37.mp3",
+      "category": "word",
+      "text": "開心",
+      "zhuyinHint": "ㄎㄞ ㄒㄧㄣ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "開心",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:心"
+      ],
+      "asrCheck": "開心"
+    },
+    {
+      "id": "w1_word_38",
+      "file": "w1_word_38.mp3",
+      "category": "word",
+      "text": "比高",
+      "zhuyinHint": "ㄅㄧˇ ㄍㄠ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "比高",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:比"
+      ],
+      "asrCheck": "比高"
+    },
+    {
+      "id": "w1_word_39",
+      "file": "w1_word_39.mp3",
+      "category": "word",
+      "text": "大門",
+      "zhuyinHint": "ㄉㄚˋ ㄇㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "大門",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:門"
+      ],
+      "asrCheck": "大門"
+    },
+    {
+      "id": "w1_word_40",
+      "file": "w1_word_40.mp3",
+      "category": "word",
+      "text": "門裡",
+      "zhuyinHint": "ㄇㄣˊ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "門裡",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:裡"
+      ],
+      "asrCheck": "門禮"
+    },
+    {
+      "id": "w1_word_41",
+      "file": "w1_word_41.mp3",
+      "category": "word",
+      "text": "門外",
+      "zhuyinHint": "ㄇㄣˊ ㄨㄞˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "門外",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:外"
+      ],
+      "asrCheck": "门外"
+    },
+    {
+      "id": "w1_word_42",
+      "file": "w1_word_42.mp3",
+      "category": "word",
+      "text": "有人",
+      "zhuyinHint": "ㄧㄡˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "有人",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:有"
+      ],
+      "asrCheck": "有人"
+    },
+    {
+      "id": "w1_word_43",
+      "file": "w1_word_43.mp3",
+      "category": "word",
+      "text": "什麼",
+      "zhuyinHint": "ㄕㄣˊ ˙ㄇㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "什麼",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:什",
+        "word:麼"
+      ],
+      "asrCheck": "什么?"
+    },
+    {
+      "id": "w1_word_44",
+      "file": "w1_word_44.mp3",
+      "category": "word",
+      "text": "不同",
+      "zhuyinHint": "ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "不同",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:不",
+        "word:同"
+      ],
+      "asrCheck": "不同"
+    },
+    {
+      "id": "w1_word_45",
+      "file": "w1_word_45.mp3",
+      "category": "word",
+      "text": "早上",
+      "zhuyinHint": "ㄗㄠˇ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "早上",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:早"
+      ],
+      "asrCheck": "早上"
+    },
+    {
+      "id": "w1_word_46",
+      "file": "w1_word_46.mp3",
+      "category": "word",
+      "text": "晚上",
+      "zhuyinHint": "ㄨㄢˇ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "晚上",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:晚"
+      ],
+      "asrCheck": "晚上"
+    },
+    {
+      "id": "w1_word_47",
+      "file": "w1_word_47.mp3",
+      "category": "word",
+      "text": "王子",
+      "zhuyinHint": "ㄨㄤˊ ㄗˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "王子",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:王"
+      ],
+      "asrCheck": "王子"
+    },
+    {
+      "id": "w1_word_48",
+      "file": "w1_word_48.mp3",
+      "category": "word",
+      "text": "主人",
+      "zhuyinHint": "ㄓㄨˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "主人",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:主"
+      ],
+      "asrCheck": "主人"
+    },
+    {
+      "id": "w1_word_49",
+      "file": "w1_word_49.mp3",
+      "category": "word",
+      "text": "又有",
+      "zhuyinHint": "ㄧㄡˋ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "又有",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:又"
+      ],
+      "asrCheck": "又有"
+    },
+    {
+      "id": "w1_word_50",
+      "file": "w1_word_50.mp3",
+      "category": "word",
+      "text": "小路",
+      "zhuyinHint": "ㄒㄧㄠˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "小路",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:路"
+      ],
+      "asrCheck": "小路"
+    },
+    {
+      "id": "w1_word_51",
+      "file": "w1_word_51.mp3",
+      "category": "word",
+      "text": "長路",
+      "zhuyinHint": "ㄔㄤˊ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "長路",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:長"
+      ],
+      "asrCheck": "長路"
+    },
+    {
+      "id": "w1_word_52",
+      "file": "w1_word_52.mp3",
+      "category": "word",
+      "text": "白花",
+      "zhuyinHint": "ㄅㄞˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "白花",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:白",
+        "word:花"
+      ],
+      "asrCheck": "白花"
+    },
+    {
+      "id": "w1_word_53",
+      "file": "w1_word_53.mp3",
+      "category": "word",
+      "text": "紅花",
+      "zhuyinHint": "ㄏㄨㄥˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "紅花",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:紅"
+      ],
+      "asrCheck": "紅花"
+    },
+    {
+      "id": "w1_word_54",
+      "file": "w1_word_54.mp3",
+      "category": "word",
+      "text": "走路",
+      "zhuyinHint": "ㄗㄡˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "走路",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:走"
+      ],
+      "asrCheck": "走路。"
+    },
+    {
+      "id": "w1_word_55",
+      "file": "w1_word_55.mp3",
+      "category": "word",
+      "text": "在家",
+      "zhuyinHint": "ㄗㄞˋ ㄐㄧㄚ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "在家",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:在"
+      ],
+      "asrCheck": "大家"
+    },
+    {
+      "id": "w1_word_56",
+      "file": "w1_word_56.mp3",
+      "category": "word",
+      "text": "向前",
+      "zhuyinHint": "ㄒㄧㄤˋ ㄑㄧㄢˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "向前",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:向"
+      ],
+      "asrCheck": "向前"
+    },
+    {
+      "id": "w1_word_57",
+      "file": "w1_word_57.mp3",
+      "category": "word",
+      "text": "說話",
+      "zhuyinHint": "ㄕㄨㄛ ㄏㄨㄚˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "說話",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:說"
+      ],
+      "asrCheck": "说话"
+    },
+    {
+      "id": "w1_word_58",
+      "file": "w1_word_58.mp3",
+      "category": "word",
+      "text": "花朵",
+      "zhuyinHint": "ㄏㄨㄚ ㄉㄨㄛˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "花朵",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:朵"
+      ],
+      "asrCheck": "花朵"
+    },
+    {
+      "id": "w1_word_59",
+      "file": "w1_word_59.mp3",
+      "category": "word",
+      "text": "從前",
+      "zhuyinHint": "ㄘㄨㄥˊ ㄑㄧㄢˊ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "從前",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:從"
+      ],
+      "asrCheck": "從前"
+    },
+    {
+      "id": "w1_word_60",
+      "file": "w1_word_60.mp3",
+      "category": "word",
+      "text": "頭上",
+      "zhuyinHint": "ㄊㄡˊ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "頭上",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:頭"
+      ],
+      "asrCheck": "頭上"
+    },
+    {
+      "id": "w1_word_61",
+      "file": "w1_word_61.mp3",
+      "category": "word",
+      "text": "那裡",
+      "zhuyinHint": "ㄋㄚˋ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "那裡",
+      "spokenOverride": null,
+      "usedBy": [
+        "word:那"
+      ],
+      "asrCheck": "那裡"
+    },
+    {
+      "id": "w1_repeat_01",
+      "file": "w1_repeat_01.mp3",
+      "category": "repeat",
+      "text": "拍，拍手！",
+      "zhuyinHint": "ㄆㄞ ㄆㄞ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "拍，拍手！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:拍"
+      ],
+      "asrCheck": "拍、拍手"
+    },
+    {
+      "id": "w1_repeat_02",
+      "file": "w1_repeat_02.mp3",
+      "category": "repeat",
+      "text": "手，左手！",
+      "zhuyinHint": "ㄕㄡˇ ㄗㄨㄛˇ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "手，左手！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:手"
+      ],
+      "asrCheck": "秀、左秀"
+    },
+    {
+      "id": "w1_repeat_03",
+      "file": "w1_repeat_03.mp3",
+      "category": "repeat",
+      "text": "左，左手！",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄗㄨㄛˇ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "左，左手！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:左"
+      ],
+      "asrCheck": "左、左手"
+    },
+    {
+      "id": "w1_repeat_04",
+      "file": "w1_repeat_04.mp3",
+      "category": "repeat",
+      "text": "右，右手！",
+      "zhuyinHint": "ㄧㄡˋ ㄧㄡˋ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "右，右手！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:右"
+      ],
+      "asrCheck": "右、右手"
+    },
+    {
+      "id": "w1_repeat_05",
+      "file": "w1_repeat_05.mp3",
+      "category": "repeat",
+      "text": "你，你好！",
+      "zhuyinHint": "ㄋㄧˇ ㄋㄧˇ ㄏㄠˇ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "你，你好！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:你"
+      ],
+      "asrCheck": "你 你好"
+    },
+    {
+      "id": "w1_repeat_06",
+      "file": "w1_repeat_06.mp3",
+      "category": "repeat",
+      "text": "他，他們！",
+      "zhuyinHint": "ㄊㄚ ㄊㄚ ˙ㄇㄣ",
+      "rate": "-5%",
+      "bytes": 11664,
+      "durationSec": 1.944,
+      "spokenText": "他，他們！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:他"
+      ],
+      "asrCheck": "他. 他们"
+    },
+    {
+      "id": "w1_repeat_07",
+      "file": "w1_repeat_07.mp3",
+      "category": "repeat",
+      "text": "也，也好！",
+      "zhuyinHint": "ㄧㄝˇ ㄧㄝˇ ㄏㄠˇ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "也，也好！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:也"
+      ],
+      "asrCheck": "也、也好。"
+    },
+    {
+      "id": "w1_repeat_08",
+      "file": "w1_repeat_08.mp3",
+      "category": "repeat",
+      "text": "上，上下！",
+      "zhuyinHint": "ㄕㄤˋ ㄕㄤˋ ㄒㄧㄚˋ",
+      "rate": "-5%",
+      "bytes": 13824,
+      "durationSec": 2.304,
+      "spokenText": "上，上下！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:上"
+      ],
+      "asrCheck": "上、上下"
+    },
+    {
+      "id": "w1_repeat_09",
+      "file": "w1_repeat_09.mp3",
+      "category": "repeat",
+      "text": "下，上下！",
+      "zhuyinHint": "ㄒㄧㄚˋ ㄕㄤˋ ㄒㄧㄚˋ",
+      "rate": "-5%",
+      "bytes": 13968,
+      "durationSec": 2.328,
+      "spokenText": "下，上下！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:下"
+      ],
+      "asrCheck": "下,上下。"
+    },
+    {
+      "id": "w1_repeat_10",
+      "file": "w1_repeat_10.mp3",
+      "category": "repeat",
+      "text": "這，這裡！",
+      "zhuyinHint": "ㄓㄜˋ ㄓㄜˋ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "這，這裡！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:這"
+      ],
+      "asrCheck": "这、这里。"
+    },
+    {
+      "id": "w1_repeat_11",
+      "file": "w1_repeat_11.mp3",
+      "category": "repeat",
+      "text": "是，是誰！",
+      "zhuyinHint": "ㄕˋ ㄕˋ ㄕㄟˊ",
+      "rate": "-5%",
+      "bytes": 13968,
+      "durationSec": 2.328,
+      "spokenText": "是，是誰！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:是"
+      ],
+      "asrCheck": "是,是谁?"
+    },
+    {
+      "id": "w1_repeat_12",
+      "file": "w1_repeat_12.mp3",
+      "category": "repeat",
+      "text": "誰，是誰！",
+      "zhuyinHint": "ㄕㄟˊ ㄕˋ ㄕㄟˊ",
+      "rate": "-5%",
+      "bytes": 13824,
+      "durationSec": 2.304,
+      "spokenText": "誰，是誰！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:誰"
+      ],
+      "asrCheck": "誰,是誰?"
+    },
+    {
+      "id": "w1_repeat_13",
+      "file": "w1_repeat_13.mp3",
+      "category": "repeat",
+      "text": "的，我的！",
+      "zhuyinHint": "˙ㄉㄜ ㄨㄛˇ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 11520,
+      "durationSec": 1.92,
+      "spokenText": "的，我的！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:的"
+      ],
+      "asrCheck": "的。我的。"
+    },
+    {
+      "id": "w1_repeat_14",
+      "file": "w1_repeat_14.mp3",
+      "category": "repeat",
+      "text": "我，我們！",
+      "zhuyinHint": "ㄨㄛˇ ㄨㄛˇ ˙ㄇㄣ",
+      "rate": "-5%",
+      "bytes": 11376,
+      "durationSec": 1.896,
+      "spokenText": "我，我們！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:我"
+      ],
+      "asrCheck": "我.我們"
+    },
+    {
+      "id": "w1_repeat_15",
+      "file": "w1_repeat_15.mp3",
+      "category": "repeat",
+      "text": "分，分開！",
+      "zhuyinHint": "ㄈㄣ ㄈㄣ ㄎㄞ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "分，分開！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:分"
+      ],
+      "asrCheck": "分 分開"
+    },
+    {
+      "id": "w1_repeat_16",
+      "file": "w1_repeat_16.mp3",
+      "category": "repeat",
+      "text": "好，好人！",
+      "zhuyinHint": "ㄏㄠˇ ㄏㄠˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "好，好人！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:好"
+      ],
+      "asrCheck": "好、好人"
+    },
+    {
+      "id": "w1_repeat_17",
+      "file": "w1_repeat_17.mp3",
+      "category": "repeat",
+      "text": "了，好了！",
+      "zhuyinHint": "˙ㄌㄜ ㄏㄠˇ ˙ㄌㄜ",
+      "rate": "-5%",
+      "bytes": 11664,
+      "durationSec": 1.944,
+      "spokenText": "了，好了！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:了"
+      ],
+      "asrCheck": "了,好了。"
+    },
+    {
+      "id": "w1_repeat_18",
+      "file": "w1_repeat_18.mp3",
+      "category": "repeat",
+      "text": "啊，啊！",
+      "zhuyinHint": "ㄚ ㄚ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "啊，啊！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:啊"
+      ],
+      "asrCheck": "啊?啊?"
+    },
+    {
+      "id": "w1_repeat_19",
+      "file": "w1_repeat_19.mp3",
+      "category": "repeat",
+      "text": "多，好多！",
+      "zhuyinHint": "ㄉㄨㄛ ㄏㄠˇ ㄉㄨㄛ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "多，好多！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:多"
+      ],
+      "asrCheck": "多、好多"
+    },
+    {
+      "id": "w1_repeat_20",
+      "file": "w1_repeat_20.mp3",
+      "category": "repeat",
+      "text": "個，個子！",
+      "zhuyinHint": "ㄍㄜˋ ㄍㄜˋ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "個，個子！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:個"
+      ],
+      "asrCheck": "各、各自"
+    },
+    {
+      "id": "w1_repeat_21",
+      "file": "w1_repeat_21.mp3",
+      "category": "repeat",
+      "text": "秋，秋千！",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "秋，秋千！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:秋"
+      ],
+      "asrCheck": "球,球籤"
+    },
+    {
+      "id": "w1_repeat_22",
+      "file": "w1_repeat_22.mp3",
+      "category": "repeat",
+      "text": "千，秋千！",
+      "zhuyinHint": "ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 13392,
+      "durationSec": 2.232,
+      "spokenText": "千，秋千！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:千"
+      ],
+      "asrCheck": "签、求签"
+    },
+    {
+      "id": "w1_repeat_23",
+      "file": "w1_repeat_23.mp3",
+      "category": "repeat",
+      "text": "和，我和！",
+      "zhuyinHint": "ㄏㄢˋ ㄨㄛˇ ㄏㄢˋ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "漢，我漢！",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "漢，我漢！",
+        "reason": "和，我和！：兩處「和」TTS 皆原讀 ㄏㄜˊ，改用「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "repeat:和"
+      ],
+      "asrCheck": "汗,我汗。"
+    },
+    {
+      "id": "w1_repeat_24",
+      "file": "w1_repeat_24.mp3",
+      "category": "repeat",
+      "text": "玩，好玩！",
+      "zhuyinHint": "ㄨㄢˊ ㄏㄠˇ ㄨㄢˊ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "玩，好玩！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:玩"
+      ],
+      "asrCheck": "完,好玩!"
+    },
+    {
+      "id": "w1_repeat_25",
+      "file": "w1_repeat_25.mp3",
+      "category": "repeat",
+      "text": "陪，陪我！",
+      "zhuyinHint": "ㄆㄟˊ ㄆㄟˊ ㄨㄛˇ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "陪，陪我！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:陪"
+      ],
+      "asrCheck": "陪!陪我!"
+    },
+    {
+      "id": "w1_repeat_26",
+      "file": "w1_repeat_26.mp3",
+      "category": "repeat",
+      "text": "高，高山！",
+      "zhuyinHint": "ㄍㄠ ㄍㄠ ㄕㄢ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "高，高山！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:高"
+      ],
+      "asrCheck": "高、高山"
+    },
+    {
+      "id": "w1_repeat_27",
+      "file": "w1_repeat_27.mp3",
+      "category": "repeat",
+      "text": "山，高山！",
+      "zhuyinHint": "ㄕㄢ ㄍㄠ ㄕㄢ",
+      "rate": "-5%",
+      "bytes": 13248,
+      "durationSec": 2.208,
+      "spokenText": "山，高山！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:山"
+      ],
+      "asrCheck": "山 高山"
+    },
+    {
+      "id": "w1_repeat_28",
+      "file": "w1_repeat_28.mp3",
+      "category": "repeat",
+      "text": "到，來到！",
+      "zhuyinHint": "ㄉㄠˋ ㄌㄞˊ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "到，來到！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:到"
+      ],
+      "asrCheck": "到、来到。"
+    },
+    {
+      "id": "w1_repeat_29",
+      "file": "w1_repeat_29.mp3",
+      "category": "repeat",
+      "text": "大，大海！",
+      "zhuyinHint": "ㄉㄚˋ ㄉㄚˋ ㄏㄞˇ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "大，大海！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:大"
+      ],
+      "asrCheck": "大大海"
+    },
+    {
+      "id": "w1_repeat_30",
+      "file": "w1_repeat_30.mp3",
+      "category": "repeat",
+      "text": "海，大海！",
+      "zhuyinHint": "ㄏㄞˇ ㄉㄚˋ ㄏㄞˇ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "海，大海！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:海"
+      ],
+      "asrCheck": "海 大海"
+    },
+    {
+      "id": "w1_repeat_31",
+      "file": "w1_repeat_31.mp3",
+      "category": "repeat",
+      "text": "朋，朋友！",
+      "zhuyinHint": "ㄆㄥˊ ㄆㄥˊ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "朋，朋友！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:朋"
+      ],
+      "asrCheck": "彭 朋友"
+    },
+    {
+      "id": "w1_repeat_32",
+      "file": "w1_repeat_32.mp3",
+      "category": "repeat",
+      "text": "友，朋友！",
+      "zhuyinHint": "ㄧㄡˇ ㄆㄥˊ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "友，朋友！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:友"
+      ],
+      "asrCheck": "有 朋友"
+    },
+    {
+      "id": "w1_repeat_33",
+      "file": "w1_repeat_33.mp3",
+      "category": "repeat",
+      "text": "們，我們！",
+      "zhuyinHint": "˙ㄇㄣ ㄨㄛˇ ˙ㄇㄣ",
+      "rate": "-5%",
+      "bytes": 11808,
+      "durationSec": 1.968,
+      "spokenText": "們，我們！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:們"
+      ],
+      "asrCheck": "慢,我们。"
+    },
+    {
+      "id": "w1_repeat_34",
+      "file": "w1_repeat_34.mp3",
+      "category": "repeat",
+      "text": "起，起來！",
+      "zhuyinHint": "ㄑㄧˇ ㄑㄧˇ ㄌㄞˊ",
+      "rate": "-5%",
+      "bytes": 13248,
+      "durationSec": 2.208,
+      "spokenText": "起，起來！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:起"
+      ],
+      "asrCheck": "起、起来。"
+    },
+    {
+      "id": "w1_repeat_35",
+      "file": "w1_repeat_35.mp3",
+      "category": "repeat",
+      "text": "子，孩子！",
+      "zhuyinHint": "ㄗˇ ㄏㄞˊ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 13248,
+      "durationSec": 2.208,
+      "spokenText": "子，孩子！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:子"
+      ],
+      "asrCheck": "子、孩子"
+    },
+    {
+      "id": "w1_repeat_36",
+      "file": "w1_repeat_36.mp3",
+      "category": "repeat",
+      "text": "小，小孩！",
+      "zhuyinHint": "ㄒㄧㄠˇ ㄒㄧㄠˇ ㄏㄞˊ",
+      "rate": "-5%",
+      "bytes": 13680,
+      "durationSec": 2.28,
+      "spokenText": "小，小孩！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:小"
+      ],
+      "asrCheck": "小 小孩"
+    },
+    {
+      "id": "w1_repeat_37",
+      "file": "w1_repeat_37.mp3",
+      "category": "repeat",
+      "text": "課，上課！",
+      "zhuyinHint": "ㄎㄜˋ ㄕㄤˋ ㄎㄜˋ",
+      "rate": "-5%",
+      "bytes": 13248,
+      "durationSec": 2.208,
+      "spokenText": "課，上課！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:課"
+      ],
+      "asrCheck": "课 上课"
+    },
+    {
+      "id": "w1_repeat_38",
+      "file": "w1_repeat_38.mp3",
+      "category": "repeat",
+      "text": "兩，兩個！",
+      "zhuyinHint": "ㄌㄧㄤˇ ㄌㄧㄤˇ ˙ㄍㄜ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "兩，兩個！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:兩"
+      ],
+      "asrCheck": "2,2個"
+    },
+    {
+      "id": "w1_repeat_39",
+      "file": "w1_repeat_39.mp3",
+      "category": "repeat",
+      "text": "人，大人！",
+      "zhuyinHint": "ㄖㄣˊ ㄉㄚˋ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "人，大人！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:人"
+      ],
+      "asrCheck": "人 大人"
+    },
+    {
+      "id": "w1_repeat_40",
+      "file": "w1_repeat_40.mp3",
+      "category": "repeat",
+      "text": "拉，拉手！",
+      "zhuyinHint": "ㄌㄚ ㄌㄚ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "拉，拉手！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:拉"
+      ],
+      "asrCheck": "拉、拉手"
+    },
+    {
+      "id": "w1_repeat_41",
+      "file": "w1_repeat_41.mp3",
+      "category": "repeat",
+      "text": "看，看到！",
+      "zhuyinHint": "ㄎㄢˋ ㄎㄢˋ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "看，看到！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:看"
+      ],
+      "asrCheck": "看,看到。"
+    },
+    {
+      "id": "w1_repeat_42",
+      "file": "w1_repeat_42.mp3",
+      "category": "repeat",
+      "text": "找，找到！",
+      "zhuyinHint": "ㄓㄠˇ ㄓㄠˇ ㄉㄠˋ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "找，找到！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:找"
+      ],
+      "asrCheck": "找、找到。"
+    },
+    {
+      "id": "w1_repeat_43",
+      "file": "w1_repeat_43.mp3",
+      "category": "repeat",
+      "text": "隻，一隻！",
+      "zhuyinHint": "ㄓ ㄧˋ ㄓ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "隻，一隻！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:隻"
+      ],
+      "asrCheck": "只一只"
+    },
+    {
+      "id": "w1_repeat_44",
+      "file": "w1_repeat_44.mp3",
+      "category": "repeat",
+      "text": "青，青蛙！",
+      "zhuyinHint": "ㄑㄧㄥ ㄑㄧㄥ ㄨㄚ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "青，青蛙！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:青"
+      ],
+      "asrCheck": "青、青蛙"
+    },
+    {
+      "id": "w1_repeat_45",
+      "file": "w1_repeat_45.mp3",
+      "category": "repeat",
+      "text": "蛙，青蛙！",
+      "zhuyinHint": "ㄨㄚ ㄑㄧㄥ ㄨㄚ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "蛙，青蛙！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:蛙"
+      ],
+      "asrCheck": "哇!青蛙!"
+    },
+    {
+      "id": "w1_repeat_46",
+      "file": "w1_repeat_46.mp3",
+      "category": "repeat",
+      "text": "開，開門！",
+      "zhuyinHint": "ㄎㄞ ㄎㄞ ㄇㄣˊ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "開，開門！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:開"
+      ],
+      "asrCheck": "開、開門"
+    },
+    {
+      "id": "w1_repeat_47",
+      "file": "w1_repeat_47.mp3",
+      "category": "repeat",
+      "text": "心，開心！",
+      "zhuyinHint": "ㄒㄧㄣ ㄎㄞ ㄒㄧㄣ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "心，開心！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:心"
+      ],
+      "asrCheck": "新、开心"
+    },
+    {
+      "id": "w1_repeat_48",
+      "file": "w1_repeat_48.mp3",
+      "category": "repeat",
+      "text": "比，比高！",
+      "zhuyinHint": "ㄅㄧˇ ㄅㄧˇ ㄍㄠ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "比，比高！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:比"
+      ],
+      "asrCheck": "抵抵高"
+    },
+    {
+      "id": "w1_repeat_49",
+      "file": "w1_repeat_49.mp3",
+      "category": "repeat",
+      "text": "門，大門！",
+      "zhuyinHint": "ㄇㄣˊ ㄉㄚˋ ㄇㄣˊ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "門，大門！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:門"
+      ],
+      "asrCheck": "門,大門"
+    },
+    {
+      "id": "w1_repeat_50",
+      "file": "w1_repeat_50.mp3",
+      "category": "repeat",
+      "text": "裡，門裡！",
+      "zhuyinHint": "ㄌㄧˇ ㄇㄣˊ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "裡，門裡！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:裡"
+      ],
+      "asrCheck": "禮、門禮"
+    },
+    {
+      "id": "w1_repeat_51",
+      "file": "w1_repeat_51.mp3",
+      "category": "repeat",
+      "text": "外，門外！",
+      "zhuyinHint": "ㄨㄞˋ ㄇㄣˊ ㄨㄞˋ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "外，門外！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:外"
+      ],
+      "asrCheck": "外 門外"
+    },
+    {
+      "id": "w1_repeat_52",
+      "file": "w1_repeat_52.mp3",
+      "category": "repeat",
+      "text": "有，有人！",
+      "zhuyinHint": "ㄧㄡˇ ㄧㄡˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 11952,
+      "durationSec": 1.992,
+      "spokenText": "有，有人！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:有"
+      ],
+      "asrCheck": "有、有人"
+    },
+    {
+      "id": "w1_repeat_53",
+      "file": "w1_repeat_53.mp3",
+      "category": "repeat",
+      "text": "什，什麼！",
+      "zhuyinHint": "ㄕㄣˊ ㄕㄣˊ ˙ㄇㄜ",
+      "rate": "-5%",
+      "bytes": 13536,
+      "durationSec": 2.256,
+      "spokenText": "神，什麼！",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "神，什麼！",
+        "reason": "什，什麼！：開頭單字「什」TTS 原讀 ㄕˊ，改用「神」讀出 ㄕㄣˊ（後面「什麼」原本就讀 ㄕㄣˊ ˙ㄇㄜ）"
+      },
+      "usedBy": [
+        "repeat:什"
+      ],
+      "asrCheck": "神? 什么?"
+    },
+    {
+      "id": "w1_repeat_54",
+      "file": "w1_repeat_54.mp3",
+      "category": "repeat",
+      "text": "麼，什麼！",
+      "zhuyinHint": "˙ㄇㄜ ㄕㄣˊ ˙ㄇㄜ",
+      "rate": "-5%",
+      "bytes": 11324,
+      "durationSec": 1.848,
+      "spokenText": "麼，什麼！",
+      "spokenOverride": {
+        "type": "neutral-tone splice",
+        "reason": "單念「麼」時 TTS 讀成接近「摸」ㄇㄛ（F2≈890Hz，與「摸」相近），不是輕聲 ˙ㄇㄜ（ㄜ 的 F2≈1400–1470Hz）",
+        "method": "從同一語音「那麼」的第二個字（輕聲 ˙ㄇㄜ）剪出音節，取代原句開頭的「麼」，保留後面「，什麼！」原音與停頓",
+        "carrier": "那麼",
+        "carrierRate": "-5%",
+        "detail": {
+          "carrier": "那麼",
+          "rate": "-5%",
+          "cutFromSec": 0.44,
+          "pauseSec": [
+            0.56,
+            0.77
+          ],
+          "nativeFirstLenSec": 0.33,
+          "newFirstLenSec": 0.22
+        }
+      },
+      "usedBy": [
+        "repeat:麼"
+      ],
+      "asrCheck": "嘛,什麼?"
+    },
+    {
+      "id": "w1_repeat_55",
+      "file": "w1_repeat_55.mp3",
+      "category": "repeat",
+      "text": "不，不同！",
+      "zhuyinHint": "ㄅㄨˊ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "不，不同！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:不"
+      ],
+      "asrCheck": "不,不同。"
+    },
+    {
+      "id": "w1_repeat_56",
+      "file": "w1_repeat_56.mp3",
+      "category": "repeat",
+      "text": "同，不同！",
+      "zhuyinHint": "ㄊㄨㄥˊ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "同，不同！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:同"
+      ],
+      "asrCheck": "同,不同"
+    },
+    {
+      "id": "w1_repeat_57",
+      "file": "w1_repeat_57.mp3",
+      "category": "repeat",
+      "text": "早，早上！",
+      "zhuyinHint": "ㄗㄠˇ ㄗㄠˇ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 12960,
+      "durationSec": 2.16,
+      "spokenText": "早，早上！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:早"
+      ],
+      "asrCheck": "早、早上"
+    },
+    {
+      "id": "w1_repeat_58",
+      "file": "w1_repeat_58.mp3",
+      "category": "repeat",
+      "text": "晚，晚上！",
+      "zhuyinHint": "ㄨㄢˇ ㄨㄢˇ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 12384,
+      "durationSec": 2.064,
+      "spokenText": "晚，晚上！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:晚"
+      ],
+      "asrCheck": "晚、晚上"
+    },
+    {
+      "id": "w1_repeat_59",
+      "file": "w1_repeat_59.mp3",
+      "category": "repeat",
+      "text": "王，王子！",
+      "zhuyinHint": "ㄨㄤˊ ㄨㄤˊ ㄗˇ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "王，王子！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:王"
+      ],
+      "asrCheck": "王、王子"
+    },
+    {
+      "id": "w1_repeat_60",
+      "file": "w1_repeat_60.mp3",
+      "category": "repeat",
+      "text": "主，主人！",
+      "zhuyinHint": "ㄓㄨˇ ㄓㄨˇ ㄖㄣˊ",
+      "rate": "-5%",
+      "bytes": 12528,
+      "durationSec": 2.088,
+      "spokenText": "主，主人！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:主"
+      ],
+      "asrCheck": "祝 祝 人"
+    },
+    {
+      "id": "w1_repeat_61",
+      "file": "w1_repeat_61.mp3",
+      "category": "repeat",
+      "text": "又，又有！",
+      "zhuyinHint": "ㄧㄡˋ ㄧㄡˋ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 12096,
+      "durationSec": 2.016,
+      "spokenText": "又，又有！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:又"
+      ],
+      "asrCheck": "呦 呦呦"
+    },
+    {
+      "id": "w1_repeat_62",
+      "file": "w1_repeat_62.mp3",
+      "category": "repeat",
+      "text": "路，小路！",
+      "zhuyinHint": "ㄌㄨˋ ㄒㄧㄠˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "路，小路！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:路"
+      ],
+      "asrCheck": "路 小路"
+    },
+    {
+      "id": "w1_repeat_63",
+      "file": "w1_repeat_63.mp3",
+      "category": "repeat",
+      "text": "長，長路！",
+      "zhuyinHint": "ㄔㄤˊ ㄔㄤˊ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 13680,
+      "durationSec": 2.28,
+      "spokenText": "長，長路！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:長"
+      ],
+      "asrCheck": "長長路"
+    },
+    {
+      "id": "w1_repeat_64",
+      "file": "w1_repeat_64.mp3",
+      "category": "repeat",
+      "text": "白，白花！",
+      "zhuyinHint": "ㄅㄞˊ ㄅㄞˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 12960,
+      "durationSec": 2.16,
+      "spokenText": "白，白花！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:白"
+      ],
+      "asrCheck": "白、白花"
+    },
+    {
+      "id": "w1_repeat_65",
+      "file": "w1_repeat_65.mp3",
+      "category": "repeat",
+      "text": "花，白花！",
+      "zhuyinHint": "ㄏㄨㄚ ㄅㄞˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 13104,
+      "durationSec": 2.184,
+      "spokenText": "花，白花！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:花"
+      ],
+      "asrCheck": "花、白花"
+    },
+    {
+      "id": "w1_repeat_66",
+      "file": "w1_repeat_66.mp3",
+      "category": "repeat",
+      "text": "紅，紅花！",
+      "zhuyinHint": "ㄏㄨㄥˊ ㄏㄨㄥˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 13536,
+      "durationSec": 2.256,
+      "spokenText": "紅，紅花！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:紅"
+      ],
+      "asrCheck": "红、红花"
+    },
+    {
+      "id": "w1_repeat_67",
+      "file": "w1_repeat_67.mp3",
+      "category": "repeat",
+      "text": "走，走路！",
+      "zhuyinHint": "ㄗㄡˇ ㄗㄡˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "走，走路！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:走"
+      ],
+      "asrCheck": ","
+    },
+    {
+      "id": "w1_repeat_68",
+      "file": "w1_repeat_68.mp3",
+      "category": "repeat",
+      "text": "在，在家！",
+      "zhuyinHint": "ㄗㄞˋ ㄗㄞˋ ㄐㄧㄚ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "在，在家！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:在"
+      ],
+      "asrCheck": "在、在家"
+    },
+    {
+      "id": "w1_repeat_69",
+      "file": "w1_repeat_69.mp3",
+      "category": "repeat",
+      "text": "向，向前！",
+      "zhuyinHint": "ㄒㄧㄤˋ ㄒㄧㄤˋ ㄑㄧㄢˊ",
+      "rate": "-5%",
+      "bytes": 13824,
+      "durationSec": 2.304,
+      "spokenText": "向，向前！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:向"
+      ],
+      "asrCheck": "向,向前"
+    },
+    {
+      "id": "w1_repeat_70",
+      "file": "w1_repeat_70.mp3",
+      "category": "repeat",
+      "text": "說，說話！",
+      "zhuyinHint": "ㄕㄨㄛ ㄕㄨㄛ ㄏㄨㄚˋ",
+      "rate": "-5%",
+      "bytes": 13968,
+      "durationSec": 2.328,
+      "spokenText": "說，說話！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:說"
+      ],
+      "asrCheck": "說、說話"
+    },
+    {
+      "id": "w1_repeat_71",
+      "file": "w1_repeat_71.mp3",
+      "category": "repeat",
+      "text": "朵，花朵！",
+      "zhuyinHint": "ㄉㄨㄛˇ ㄏㄨㄚ ㄉㄨㄛˇ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "朵，花朵！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:朵"
+      ],
+      "asrCheck": "朵、花朵"
+    },
+    {
+      "id": "w1_repeat_72",
+      "file": "w1_repeat_72.mp3",
+      "category": "repeat",
+      "text": "從，從前！",
+      "zhuyinHint": "ㄘㄨㄥˊ ㄘㄨㄥˊ ㄑㄧㄢˊ",
+      "rate": "-5%",
+      "bytes": 13680,
+      "durationSec": 2.28,
+      "spokenText": "從，從前！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:從"
+      ],
+      "asrCheck": "從 從前"
+    },
+    {
+      "id": "w1_repeat_73",
+      "file": "w1_repeat_73.mp3",
+      "category": "repeat",
+      "text": "頭，頭上！",
+      "zhuyinHint": "ㄊㄡˊ ㄊㄡˊ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "頭，頭上！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:頭"
+      ],
+      "asrCheck": "頭、頭上"
+    },
+    {
+      "id": "w1_repeat_74",
+      "file": "w1_repeat_74.mp3",
+      "category": "repeat",
+      "text": "那，那裡！",
+      "zhuyinHint": "ㄋㄚˋ ㄋㄚˋ ㄌㄧˇ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "那，那裡！",
+      "spokenOverride": null,
+      "usedBy": [
+        "repeat:那"
+      ],
+      "asrCheck": "那,那裡。"
+    },
+    {
+      "id": "w1_fill_01",
+      "file": "w1_fill_01.mp3",
+      "category": "fill",
+      "text": "左手拍，右拍拍。",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄧㄡˋ ㄆㄞ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 16704,
+      "durationSec": 2.784,
+      "spokenText": "左手拍，右拍拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_01"
+      ],
+      "asrCheck": "左手拍、右拍拍"
+    },
+    {
+      "id": "w1_fill_02",
+      "file": "w1_fill_02.mp3",
+      "category": "fill",
+      "text": "左拍拍，右拍拍。",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄆㄞ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 16704,
+      "durationSec": 2.784,
+      "spokenText": "左拍拍，右拍拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_02"
+      ],
+      "asrCheck": "左拍拍、右拍拍"
+    },
+    {
+      "id": "w1_fill_03",
+      "file": "w1_fill_03.mp3",
+      "category": "fill",
+      "text": "你拍拍，他也拍。",
+      "zhuyinHint": "ㄋㄧˇ ㄆㄞ ㄆㄞ ㄊㄚ ㄧㄝˇ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 16272,
+      "durationSec": 2.712,
+      "spokenText": "你拍拍，他也拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_03"
+      ],
+      "asrCheck": "你拍拍,他也拍。"
+    },
+    {
+      "id": "w1_fill_04",
+      "file": "w1_fill_04.mp3",
+      "category": "fill",
+      "text": "上上下下拍拍拍。",
+      "zhuyinHint": "ㄕㄤˋ ㄕㄤˋ ㄒㄧㄚˋ ㄒㄧㄚˋ ㄆㄞ ㄆㄞ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 16128,
+      "durationSec": 2.688,
+      "spokenText": "上上下下拍拍拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_04"
+      ],
+      "asrCheck": "上上下下拍拍拍"
+    },
+    {
+      "id": "w1_fill_05",
+      "file": "w1_fill_05.mp3",
+      "category": "fill",
+      "text": "你拍手，我也拍手。",
+      "zhuyinHint": "ㄋㄧˇ ㄆㄞ ㄕㄡˇ ㄨㄛˇ ㄧㄝˇ ㄆㄞ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 17136,
+      "durationSec": 2.856,
+      "spokenText": "你拍手，我也拍手。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_05"
+      ],
+      "asrCheck": "你拍手,我也拍手。"
+    },
+    {
+      "id": "w1_fill_06",
+      "file": "w1_fill_06.mp3",
+      "category": "fill",
+      "text": "左手拍拍，右手拍拍。",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄕㄡˇ ㄆㄞ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 19296,
+      "durationSec": 3.216,
+      "spokenText": "左手拍拍，右手拍拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_fill_06"
+      ],
+      "asrCheck": "左手拍拍,右手拍拍"
+    },
+    {
+      "id": "w1_fill_07",
+      "file": "w1_fill_07.mp3",
+      "category": "fill",
+      "text": "這是誰的？",
+      "zhuyinHint": "ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "這是誰的？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_01"
+      ],
+      "asrCheck": "这是谁的?"
+    },
+    {
+      "id": "w1_fill_08",
+      "file": "w1_fill_08.mp3",
+      "category": "fill",
+      "text": "一二三，這是我的。",
+      "zhuyinHint": "ㄧ ㄦˋ ㄙㄢ ㄓㄜˋ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 16992,
+      "durationSec": 2.832,
+      "spokenText": "一二三，這是我的。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_02",
+        "w1_l02_order_01"
+      ],
+      "asrCheck": "123 这是我的"
+    },
+    {
+      "id": "w1_fill_09",
+      "file": "w1_fill_09.mp3",
+      "category": "fill",
+      "text": "分好了，啊！",
+      "zhuyinHint": "ㄈㄣ ㄏㄠˇ ˙ㄌㄜ ㄚ",
+      "rate": "-5%",
+      "bytes": 13680,
+      "durationSec": 2.28,
+      "spokenText": "分好了，啊！",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_03"
+      ],
+      "asrCheck": "分好了啊!"
+    },
+    {
+      "id": "w1_fill_10",
+      "file": "w1_fill_10.mp3",
+      "category": "fill",
+      "text": "這是我的。",
+      "zhuyinHint": "ㄓㄜˋ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 11232,
+      "durationSec": 1.872,
+      "spokenText": "這是我的。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_04"
+      ],
+      "asrCheck": "这是我的。"
+    },
+    {
+      "id": "w1_fill_11",
+      "file": "w1_fill_11.mp3",
+      "category": "fill",
+      "text": "多了一個，這是誰的？",
+      "zhuyinHint": "ㄉㄨㄛ ˙ㄌㄜ ㄧˊ ˙ㄍㄜ ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 16992,
+      "durationSec": 2.832,
+      "spokenText": "多了一個，這是誰的？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_05",
+        "w1_l02_order_02"
+      ],
+      "asrCheck": "多了一个,这是谁的?"
+    },
+    {
+      "id": "w1_fill_12",
+      "file": "w1_fill_12.mp3",
+      "category": "fill",
+      "text": "多了一個，啊！",
+      "zhuyinHint": "ㄉㄨㄛ ˙ㄌㄜ ㄧˊ ˙ㄍㄜ ㄚ",
+      "rate": "-5%",
+      "bytes": 13968,
+      "durationSec": 2.328,
+      "spokenText": "多了一個，啊！",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_fill_06"
+      ],
+      "asrCheck": "多了一个,啊。"
+    },
+    {
+      "id": "w1_fill_13",
+      "file": "w1_fill_13.mp3",
+      "category": "fill",
+      "text": "秋千，秋千，和我玩。",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ ㄏㄢˋ ㄨㄛˇ ㄨㄢˊ",
+      "rate": "-5%",
+      "bytes": 20736,
+      "durationSec": 3.456,
+      "spokenText": "秋千，秋千，漢我玩。",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "秋千，秋千，漢我玩。",
+        "reason": "和我玩：TTS 原讀 ㄏㄜˊ，改用「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "w1_l03_fill_01"
+      ],
+      "asrCheck": "秋千 秋千 和我玩"
+    },
+    {
+      "id": "w1_fill_14",
+      "file": "w1_fill_14.mp3",
+      "category": "fill",
+      "text": "陪我上高山。",
+      "zhuyinHint": "ㄆㄟˊ ㄨㄛˇ ㄕㄤˋ ㄍㄠ ㄕㄢ",
+      "rate": "-5%",
+      "bytes": 12960,
+      "durationSec": 2.16,
+      "spokenText": "陪我上高山。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l03_fill_02"
+      ],
+      "asrCheck": "陪我上高山。"
+    },
+    {
+      "id": "w1_fill_15",
+      "file": "w1_fill_15.mp3",
+      "category": "fill",
+      "text": "陪我到大海。",
+      "zhuyinHint": "ㄆㄟˊ ㄨㄛˇ ㄉㄠˋ ㄉㄚˋ ㄏㄞˇ",
+      "rate": "-5%",
+      "bytes": 12672,
+      "durationSec": 2.112,
+      "spokenText": "陪我到大海。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l03_fill_03"
+      ],
+      "asrCheck": "陪我到大海。"
+    },
+    {
+      "id": "w1_fill_16",
+      "file": "w1_fill_16.mp3",
+      "category": "fill",
+      "text": "秋千，我的好朋友。",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄢ ㄨㄛˇ ˙ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 17280,
+      "durationSec": 2.88,
+      "spokenText": "秋千，我的好朋友。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l03_fill_04"
+      ],
+      "asrCheck": "秋千 我的好朋友"
+    },
+    {
+      "id": "w1_fill_17",
+      "file": "w1_fill_17.mp3",
+      "category": "fill",
+      "text": "我們一起玩秋千。",
+      "zhuyinHint": "ㄨㄛˇ ˙ㄇㄣ ㄧˋ ㄑㄧˇ ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 14832,
+      "durationSec": 2.472,
+      "spokenText": "我們一起玩秋千。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l03_fill_05",
+        "w1_l03_order_02"
+      ],
+      "asrCheck": "我們一起玩秋千"
+    },
+    {
+      "id": "w1_fill_18",
+      "file": "w1_fill_18.mp3",
+      "category": "fill",
+      "text": "我和朋友一起玩秋千。",
+      "zhuyinHint": "ㄨㄛˇ ㄏㄢˋ ㄆㄥˊ ㄧㄡˇ ㄧˋ ㄑㄧˇ ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ",
+      "rate": "-5%",
+      "bytes": 17712,
+      "durationSec": 2.952,
+      "spokenText": "我漢朋友一起玩秋千。",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "我漢朋友一起玩秋千。",
+        "reason": "我和朋友：TTS 原讀 ㄏㄜˊ，改用「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "w1_l03_fill_06"
+      ],
+      "asrCheck": "我和朋友一起玩秋千"
+    },
+    {
+      "id": "w1_fill_19",
+      "file": "w1_fill_19.mp3",
+      "category": "fill",
+      "text": "兩個人，手拉手。",
+      "zhuyinHint": "ㄌㄧㄤˇ ˙ㄍㄜ ㄖㄣˊ ㄕㄡˇ ㄌㄚ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 16272,
+      "durationSec": 2.712,
+      "spokenText": "兩個人，手拉手。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_01"
+      ],
+      "asrCheck": "兩個人手拉手"
+    },
+    {
+      "id": "w1_fill_20",
+      "file": "w1_fill_20.mp3",
+      "category": "fill",
+      "text": "左看看，右找找。",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄎㄢˋ ㄎㄢˋ ㄧㄡˋ ㄓㄠˇ ㄓㄠˇ",
+      "rate": "-5%",
+      "bytes": 16560,
+      "durationSec": 2.76,
+      "spokenText": "左看看，右找找。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_02"
+      ],
+      "asrCheck": "左看看,右找找"
+    },
+    {
+      "id": "w1_fill_21",
+      "file": "w1_fill_21.mp3",
+      "category": "fill",
+      "text": "小個子看到一隻大青蛙。",
+      "zhuyinHint": "ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ ㄎㄢˋ ㄉㄠˋ ㄧˋ ㄓ ㄉㄚˋ ㄑㄧㄥ ㄨㄚ",
+      "rate": "-5%",
+      "bytes": 18576,
+      "durationSec": 3.096,
+      "spokenText": "小個子看到一隻大青蛙。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_03",
+        "w1_l04_order_02"
+      ],
+      "asrCheck": "小個子看到一隻大青蛙"
+    },
+    {
+      "id": "w1_fill_22",
+      "file": "w1_fill_22.mp3",
+      "category": "fill",
+      "text": "一起上課一起玩。",
+      "zhuyinHint": "ㄧˋ ㄑㄧˇ ㄕㄤˋ ㄎㄜˋ ㄧˋ ㄑㄧˇ ㄨㄢˊ",
+      "rate": "-5%",
+      "bytes": 14688,
+      "durationSec": 2.448,
+      "spokenText": "一起上課一起玩。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_04"
+      ],
+      "asrCheck": "一起上課一起玩。"
+    },
+    {
+      "id": "w1_fill_23",
+      "file": "w1_fill_23.mp3",
+      "category": "fill",
+      "text": "看看找找好開心。",
+      "zhuyinHint": "ㄎㄢˋ ㄎㄢˋ ㄓㄠˇ ㄓㄠˇ ㄏㄠˇ ㄎㄞ ㄒㄧㄣ",
+      "rate": "-5%",
+      "bytes": 15120,
+      "durationSec": 2.52,
+      "spokenText": "看看找找好開心。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_05"
+      ],
+      "asrCheck": "看看找找好開心"
+    },
+    {
+      "id": "w1_fill_24",
+      "file": "w1_fill_24.mp3",
+      "category": "fill",
+      "text": "大個子，小個子。",
+      "zhuyinHint": "ㄉㄚˋ ㄍㄜˋ ˙ㄗ ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ",
+      "rate": "-5%",
+      "bytes": 16416,
+      "durationSec": 2.736,
+      "spokenText": "大個子，小個子。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_fill_06"
+      ],
+      "asrCheck": "大个子、小个子"
+    },
+    {
+      "id": "w1_fill_25",
+      "file": "w1_fill_25.mp3",
+      "category": "fill",
+      "text": "門裡門外，比一比。",
+      "zhuyinHint": "ㄇㄣˊ ㄌㄧˇ ㄇㄣˊ ㄨㄞˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+      "rate": "-5%",
+      "bytes": 16848,
+      "durationSec": 2.808,
+      "spokenText": "門裡門外，比一比。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_01"
+      ],
+      "asrCheck": "門裡門外,滴一滴"
+    },
+    {
+      "id": "w1_fill_26",
+      "file": "w1_fill_26.mp3",
+      "category": "fill",
+      "text": "有什麼不同？",
+      "zhuyinHint": "ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "有什麼不同？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_02"
+      ],
+      "asrCheck": "有什么不同?"
+    },
+    {
+      "id": "w1_fill_27",
+      "file": "w1_fill_27.mp3",
+      "category": "fill",
+      "text": "早上晚上，比一比。",
+      "zhuyinHint": "ㄗㄠˇ ㄕㄤˋ ㄨㄢˇ ㄕㄤˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+      "rate": "-5%",
+      "bytes": 17280,
+      "durationSec": 2.88,
+      "spokenText": "早上晚上，比一比。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_03"
+      ],
+      "asrCheck": "早上晚上,比一比"
+    },
+    {
+      "id": "w1_fill_28",
+      "file": "w1_fill_28.mp3",
+      "category": "fill",
+      "text": "王子的王，主人的主。",
+      "zhuyinHint": "ㄨㄤˊ ㄗˇ ˙ㄉㄜ ㄨㄤˊ ㄓㄨˇ ㄖㄣˊ ˙ㄉㄜ ㄓㄨˇ",
+      "rate": "-5%",
+      "bytes": 17712,
+      "durationSec": 2.952,
+      "spokenText": "王子的王，主人的主。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_04"
+      ],
+      "asrCheck": "王子的王,主人的主"
+    },
+    {
+      "id": "w1_fill_29",
+      "file": "w1_fill_29.mp3",
+      "category": "fill",
+      "text": "比一比，又有什麼不同？",
+      "zhuyinHint": "ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˋ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 18864,
+      "durationSec": 3.144,
+      "spokenText": "比一比，又有什麼不同？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_05"
+      ],
+      "asrCheck": "底一底又有什麼不同?"
+    },
+    {
+      "id": "w1_fill_30",
+      "file": "w1_fill_30.mp3",
+      "category": "fill",
+      "text": "我在門裡，你在門外。",
+      "zhuyinHint": "ㄨㄛˇ ㄗㄞˋ ㄇㄣˊ ㄌㄧˇ ㄋㄧˇ ㄗㄞˋ ㄇㄣˊ ㄨㄞˋ",
+      "rate": "-5%",
+      "bytes": 18576,
+      "durationSec": 3.096,
+      "spokenText": "我在門裡，你在門外。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_fill_06"
+      ],
+      "asrCheck": "我在門裡,你在門外。"
+    },
+    {
+      "id": "w1_fill_31",
+      "file": "w1_fill_31.mp3",
+      "category": "fill",
+      "text": "長長的小路。",
+      "zhuyinHint": "ㄔㄤˊ ㄔㄤˊ ˙ㄉㄜ ㄒㄧㄠˇ ㄌㄨˋ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "長長的小路。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_01"
+      ],
+      "asrCheck": "長長的小路"
+    },
+    {
+      "id": "w1_fill_32",
+      "file": "w1_fill_32.mp3",
+      "category": "fill",
+      "text": "開了小小的白花。",
+      "zhuyinHint": "ㄎㄞ ˙ㄌㄜ ㄒㄧㄠˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄅㄞˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 14832,
+      "durationSec": 2.472,
+      "spokenText": "開了小小的白花。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_02"
+      ],
+      "asrCheck": "開了小小的白花"
+    },
+    {
+      "id": "w1_fill_33",
+      "file": "w1_fill_33.mp3",
+      "category": "fill",
+      "text": "走在小路上。",
+      "zhuyinHint": "ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 12816,
+      "durationSec": 2.136,
+      "spokenText": "走在小路上。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_03"
+      ],
+      "asrCheck": "走在小路上。"
+    },
+    {
+      "id": "w1_fill_34",
+      "file": "w1_fill_34.mp3",
+      "category": "fill",
+      "text": "我向小紅花說你早。",
+      "zhuyinHint": "ㄨㄛˇ ㄒㄧㄤˋ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄕㄨㄛ ㄋㄧˇ ㄗㄠˇ",
+      "rate": "-5%",
+      "bytes": 16560,
+      "durationSec": 2.76,
+      "spokenText": "我向小紅花說你早。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_04"
+      ],
+      "asrCheck": "我向小紅花說你走"
+    },
+    {
+      "id": "w1_fill_35",
+      "file": "w1_fill_35.mp3",
+      "category": "fill",
+      "text": "一朵又一朵。",
+      "zhuyinHint": "ㄧˋ ㄉㄨㄛˇ ㄧㄡˋ ㄧˋ ㄉㄨㄛˇ",
+      "rate": "-5%",
+      "bytes": 12240,
+      "durationSec": 2.04,
+      "spokenText": "一朵又一朵。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_05"
+      ],
+      "asrCheck": "糟糕糟糟"
+    },
+    {
+      "id": "w1_fill_36",
+      "file": "w1_fill_36.mp3",
+      "category": "fill",
+      "text": "從這一頭開到那一頭。",
+      "zhuyinHint": "ㄘㄨㄥˊ ㄓㄜˋ ㄧˋ ㄊㄡˊ ㄎㄞ ㄉㄠˋ ㄋㄚˋ ㄧˋ ㄊㄡˊ",
+      "rate": "-5%",
+      "bytes": 17568,
+      "durationSec": 2.928,
+      "spokenText": "從這一頭開到那一頭。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_fill_06"
+      ],
+      "asrCheck": "從這一頭開到那一頭"
+    },
+    {
+      "id": "w1_order_01",
+      "file": "w1_order_01.mp3",
+      "category": "order",
+      "text": "你拍拍，他也拍，上下拍。",
+      "zhuyinHint": "ㄋㄧˇ ㄆㄞ ㄆㄞ ㄊㄚ ㄧㄝˇ ㄆㄞ ㄕㄤˋ ㄒㄧㄚˋ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 23184,
+      "durationSec": 3.864,
+      "spokenText": "你拍拍，他也拍，上下拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_order_01"
+      ],
+      "asrCheck": "你拍拍,他也拍,上下拍。"
+    },
+    {
+      "id": "w1_order_02",
+      "file": "w1_order_02.mp3",
+      "category": "order",
+      "text": "左手拍拍，右手拍拍，上下拍拍。",
+      "zhuyinHint": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄕㄤˋ ㄒㄧㄚˋ ㄆㄞ ㄆㄞ",
+      "rate": "-5%",
+      "bytes": 26784,
+      "durationSec": 4.464,
+      "spokenText": "左手拍拍，右手拍拍，上下拍拍。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_order_02"
+      ],
+      "asrCheck": "左手拍拍、右手拍拍、上下拍拍"
+    },
+    {
+      "id": "w1_order_03",
+      "file": "w1_order_03.mp3",
+      "category": "order",
+      "text": "你拍手，我也拍手，大家一起拍手。",
+      "zhuyinHint": "ㄋㄧˇ ㄆㄞ ㄕㄡˇ ㄨㄛˇ ㄧㄝˇ ㄆㄞ ㄕㄡˇ ㄉㄚˋ ㄐㄧㄚ ㄧˋ ㄑㄧˇ ㄆㄞ ㄕㄡˇ",
+      "rate": "-5%",
+      "bytes": 26496,
+      "durationSec": 4.416,
+      "spokenText": "你拍手，我也拍手，大家一起拍手。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l01_order_03"
+      ],
+      "asrCheck": "你拍手,我也拍手,大家一起拍手。"
+    },
+    {
+      "id": "w1_order_04",
+      "file": "w1_order_04.mp3",
+      "category": "order",
+      "text": "這是你的，也是我的。",
+      "zhuyinHint": "ㄓㄜˋ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ㄧㄝˇ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+      "rate": "-5%",
+      "bytes": 17568,
+      "durationSec": 2.928,
+      "spokenText": "這是你的，也是我的。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l02_order_03"
+      ],
+      "asrCheck": "這是你的,也是我的。"
+    },
+    {
+      "id": "w1_order_05",
+      "file": "w1_order_05.mp3",
+      "category": "order",
+      "text": "秋千，秋千，和我玩，陪我上高山。",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ ㄏㄢˋ ㄨㄛˇ ㄨㄢˊ ㄆㄟˊ ㄨㄛˇ ㄕㄤˋ ㄍㄠ ㄕㄢ",
+      "rate": "-5%",
+      "bytes": 29376,
+      "durationSec": 4.896,
+      "spokenText": "秋千，秋千，漢我玩，陪我上高山。",
+      "spokenOverride": {
+        "type": "homophone",
+        "spokenText": "秋千，秋千，漢我玩，陪我上高山。",
+        "reason": "和我玩：TTS 原讀 ㄏㄜˊ，改用「漢」讀出 ㄏㄢˋ"
+      },
+      "usedBy": [
+        "w1_l03_order_01"
+      ],
+      "asrCheck": "秋千 秋千 和我玩 陪我上高山"
+    },
+    {
+      "id": "w1_order_06",
+      "file": "w1_order_06.mp3",
+      "category": "order",
+      "text": "秋千是我的好朋友。",
+      "zhuyinHint": "ㄑㄧㄡ ㄑㄧㄢ ㄕˋ ㄨㄛˇ ˙ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ",
+      "rate": "-5%",
+      "bytes": 15984,
+      "durationSec": 2.664,
+      "spokenText": "秋千是我的好朋友。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l03_order_03"
+      ],
+      "asrCheck": "秋千是我的好朋友"
+    },
+    {
+      "id": "w1_order_07",
+      "file": "w1_order_07.mp3",
+      "category": "order",
+      "text": "兩個人，手拉手，一起上課。",
+      "zhuyinHint": "ㄌㄧㄤˇ ˙ㄍㄜ ㄖㄣˊ ㄕㄡˇ ㄌㄚ ㄕㄡˇ ㄧˋ ㄑㄧˇ ㄕㄤˋ ㄎㄜˋ",
+      "rate": "-5%",
+      "bytes": 23904,
+      "durationSec": 3.984,
+      "spokenText": "兩個人，手拉手，一起上課。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_order_01"
+      ],
+      "asrCheck": "兩個人手拉手一起上課"
+    },
+    {
+      "id": "w1_order_08",
+      "file": "w1_order_08.mp3",
+      "category": "order",
+      "text": "大個子，小個子，看看找找，好開心。",
+      "zhuyinHint": "ㄉㄚˋ ㄍㄜˋ ˙ㄗ ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ ㄎㄢˋ ㄎㄢˋ ㄓㄠˇ ㄓㄠˇ ㄏㄠˇ ㄎㄞ ㄒㄧㄣ",
+      "rate": "-5%",
+      "bytes": 30096,
+      "durationSec": 5.016,
+      "spokenText": "大個子，小個子，看看找找，好開心。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l04_order_03"
+      ],
+      "asrCheck": "大个子、小个子,看看着着,好开心!"
+    },
+    {
+      "id": "w1_order_09",
+      "file": "w1_order_09.mp3",
+      "category": "order",
+      "text": "門裡門外，比一比，有什麼不同？",
+      "zhuyinHint": "ㄇㄣˊ ㄌㄧˇ ㄇㄣˊ ㄨㄞˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 24768,
+      "durationSec": 4.128,
+      "spokenText": "門裡門外，比一比，有什麼不同？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_order_01"
+      ],
+      "asrCheck": "門裡門外,底一底,有什麼不同?"
+    },
+    {
+      "id": "w1_order_10",
+      "file": "w1_order_10.mp3",
+      "category": "order",
+      "text": "早上晚上，比一比，有什麼不同？",
+      "zhuyinHint": "ㄗㄠˇ ㄕㄤˋ ㄨㄢˇ ㄕㄤˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 25200,
+      "durationSec": 4.2,
+      "spokenText": "早上晚上，比一比，有什麼不同？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_order_02"
+      ],
+      "asrCheck": "早上晚上,比一比,有什么不同?"
+    },
+    {
+      "id": "w1_order_11",
+      "file": "w1_order_11.mp3",
+      "category": "order",
+      "text": "王子的王，主人的主，又有什麼不同？",
+      "zhuyinHint": "ㄨㄤˊ ㄗˇ ˙ㄉㄜ ㄨㄤˊ ㄓㄨˇ ㄖㄣˊ ˙ㄉㄜ ㄓㄨˇ ㄧㄡˋ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+      "rate": "-5%",
+      "bytes": 26784,
+      "durationSec": 4.464,
+      "spokenText": "王子的王，主人的主，又有什麼不同？",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l05_order_03"
+      ],
+      "asrCheck": "王子的王,主人的主,又有什麼不同?"
+    },
+    {
+      "id": "w1_order_12",
+      "file": "w1_order_12.mp3",
+      "category": "order",
+      "text": "長長的小路，開了小小的白花。",
+      "zhuyinHint": "ㄔㄤˊ ㄔㄤˊ ˙ㄉㄜ ㄒㄧㄠˇ ㄌㄨˋ ㄎㄞ ˙ㄌㄜ ㄒㄧㄠˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄅㄞˊ ㄏㄨㄚ",
+      "rate": "-5%",
+      "bytes": 23328,
+      "durationSec": 3.888,
+      "spokenText": "長長的小路，開了小小的白花。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_order_01"
+      ],
+      "asrCheck": "長長的小鹿,開了小小的白花。"
+    },
+    {
+      "id": "w1_order_13",
+      "file": "w1_order_13.mp3",
+      "category": "order",
+      "text": "走在小路上，我向小紅花說你早。",
+      "zhuyinHint": "ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ ㄨㄛˇ ㄒㄧㄤˋ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄕㄨㄛ ㄋㄧˇ ㄗㄠˇ",
+      "rate": "-5%",
+      "bytes": 24624,
+      "durationSec": 4.104,
+      "spokenText": "走在小路上，我向小紅花說你早。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_order_02"
+      ],
+      "asrCheck": "走在小路上,我向小紅花說你走。"
+    },
+    {
+      "id": "w1_order_14",
+      "file": "w1_order_14.mp3",
+      "category": "order",
+      "text": "一朵又一朵，從這一頭開到那一頭。",
+      "zhuyinHint": "ㄧˋ ㄉㄨㄛˇ ㄧㄡˋ ㄧˋ ㄉㄨㄛˇ ㄘㄨㄥˊ ㄓㄜˋ ㄧˋ ㄊㄡˊ ㄎㄞ ㄉㄠˋ ㄋㄚˋ ㄧˋ ㄊㄡˊ",
+      "rate": "-5%",
+      "bytes": 25056,
+      "durationSec": 4.176,
+      "spokenText": "一朵又一朵，從這一頭開到那一頭。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_order_03"
+      ],
+      "asrCheck": "一朵又一朵,從這一頭開到那一頭。"
+    },
+    {
+      "id": "w1_order_15",
+      "file": "w1_order_15.mp3",
+      "category": "order",
+      "text": "小白花，小紅花，陪我走在小路上。",
+      "zhuyinHint": "ㄒㄧㄠˇ ㄅㄞˊ ㄏㄨㄚ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄆㄟˊ ㄨㄛˇ ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ",
+      "rate": "-5%",
+      "bytes": 27792,
+      "durationSec": 4.632,
+      "spokenText": "小白花，小紅花，陪我走在小路上。",
+      "spokenOverride": null,
+      "usedBy": [
+        "w1_l06_order_04"
+      ],
+      "asrCheck": "小白花 小紅花 陪我走在小路上"
+    },
+    {
+      "id": "w1_world_01",
+      "file": "w1_world_01.mp3",
+      "category": "world_intro",
+      "text": "歡迎來到世界一！",
+      "zhuyinHint": "ㄏㄨㄢ ㄧㄥˊ ㄌㄞˊ ㄉㄠˋ ㄕˋ ㄐㄧㄝˋ ㄧ",
+      "rate": "-5%",
+      "bytes": 15696,
+      "durationSec": 2.616,
+      "spokenText": "歡迎來到世界一！",
+      "spokenOverride": null,
+      "usedBy": [
+        "world_intro"
+      ],
+      "asrCheck": "歡迎來到世界遺!"
+    },
+    {
+      "id": "w1_boss_01",
+      "file": "w1_boss_01.mp3",
+      "category": "boss",
+      "text": "最終魔王來了！排出句子，放出大招！",
+      "zhuyinHint": "ㄗㄨㄟˋ ㄓㄨㄥ ㄇㄛˊ ㄨㄤˊ ㄌㄞˊ ˙ㄌㄜ ㄆㄞˊ ㄔㄨ ㄐㄩˋ ㄗˇ ㄈㄤˋ ㄔㄨ ㄉㄚˋ ㄓㄠ",
+      "rate": "-5%",
+      "bytes": 32112,
+      "durationSec": 5.352,
+      "spokenText": "最終魔王來了！排出句子，放出大招！",
+      "spokenOverride": null,
+      "usedBy": [
+        "boss"
+      ],
+      "asrCheck": "最終魔王來了。排出巨子,放出大招。"
+    }
+  ]
+}

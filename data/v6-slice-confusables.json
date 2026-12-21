@@ -1,0 +1,897 @@
+{
+  "version": "v6-modes",
+  "mode": "忍者切字",
+  "source": "/workspace/danny-game-review/world1-g1s1-verified.json",
+  "count": 74,
+  "usage": "每回合拋出 1 個正確字＋2～3 個 confusables（可再混入同課其他字）。confusables 以形近字為主、兼顧音近字；difficulty=medium 表示干擾字與目標字形近度高，建議放在熟練後或複習回合。",
+  "entries": [
+    {
+      "char": "拍",
+      "zy": "ㄆㄞ",
+      "lessonId": "G1S1-L1",
+      "word": "拍手",
+      "confusables": [
+        "伯",
+        "怕",
+        "白"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "手",
+      "zy": "ㄕㄡˇ",
+      "lessonId": "G1S1-L1",
+      "word": "左手",
+      "confusables": [
+        "毛",
+        "乎",
+        "看"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "左",
+      "zy": "ㄗㄨㄛˇ",
+      "lessonId": "G1S1-L1",
+      "word": "左手",
+      "confusables": [
+        "右",
+        "在",
+        "友"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "右",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L1",
+      "word": "右手",
+      "confusables": [
+        "左",
+        "石",
+        "有"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "你",
+      "zy": "ㄋㄧˇ",
+      "lessonId": "G1S1-L1",
+      "word": "你好",
+      "confusables": [
+        "妳",
+        "他",
+        "尼"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "他",
+      "zy": "ㄊㄚ",
+      "lessonId": "G1S1-L1",
+      "word": "他們",
+      "confusables": [
+        "她",
+        "也",
+        "地"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "也",
+      "zy": "ㄧㄝˇ",
+      "lessonId": "G1S1-L1",
+      "word": "也好",
+      "confusables": [
+        "他",
+        "乜",
+        "地"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "上",
+      "zy": "ㄕㄤˋ",
+      "lessonId": "G1S1-L1",
+      "word": "上下",
+      "confusables": [
+        "下",
+        "止",
+        "土"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "下",
+      "zy": "ㄒㄧㄚˋ",
+      "lessonId": "G1S1-L1",
+      "word": "上下",
+      "confusables": [
+        "上",
+        "卞",
+        "不"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "這",
+      "zy": "ㄓㄜˋ",
+      "lessonId": "G1S1-L2",
+      "word": "這裡",
+      "confusables": [
+        "過",
+        "道",
+        "近"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "是",
+      "zy": "ㄕˋ",
+      "lessonId": "G1S1-L2",
+      "word": "是誰",
+      "confusables": [
+        "足",
+        "走",
+        "定"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "誰",
+      "zy": "ㄕㄟˊ",
+      "lessonId": "G1S1-L2",
+      "word": "是誰",
+      "confusables": [
+        "雖",
+        "推",
+        "維"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "的",
+      "zy": "˙ㄉㄜ",
+      "lessonId": "G1S1-L2",
+      "word": "我的",
+      "confusables": [
+        "白",
+        "勺",
+        "豹"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "我",
+      "zy": "ㄨㄛˇ",
+      "lessonId": "G1S1-L2",
+      "word": "我們",
+      "confusables": [
+        "找",
+        "俄",
+        "成"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "分",
+      "zy": "ㄈㄣ",
+      "lessonId": "G1S1-L2",
+      "word": "分開",
+      "confusables": [
+        "份",
+        "公",
+        "盆"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "好",
+      "zy": "ㄏㄠˇ",
+      "lessonId": "G1S1-L2",
+      "word": "好人",
+      "confusables": [
+        "子",
+        "如",
+        "奶"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "了",
+      "zy": "˙ㄌㄜ",
+      "lessonId": "G1S1-L2",
+      "word": "好了",
+      "confusables": [
+        "子",
+        "孑",
+        "孓"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "啊",
+      "zy": "ㄚ",
+      "lessonId": "G1S1-L2",
+      "word": "啊",
+      "confusables": [
+        "阿",
+        "呵",
+        "何"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "多",
+      "zy": "ㄉㄨㄛ",
+      "lessonId": "G1S1-L2",
+      "word": "好多",
+      "confusables": [
+        "夕",
+        "朵",
+        "名"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "個",
+      "zy": "ㄍㄜˋ",
+      "lessonId": "G1S1-L2",
+      "word": "個子",
+      "confusables": [
+        "固",
+        "各",
+        "回"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "秋",
+      "zy": "ㄑㄧㄡ",
+      "lessonId": "G1S1-L3",
+      "word": "秋千",
+      "confusables": [
+        "和",
+        "狄",
+        "愁"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "千",
+      "zy": "ㄑㄧㄢ",
+      "lessonId": "G1S1-L3",
+      "word": "秋千",
+      "confusables": [
+        "干",
+        "午",
+        "十"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "和",
+      "zy": "ㄏㄢˋ",
+      "lessonId": "G1S1-L3",
+      "word": "我和",
+      "confusables": [
+        "秋",
+        "私",
+        "知"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "玩",
+      "zy": "ㄨㄢˊ",
+      "lessonId": "G1S1-L3",
+      "word": "好玩",
+      "confusables": [
+        "完",
+        "頑",
+        "元"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "陪",
+      "zy": "ㄆㄟˊ",
+      "lessonId": "G1S1-L3",
+      "word": "陪我",
+      "confusables": [
+        "部",
+        "倍",
+        "培"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "高",
+      "zy": "ㄍㄠ",
+      "lessonId": "G1S1-L3",
+      "word": "高山",
+      "confusables": [
+        "亮",
+        "亭",
+        "搞"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "山",
+      "zy": "ㄕㄢ",
+      "lessonId": "G1S1-L3",
+      "word": "高山",
+      "confusables": [
+        "出",
+        "仙",
+        "上"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "到",
+      "zy": "ㄉㄠˋ",
+      "lessonId": "G1S1-L3",
+      "word": "來到",
+      "confusables": [
+        "倒",
+        "致",
+        "刀"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "大",
+      "zy": "ㄉㄚˋ",
+      "lessonId": "G1S1-L3",
+      "word": "大海",
+      "confusables": [
+        "太",
+        "天",
+        "犬"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "海",
+      "zy": "ㄏㄞˇ",
+      "lessonId": "G1S1-L3",
+      "word": "大海",
+      "confusables": [
+        "每",
+        "悔",
+        "梅"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "朋",
+      "zy": "ㄆㄥˊ",
+      "lessonId": "G1S1-L3",
+      "word": "朋友",
+      "confusables": [
+        "明",
+        "月",
+        "崩"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "友",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L3",
+      "word": "朋友",
+      "confusables": [
+        "有",
+        "又",
+        "反"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "們",
+      "zy": "˙ㄇㄣ",
+      "lessonId": "G1S1-L3",
+      "word": "我們",
+      "confusables": [
+        "門",
+        "問",
+        "悶"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "起",
+      "zy": "ㄑㄧˇ",
+      "lessonId": "G1S1-L3",
+      "word": "起來",
+      "confusables": [
+        "走",
+        "己",
+        "趕"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "子",
+      "zy": "ㄗˇ",
+      "lessonId": "G1S1-L4",
+      "word": "孩子",
+      "confusables": [
+        "了",
+        "孑",
+        "字"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "小",
+      "zy": "ㄒㄧㄠˇ",
+      "lessonId": "G1S1-L4",
+      "word": "小孩",
+      "confusables": [
+        "少",
+        "水",
+        "示"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "課",
+      "zy": "ㄎㄜˋ",
+      "lessonId": "G1S1-L4",
+      "word": "上課",
+      "confusables": [
+        "棵",
+        "顆",
+        "果"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "兩",
+      "zy": "ㄌㄧㄤˇ",
+      "lessonId": "G1S1-L4",
+      "word": "兩個",
+      "confusables": [
+        "雨",
+        "丙",
+        "倆"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "人",
+      "zy": "ㄖㄣˊ",
+      "lessonId": "G1S1-L4",
+      "word": "大人",
+      "confusables": [
+        "入",
+        "八",
+        "大"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "拉",
+      "zy": "ㄌㄚ",
+      "lessonId": "G1S1-L4",
+      "word": "拉手",
+      "confusables": [
+        "啦",
+        "垃",
+        "位"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "看",
+      "zy": "ㄎㄢˋ",
+      "lessonId": "G1S1-L4",
+      "word": "看到",
+      "confusables": [
+        "眉",
+        "著",
+        "首"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "找",
+      "zy": "ㄓㄠˇ",
+      "lessonId": "G1S1-L4",
+      "word": "找到",
+      "confusables": [
+        "我",
+        "伐",
+        "戎"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "隻",
+      "zy": "ㄓ",
+      "lessonId": "G1S1-L4",
+      "word": "一隻",
+      "confusables": [
+        "雙",
+        "集",
+        "隹"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "青",
+      "zy": "ㄑㄧㄥ",
+      "lessonId": "G1S1-L4",
+      "word": "青蛙",
+      "confusables": [
+        "清",
+        "晴",
+        "請"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "蛙",
+      "zy": "ㄨㄚ",
+      "lessonId": "G1S1-L4",
+      "word": "青蛙",
+      "confusables": [
+        "娃",
+        "哇",
+        "桂"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "開",
+      "zy": "ㄎㄞ",
+      "lessonId": "G1S1-L4",
+      "word": "開門",
+      "confusables": [
+        "關",
+        "門",
+        "聞"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "心",
+      "zy": "ㄒㄧㄣ",
+      "lessonId": "G1S1-L4",
+      "word": "開心",
+      "confusables": [
+        "必",
+        "小",
+        "沁"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "比",
+      "zy": "ㄅㄧˇ",
+      "lessonId": "G1S1-L5",
+      "word": "比高",
+      "confusables": [
+        "北",
+        "此",
+        "批"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "門",
+      "zy": "ㄇㄣˊ",
+      "lessonId": "G1S1-L5",
+      "word": "大門",
+      "confusables": [
+        "們",
+        "問",
+        "開"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "裡",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G1S1-L5",
+      "word": "門裡",
+      "confusables": [
+        "理",
+        "里",
+        "狸"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "外",
+      "zy": "ㄨㄞˋ",
+      "lessonId": "G1S1-L5",
+      "word": "門外",
+      "confusables": [
+        "處",
+        "夕",
+        "多"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "有",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L5",
+      "word": "有人",
+      "confusables": [
+        "友",
+        "右",
+        "又"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "什",
+      "zy": "ㄕㄣˊ",
+      "lessonId": "G1S1-L5",
+      "word": "什麼",
+      "confusables": [
+        "汁",
+        "針",
+        "十"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "麼",
+      "zy": "˙ㄇㄜ",
+      "lessonId": "G1S1-L5",
+      "word": "什麼",
+      "confusables": [
+        "魔",
+        "摩",
+        "麻"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "不",
+      "zy": "ㄅㄨˋ",
+      "lessonId": "G1S1-L5",
+      "word": "不同",
+      "confusables": [
+        "下",
+        "丕",
+        "杯"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "同",
+      "zy": "ㄊㄨㄥˊ",
+      "lessonId": "G1S1-L5",
+      "word": "不同",
+      "confusables": [
+        "洞",
+        "筒",
+        "銅"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "早",
+      "zy": "ㄗㄠˇ",
+      "lessonId": "G1S1-L5",
+      "word": "早上",
+      "confusables": [
+        "草",
+        "旱",
+        "卓"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "晚",
+      "zy": "ㄨㄢˇ",
+      "lessonId": "G1S1-L5",
+      "word": "晚上",
+      "confusables": [
+        "挽",
+        "娩",
+        "免"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "王",
+      "zy": "ㄨㄤˊ",
+      "lessonId": "G1S1-L5",
+      "word": "王子",
+      "confusables": [
+        "主",
+        "玉",
+        "汪"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "主",
+      "zy": "ㄓㄨˇ",
+      "lessonId": "G1S1-L5",
+      "word": "主人",
+      "confusables": [
+        "王",
+        "住",
+        "注"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "又",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L5",
+      "word": "又有",
+      "confusables": [
+        "叉",
+        "友",
+        "右"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "路",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G1S1-L6",
+      "word": "小路",
+      "confusables": [
+        "露",
+        "各",
+        "絡"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "長",
+      "zy": "ㄔㄤˊ",
+      "lessonId": "G1S1-L6",
+      "word": "長路",
+      "confusables": [
+        "張",
+        "帳",
+        "悵"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "白",
+      "zy": "ㄅㄞˊ",
+      "lessonId": "G1S1-L6",
+      "word": "白花",
+      "confusables": [
+        "百",
+        "自",
+        "日"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "花",
+      "zy": "ㄏㄨㄚ",
+      "lessonId": "G1S1-L6",
+      "word": "白花",
+      "confusables": [
+        "化",
+        "華",
+        "貨"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "紅",
+      "zy": "ㄏㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "word": "紅花",
+      "confusables": [
+        "江",
+        "虹",
+        "功"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "走",
+      "zy": "ㄗㄡˇ",
+      "lessonId": "G1S1-L6",
+      "word": "走路",
+      "confusables": [
+        "足",
+        "起",
+        "徒"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "在",
+      "zy": "ㄗㄞˋ",
+      "lessonId": "G1S1-L6",
+      "word": "在家",
+      "confusables": [
+        "左",
+        "存",
+        "才"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "向",
+      "zy": "ㄒㄧㄤˋ",
+      "lessonId": "G1S1-L6",
+      "word": "向前",
+      "confusables": [
+        "同",
+        "尚",
+        "晌"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "說",
+      "zy": "ㄕㄨㄛ",
+      "lessonId": "G1S1-L6",
+      "word": "說話",
+      "confusables": [
+        "悅",
+        "稅",
+        "脫"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "朵",
+      "zy": "ㄉㄨㄛˇ",
+      "lessonId": "G1S1-L6",
+      "word": "花朵",
+      "confusables": [
+        "躲",
+        "剁",
+        "垛"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "從",
+      "zy": "ㄘㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "word": "從前",
+      "confusables": [
+        "叢",
+        "縱",
+        "徒"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "char": "頭",
+      "zy": "ㄊㄡˊ",
+      "lessonId": "G1S1-L6",
+      "word": "頭上",
+      "confusables": [
+        "豆",
+        "逗",
+        "頁"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "char": "那",
+      "zy": "ㄋㄚˋ",
+      "lessonId": "G1S1-L6",
+      "word": "那裡",
+      "confusables": [
+        "哪",
+        "娜",
+        "挪"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}
