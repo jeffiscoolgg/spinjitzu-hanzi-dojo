@@ -18,8 +18,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CGrdbxQq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D4G9dK60.css">
+    <script type="module" crossorigin src="./assets/index-B4y8wAs5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-HvcTTkt7.css">
   </head>
   <body>
     <div id="app">
@@ -29,10 +29,21 @@
       <div id="orbs" class="hidden"></div>
       <div id="touch-zones" class="hidden">
         <button class="zone left" data-dir="-1" aria-label="往左閃避">◀ 左</button>
+        <button class="zone hop" id="hop-btn" aria-label="跳躍閃避">跳</button>
         <button class="zone right" data-dir="1" aria-label="往右閃避">右 ▶</button>
       </div>
-      <button id="shield-btn" class="hidden" aria-label="護盾彈反">護盾</button>
+      <button id="shield-btn" class="hidden" aria-label="按住護盾">
+        <span>護盾</span>
+        <i id="shield-meter"><b></b></i>
+      </button>
       <div id="screen"></div>
+      <div id="confirm-bar" class="hidden">
+        <p id="confirm-text">聽完介紹後，再按確定。</p>
+        <div class="row">
+          <button class="btn fire" id="confirm-yes">確定選這個 ✓</button>
+          <button class="btn ghost" id="confirm-no">取消</button>
+        </div>
+      </div>
       <div id="toast" class="hidden"></div>
     </div>
   </body>
