@@ -1,0 +1,4806 @@
+{
+  "version": "world1-g1s1-verified-v1",
+  "world": 1,
+  "semester": "1上",
+  "worldName": "火焰山門・起步道場",
+  "schoolYear": "115學年度上學期",
+  "generated": "2026-12-20 (America/Phoenix)",
+  "preparedBy": "小丹尼(LV:0)",
+  "forImport": "小J(LV:6)",
+  "sources": [
+    "教育部《重編國語辭典修訂本》dict.revised.moe.edu.tw（逐字查各讀音義項）",
+    "教育部《國語小字典》dict.mini.moe.edu.tw（小學適用）",
+    "教育部教育百科 康軒 115 上 一年級 第1–6課生字詞彙表",
+    "康軒一上課文全文（台灣手語翻譯協會 國語課本康軒一上手語版頁面所錄課文）"
+  ],
+  "zhuyinRules": {
+    "neutralTone": "輕聲點 ˙ 寫在注音符號前面（˙ㄉㄜ、˙ㄌㄜ、˙ㄇㄣ、˙ㄇㄜ、˙ㄍㄜ、˙ㄗ），直排在字右側時顯示在最上方。",
+    "yiSandhi": "句子與詞語注音已套用「一」變調：後接第四聲或輕聲量詞「個」讀 ㄧˊ（一個 ㄧˊ ˙ㄍㄜ）；後接一、二、三聲讀 ㄧˋ（一起 ㄧˋ ㄑㄧˇ、一頭 ㄧˋ ㄊㄡˊ）；序數或單念讀 ㄧ（一二三）。",
+    "buSandhi": "「不」後接第四聲讀 ㄅㄨˊ；本冊「不同」後接二聲，讀 ㄅㄨˋ。",
+    "charVsWord": "characters[].zy 是單字讀音；wordZy 與句子注音依詞語實際讀法（例如 個子 ㄍㄜˋ ˙ㄗ、一個 ㄧˊ ˙ㄍㄜ）。"
+  },
+  "counts": {
+    "characters": 74,
+    "lessons": 6,
+    "stages": 12,
+    "fillBlankQuestions": 36,
+    "sentenceOrderQuestions": 19,
+    "zhuyinNeedsReviewRemaining": 0,
+    "auditChangelogEntries": 74
+  },
+  "characters": [
+    {
+      "char": "拍",
+      "zy": "ㄆㄞ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "拍手",
+      "wordZy": "ㄆㄞ ㄕㄡˇ",
+      "speakRepeat": "拍，拍手！",
+      "speakRepeatZy": "ㄆㄞ ㄆㄞ ㄕㄡˇ",
+      "distractors": [
+        "手",
+        "找",
+        "拉"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄆㄞ",
+      "audioIds": {
+        "char": "w1_char_01",
+        "word": "w1_word_01",
+        "repeat": "w1_repeat_01"
+      }
+    },
+    {
+      "char": "手",
+      "zy": "ㄕㄡˇ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "左手",
+      "wordZy": "ㄗㄨㄛˇ ㄕㄡˇ",
+      "speakRepeat": "手，左手！",
+      "speakRepeatZy": "ㄕㄡˇ ㄗㄨㄛˇ ㄕㄡˇ",
+      "distractors": [
+        "拍",
+        "找",
+        "子"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄡˇ",
+      "audioIds": {
+        "char": "w1_char_02",
+        "word": "w1_word_02",
+        "repeat": "w1_repeat_02"
+      }
+    },
+    {
+      "char": "左",
+      "zy": "ㄗㄨㄛˇ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "左手",
+      "wordZy": "ㄗㄨㄛˇ ㄕㄡˇ",
+      "speakRepeat": "左，左手！",
+      "speakRepeatZy": "ㄗㄨㄛˇ ㄗㄨㄛˇ ㄕㄡˇ",
+      "distractors": [
+        "右",
+        "在",
+        "有"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄗㄨㄛˇ",
+      "audioIds": {
+        "char": "w1_char_03",
+        "word": "w1_word_02",
+        "repeat": "w1_repeat_03"
+      }
+    },
+    {
+      "char": "右",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "右手",
+      "wordZy": "ㄧㄡˋ ㄕㄡˇ",
+      "speakRepeat": "右，右手！",
+      "speakRepeatZy": "ㄧㄡˋ ㄧㄡˋ ㄕㄡˇ",
+      "distractors": [
+        "左",
+        "有",
+        "友"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄧㄡˋ",
+      "audioIds": {
+        "char": "w1_char_04",
+        "word": "w1_word_03",
+        "repeat": "w1_repeat_04"
+      }
+    },
+    {
+      "char": "你",
+      "zy": "ㄋㄧˇ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "你好",
+      "wordZy": "ㄋㄧˇ ㄏㄠˇ",
+      "speakRepeat": "你，你好！",
+      "speakRepeatZy": "ㄋㄧˇ ㄋㄧˇ ㄏㄠˇ",
+      "distractors": [
+        "他",
+        "我",
+        "們"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄋㄧˇ",
+      "audioIds": {
+        "char": "w1_char_05",
+        "word": "w1_word_04",
+        "repeat": "w1_repeat_05"
+      }
+    },
+    {
+      "char": "他",
+      "zy": "ㄊㄚ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "他們",
+      "wordZy": "ㄊㄚ ˙ㄇㄣ",
+      "speakRepeat": "他，他們！",
+      "speakRepeatZy": "ㄊㄚ ㄊㄚ ˙ㄇㄣ",
+      "distractors": [
+        "你",
+        "我",
+        "也"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄊㄚ",
+      "audioIds": {
+        "char": "w1_char_06",
+        "word": "w1_word_05",
+        "repeat": "w1_repeat_06"
+      }
+    },
+    {
+      "char": "也",
+      "zy": "ㄧㄝˇ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "也好",
+      "wordZy": "ㄧㄝˇ ㄏㄠˇ",
+      "speakRepeat": "也，也好！",
+      "speakRepeatZy": "ㄧㄝˇ ㄧㄝˇ ㄏㄠˇ",
+      "distractors": [
+        "他",
+        "有",
+        "右"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄧㄝˇ",
+      "audioIds": {
+        "char": "w1_char_07",
+        "word": "w1_word_06",
+        "repeat": "w1_repeat_07"
+      }
+    },
+    {
+      "char": "上",
+      "zy": "ㄕㄤˋ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "上下",
+      "wordZy": "ㄕㄤˋ ㄒㄧㄚˋ",
+      "speakRepeat": "上，上下！",
+      "speakRepeatZy": "ㄕㄤˋ ㄕㄤˋ ㄒㄧㄚˋ",
+      "distractors": [
+        "下",
+        "山",
+        "主"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄤˋ",
+      "audioIds": {
+        "char": "w1_char_08",
+        "word": "w1_word_07",
+        "repeat": "w1_repeat_08"
+      }
+    },
+    {
+      "char": "下",
+      "zy": "ㄒㄧㄚˋ",
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "word": "上下",
+      "wordZy": "ㄕㄤˋ ㄒㄧㄚˋ",
+      "speakRepeat": "下，上下！",
+      "speakRepeatZy": "ㄒㄧㄚˋ ㄕㄤˋ ㄒㄧㄚˋ",
+      "distractors": [
+        "上",
+        "不",
+        "小"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄒㄧㄚˋ",
+      "audioIds": {
+        "char": "w1_char_09",
+        "word": "w1_word_07",
+        "repeat": "w1_repeat_09"
+      }
+    },
+    {
+      "char": "這",
+      "zy": "ㄓㄜˋ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "這裡",
+      "wordZy": "ㄓㄜˋ ㄌㄧˇ",
+      "speakRepeat": "這，這裡！",
+      "speakRepeatZy": "ㄓㄜˋ ㄓㄜˋ ㄌㄧˇ",
+      "distractors": [
+        "那",
+        "是",
+        "誰"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄓㄜˋ",
+      "audioIds": {
+        "char": "w1_char_10",
+        "word": "w1_word_08",
+        "repeat": "w1_repeat_10"
+      }
+    },
+    {
+      "char": "是",
+      "zy": "ㄕˋ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "是誰",
+      "wordZy": "ㄕˋ ㄕㄟˊ",
+      "speakRepeat": "是，是誰！",
+      "speakRepeatZy": "ㄕˋ ㄕˋ ㄕㄟˊ",
+      "distractors": [
+        "這",
+        "什",
+        "說"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕˋ",
+      "audioIds": {
+        "char": "w1_char_11",
+        "word": "w1_word_09",
+        "repeat": "w1_repeat_11"
+      }
+    },
+    {
+      "char": "誰",
+      "zy": "ㄕㄟˊ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "是誰",
+      "wordZy": "ㄕˋ ㄕㄟˊ",
+      "speakRepeat": "誰，是誰！",
+      "speakRepeatZy": "ㄕㄟˊ ㄕˋ ㄕㄟˊ",
+      "distractors": [
+        "什",
+        "這",
+        "說"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄨㄟˊ",
+      "audioIds": {
+        "char": "w1_char_12",
+        "word": "w1_word_09",
+        "repeat": "w1_repeat_12"
+      }
+    },
+    {
+      "char": "的",
+      "zy": "˙ㄉㄜ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "我的",
+      "wordZy": "ㄨㄛˇ ˙ㄉㄜ",
+      "speakRepeat": "的，我的！",
+      "speakRepeatZy": "˙ㄉㄜ ㄨㄛˇ ˙ㄉㄜ",
+      "distractors": [
+        "了",
+        "個",
+        "好"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄉㄜ˙",
+      "audioIds": {
+        "char": "w1_char_13",
+        "word": "w1_word_10",
+        "repeat": "w1_repeat_13"
+      }
+    },
+    {
+      "char": "我",
+      "zy": "ㄨㄛˇ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "我們",
+      "wordZy": "ㄨㄛˇ ˙ㄇㄣ",
+      "speakRepeat": "我，我們！",
+      "speakRepeatZy": "ㄨㄛˇ ㄨㄛˇ ˙ㄇㄣ",
+      "distractors": [
+        "你",
+        "找",
+        "們"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄛˇ",
+      "audioIds": {
+        "char": "w1_char_14",
+        "word": "w1_word_11",
+        "repeat": "w1_repeat_14"
+      }
+    },
+    {
+      "char": "分",
+      "zy": "ㄈㄣ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "分開",
+      "wordZy": "ㄈㄣ ㄎㄞ",
+      "speakRepeat": "分，分開！",
+      "speakRepeatZy": "ㄈㄣ ㄈㄣ ㄎㄞ",
+      "distractors": [
+        "個",
+        "好",
+        "朵"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄈㄣ",
+      "audioIds": {
+        "char": "w1_char_15",
+        "word": "w1_word_12",
+        "repeat": "w1_repeat_15"
+      }
+    },
+    {
+      "char": "好",
+      "zy": "ㄏㄠˇ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "好人",
+      "wordZy": "ㄏㄠˇ ㄖㄣˊ",
+      "speakRepeat": "好，好人！",
+      "speakRepeatZy": "ㄏㄠˇ ㄏㄠˇ ㄖㄣˊ",
+      "distractors": [
+        "了",
+        "子",
+        "早"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄏㄠˇ",
+      "audioIds": {
+        "char": "w1_char_16",
+        "word": "w1_word_13",
+        "repeat": "w1_repeat_16"
+      }
+    },
+    {
+      "char": "了",
+      "zy": "˙ㄌㄜ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "好了",
+      "wordZy": "ㄏㄠˇ ˙ㄌㄜ",
+      "speakRepeat": "了，好了！",
+      "speakRepeatZy": "˙ㄌㄜ ㄏㄠˇ ˙ㄌㄜ",
+      "distractors": [
+        "子",
+        "好",
+        "的"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄌㄜ˙",
+      "audioIds": {
+        "char": "w1_char_17",
+        "word": "w1_word_14",
+        "repeat": "w1_repeat_17"
+      }
+    },
+    {
+      "char": "啊",
+      "zy": "ㄚ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "啊",
+      "wordZy": "ㄚ",
+      "speakRepeat": "啊，啊！",
+      "speakRepeatZy": "ㄚ ㄚ",
+      "distractors": [
+        "麼",
+        "的",
+        "了"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄚ˙",
+      "audioIds": {
+        "char": "w1_char_18",
+        "word": "w1_char_18",
+        "repeat": "w1_repeat_18"
+      }
+    },
+    {
+      "char": "多",
+      "zy": "ㄉㄨㄛ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "好多",
+      "wordZy": "ㄏㄠˇ ㄉㄨㄛ",
+      "speakRepeat": "多，好多！",
+      "speakRepeatZy": "ㄉㄨㄛ ㄏㄠˇ ㄉㄨㄛ",
+      "distractors": [
+        "朵",
+        "大",
+        "好"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄉㄨㄛ",
+      "audioIds": {
+        "char": "w1_char_19",
+        "word": "w1_word_15",
+        "repeat": "w1_repeat_19"
+      }
+    },
+    {
+      "char": "個",
+      "zy": "ㄍㄜˋ",
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "word": "個子",
+      "wordZy": "ㄍㄜˋ ˙ㄗ",
+      "speakRepeat": "個，個子！",
+      "speakRepeatZy": "ㄍㄜˋ ㄍㄜˋ ˙ㄗ",
+      "distractors": [
+        "朵",
+        "隻",
+        "子"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄍㄜˋ",
+      "audioIds": {
+        "char": "w1_char_20",
+        "word": "w1_word_16",
+        "repeat": "w1_repeat_20"
+      }
+    },
+    {
+      "char": "秋",
+      "zy": "ㄑㄧㄡ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "秋千",
+      "wordZy": "ㄑㄧㄡ ㄑㄧㄢ",
+      "speakRepeat": "秋，秋千！",
+      "speakRepeatZy": "ㄑㄧㄡ ㄑㄧㄡ ㄑㄧㄢ",
+      "distractors": [
+        "千",
+        "和",
+        "朋"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄑㄧㄡ",
+      "audioIds": {
+        "char": "w1_char_21",
+        "word": "w1_word_17",
+        "repeat": "w1_repeat_21"
+      }
+    },
+    {
+      "char": "千",
+      "zy": "ㄑㄧㄢ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "秋千",
+      "wordZy": "ㄑㄧㄡ ㄑㄧㄢ",
+      "speakRepeat": "千，秋千！",
+      "speakRepeatZy": "ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ",
+      "distractors": [
+        "秋",
+        "山",
+        "玩"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄑㄧㄢ",
+      "audioIds": {
+        "char": "w1_char_22",
+        "word": "w1_word_17",
+        "repeat": "w1_repeat_22"
+      }
+    },
+    {
+      "char": "和",
+      "zy": "ㄏㄢˋ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "我和",
+      "wordZy": "ㄨㄛˇ ㄏㄢˋ",
+      "speakRepeat": "和，我和！",
+      "speakRepeatZy": "ㄏㄢˋ ㄨㄛˇ ㄏㄢˋ",
+      "distractors": [
+        "秋",
+        "玩",
+        "朋"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄏㄜˊ",
+      "audioIds": {
+        "char": "w1_char_23",
+        "word": "w1_word_18",
+        "repeat": "w1_repeat_23"
+      }
+    },
+    {
+      "char": "玩",
+      "zy": "ㄨㄢˊ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "好玩",
+      "wordZy": "ㄏㄠˇ ㄨㄢˊ",
+      "speakRepeat": "玩，好玩！",
+      "speakRepeatZy": "ㄨㄢˊ ㄏㄠˇ ㄨㄢˊ",
+      "distractors": [
+        "陪",
+        "朋",
+        "我"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄢˊ",
+      "audioIds": {
+        "char": "w1_char_24",
+        "word": "w1_word_19",
+        "repeat": "w1_repeat_24"
+      }
+    },
+    {
+      "char": "陪",
+      "zy": "ㄆㄟˊ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "陪我",
+      "wordZy": "ㄆㄟˊ ㄨㄛˇ",
+      "speakRepeat": "陪，陪我！",
+      "speakRepeatZy": "ㄆㄟˊ ㄆㄟˊ ㄨㄛˇ",
+      "distractors": [
+        "玩",
+        "朋",
+        "海"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄆㄟˊ",
+      "audioIds": {
+        "char": "w1_char_25",
+        "word": "w1_word_20",
+        "repeat": "w1_repeat_25"
+      }
+    },
+    {
+      "char": "高",
+      "zy": "ㄍㄠ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "高山",
+      "wordZy": "ㄍㄠ ㄕㄢ",
+      "speakRepeat": "高，高山！",
+      "speakRepeatZy": "ㄍㄠ ㄍㄠ ㄕㄢ",
+      "distractors": [
+        "山",
+        "長",
+        "頭"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄍㄠ",
+      "audioIds": {
+        "char": "w1_char_26",
+        "word": "w1_word_21",
+        "repeat": "w1_repeat_26"
+      }
+    },
+    {
+      "char": "山",
+      "zy": "ㄕㄢ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "高山",
+      "wordZy": "ㄍㄠ ㄕㄢ",
+      "speakRepeat": "山，高山！",
+      "speakRepeatZy": "ㄕㄢ ㄍㄠ ㄕㄢ",
+      "distractors": [
+        "高",
+        "上",
+        "海"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄢ",
+      "audioIds": {
+        "char": "w1_char_27",
+        "word": "w1_word_21",
+        "repeat": "w1_repeat_27"
+      }
+    },
+    {
+      "char": "到",
+      "zy": "ㄉㄠˋ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "來到",
+      "wordZy": "ㄌㄞˊ ㄉㄠˋ",
+      "speakRepeat": "到，來到！",
+      "speakRepeatZy": "ㄉㄠˋ ㄌㄞˊ ㄉㄠˋ",
+      "distractors": [
+        "在",
+        "找",
+        "走"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄉㄠˋ",
+      "audioIds": {
+        "char": "w1_char_28",
+        "word": "w1_word_22",
+        "repeat": "w1_repeat_28"
+      }
+    },
+    {
+      "char": "大",
+      "zy": "ㄉㄚˋ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "大海",
+      "wordZy": "ㄉㄚˋ ㄏㄞˇ",
+      "speakRepeat": "大，大海！",
+      "speakRepeatZy": "ㄉㄚˋ ㄉㄚˋ ㄏㄞˇ",
+      "distractors": [
+        "小",
+        "多",
+        "人"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄉㄚˋ",
+      "audioIds": {
+        "char": "w1_char_29",
+        "word": "w1_word_23",
+        "repeat": "w1_repeat_29"
+      }
+    },
+    {
+      "char": "海",
+      "zy": "ㄏㄞˇ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "大海",
+      "wordZy": "ㄉㄚˋ ㄏㄞˇ",
+      "speakRepeat": "海，大海！",
+      "speakRepeatZy": "ㄏㄞˇ ㄉㄚˋ ㄏㄞˇ",
+      "distractors": [
+        "山",
+        "大",
+        "玩"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄏㄞˇ",
+      "audioIds": {
+        "char": "w1_char_30",
+        "word": "w1_word_23",
+        "repeat": "w1_repeat_30"
+      }
+    },
+    {
+      "char": "朋",
+      "zy": "ㄆㄥˊ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "朋友",
+      "wordZy": "ㄆㄥˊ ㄧㄡˇ",
+      "speakRepeat": "朋，朋友！",
+      "speakRepeatZy": "ㄆㄥˊ ㄆㄥˊ ㄧㄡˇ",
+      "distractors": [
+        "友",
+        "有",
+        "又"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄆㄥˊ",
+      "audioIds": {
+        "char": "w1_char_31",
+        "word": "w1_word_24",
+        "repeat": "w1_repeat_31"
+      }
+    },
+    {
+      "char": "友",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "朋友",
+      "wordZy": "ㄆㄥˊ ㄧㄡˇ",
+      "speakRepeat": "友，朋友！",
+      "speakRepeatZy": "ㄧㄡˇ ㄆㄥˊ ㄧㄡˇ",
+      "distractors": [
+        "有",
+        "又",
+        "右"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄧㄡˇ",
+      "audioIds": {
+        "char": "w1_char_32",
+        "word": "w1_word_24",
+        "repeat": "w1_repeat_32"
+      }
+    },
+    {
+      "char": "們",
+      "zy": "˙ㄇㄣ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "我們",
+      "wordZy": "ㄨㄛˇ ˙ㄇㄣ",
+      "speakRepeat": "們，我們！",
+      "speakRepeatZy": "˙ㄇㄣ ㄨㄛˇ ˙ㄇㄣ",
+      "distractors": [
+        "門",
+        "我",
+        "什"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄇㄣ˙",
+      "audioIds": {
+        "char": "w1_char_33",
+        "word": "w1_word_11",
+        "repeat": "w1_repeat_33"
+      }
+    },
+    {
+      "char": "起",
+      "zy": "ㄑㄧˇ",
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "word": "起來",
+      "wordZy": "ㄑㄧˇ ㄌㄞˊ",
+      "speakRepeat": "起，起來！",
+      "speakRepeatZy": "ㄑㄧˇ ㄑㄧˇ ㄌㄞˊ",
+      "distractors": [
+        "走",
+        "比",
+        "開"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄑㄧˇ",
+      "audioIds": {
+        "char": "w1_char_34",
+        "word": "w1_word_25",
+        "repeat": "w1_repeat_34"
+      }
+    },
+    {
+      "char": "子",
+      "zy": "ㄗˇ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "孩子",
+      "wordZy": "ㄏㄞˊ ˙ㄗ",
+      "speakRepeat": "子，孩子！",
+      "speakRepeatZy": "ㄗˇ ㄏㄞˊ ˙ㄗ",
+      "distractors": [
+        "了",
+        "小",
+        "個"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄗˇ",
+      "audioIds": {
+        "char": "w1_char_35",
+        "word": "w1_word_26",
+        "repeat": "w1_repeat_35"
+      }
+    },
+    {
+      "char": "小",
+      "zy": "ㄒㄧㄠˇ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "小孩",
+      "wordZy": "ㄒㄧㄠˇ ㄏㄞˊ",
+      "speakRepeat": "小，小孩！",
+      "speakRepeatZy": "ㄒㄧㄠˇ ㄒㄧㄠˇ ㄏㄞˊ",
+      "distractors": [
+        "大",
+        "子",
+        "了"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄒㄧㄠˇ",
+      "audioIds": {
+        "char": "w1_char_36",
+        "word": "w1_word_27",
+        "repeat": "w1_repeat_36"
+      }
+    },
+    {
+      "char": "課",
+      "zy": "ㄎㄜˋ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "上課",
+      "wordZy": "ㄕㄤˋ ㄎㄜˋ",
+      "speakRepeat": "課，上課！",
+      "speakRepeatZy": "ㄎㄜˋ ㄕㄤˋ ㄎㄜˋ",
+      "distractors": [
+        "門",
+        "說",
+        "開"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄎㄜˋ",
+      "audioIds": {
+        "char": "w1_char_37",
+        "word": "w1_word_28",
+        "repeat": "w1_repeat_37"
+      }
+    },
+    {
+      "char": "兩",
+      "zy": "ㄌㄧㄤˇ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "兩個",
+      "wordZy": "ㄌㄧㄤˇ ˙ㄍㄜ",
+      "speakRepeat": "兩，兩個！",
+      "speakRepeatZy": "ㄌㄧㄤˇ ㄌㄧㄤˇ ˙ㄍㄜ",
+      "distractors": [
+        "個",
+        "人",
+        "從"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄌㄧㄤˇ",
+      "audioIds": {
+        "char": "w1_char_38",
+        "word": "w1_word_29",
+        "repeat": "w1_repeat_38"
+      }
+    },
+    {
+      "char": "人",
+      "zy": "ㄖㄣˊ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "大人",
+      "wordZy": "ㄉㄚˋ ㄖㄣˊ",
+      "speakRepeat": "人，大人！",
+      "speakRepeatZy": "ㄖㄣˊ ㄉㄚˋ ㄖㄣˊ",
+      "distractors": [
+        "大",
+        "小",
+        "個"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄖㄣˊ",
+      "audioIds": {
+        "char": "w1_char_39",
+        "word": "w1_word_30",
+        "repeat": "w1_repeat_39"
+      }
+    },
+    {
+      "char": "拉",
+      "zy": "ㄌㄚ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "拉手",
+      "wordZy": "ㄌㄚ ㄕㄡˇ",
+      "speakRepeat": "拉，拉手！",
+      "speakRepeatZy": "ㄌㄚ ㄌㄚ ㄕㄡˇ",
+      "distractors": [
+        "拍",
+        "找",
+        "玩"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄌㄚ",
+      "audioIds": {
+        "char": "w1_char_40",
+        "word": "w1_word_31",
+        "repeat": "w1_repeat_40"
+      }
+    },
+    {
+      "char": "看",
+      "zy": "ㄎㄢˋ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "看到",
+      "wordZy": "ㄎㄢˋ ㄉㄠˋ",
+      "speakRepeat": "看，看到！",
+      "speakRepeatZy": "ㄎㄢˋ ㄎㄢˋ ㄉㄠˋ",
+      "distractors": [
+        "找",
+        "開",
+        "說"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄎㄢˋ",
+      "audioIds": {
+        "char": "w1_char_41",
+        "word": "w1_word_32",
+        "repeat": "w1_repeat_41"
+      }
+    },
+    {
+      "char": "找",
+      "zy": "ㄓㄠˇ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "找到",
+      "wordZy": "ㄓㄠˇ ㄉㄠˋ",
+      "speakRepeat": "找，找到！",
+      "speakRepeatZy": "ㄓㄠˇ ㄓㄠˇ ㄉㄠˋ",
+      "distractors": [
+        "我",
+        "拉",
+        "看"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄓㄠˇ",
+      "audioIds": {
+        "char": "w1_char_42",
+        "word": "w1_word_33",
+        "repeat": "w1_repeat_42"
+      }
+    },
+    {
+      "char": "隻",
+      "zy": "ㄓ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "一隻",
+      "wordZy": "ㄧˋ ㄓ",
+      "speakRepeat": "隻，一隻！",
+      "speakRepeatZy": "ㄓ ㄧˋ ㄓ",
+      "distractors": [
+        "個",
+        "朵",
+        "兩"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄓ",
+      "audioIds": {
+        "char": "w1_char_43",
+        "word": "w1_word_34",
+        "repeat": "w1_repeat_43"
+      }
+    },
+    {
+      "char": "青",
+      "zy": "ㄑㄧㄥ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "青蛙",
+      "wordZy": "ㄑㄧㄥ ㄨㄚ",
+      "speakRepeat": "青，青蛙！",
+      "speakRepeatZy": "ㄑㄧㄥ ㄑㄧㄥ ㄨㄚ",
+      "distractors": [
+        "紅",
+        "白",
+        "花"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄑㄧㄥ",
+      "audioIds": {
+        "char": "w1_char_44",
+        "word": "w1_word_35",
+        "repeat": "w1_repeat_44"
+      }
+    },
+    {
+      "char": "蛙",
+      "zy": "ㄨㄚ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "青蛙",
+      "wordZy": "ㄑㄧㄥ ㄨㄚ",
+      "speakRepeat": "蛙，青蛙！",
+      "speakRepeatZy": "ㄨㄚ ㄑㄧㄥ ㄨㄚ",
+      "distractors": [
+        "花",
+        "青",
+        "玩"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄚ",
+      "audioIds": {
+        "char": "w1_char_45",
+        "word": "w1_word_35",
+        "repeat": "w1_repeat_45"
+      }
+    },
+    {
+      "char": "開",
+      "zy": "ㄎㄞ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "開門",
+      "wordZy": "ㄎㄞ ㄇㄣˊ",
+      "speakRepeat": "開，開門！",
+      "speakRepeatZy": "ㄎㄞ ㄎㄞ ㄇㄣˊ",
+      "distractors": [
+        "門",
+        "心",
+        "玩"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄎㄞ",
+      "audioIds": {
+        "char": "w1_char_46",
+        "word": "w1_word_36",
+        "repeat": "w1_repeat_46"
+      }
+    },
+    {
+      "char": "心",
+      "zy": "ㄒㄧㄣ",
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "word": "開心",
+      "wordZy": "ㄎㄞ ㄒㄧㄣ",
+      "speakRepeat": "心，開心！",
+      "speakRepeatZy": "ㄒㄧㄣ ㄎㄞ ㄒㄧㄣ",
+      "distractors": [
+        "小",
+        "開",
+        "也"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄒㄧㄣ",
+      "audioIds": {
+        "char": "w1_char_47",
+        "word": "w1_word_37",
+        "repeat": "w1_repeat_47"
+      }
+    },
+    {
+      "char": "比",
+      "zy": "ㄅㄧˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "比高",
+      "wordZy": "ㄅㄧˇ ㄍㄠ",
+      "speakRepeat": "比，比高！",
+      "speakRepeatZy": "ㄅㄧˇ ㄅㄧˇ ㄍㄠ",
+      "distractors": [
+        "朋",
+        "不",
+        "白"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄅㄧˇ",
+      "audioIds": {
+        "char": "w1_char_48",
+        "word": "w1_word_38",
+        "repeat": "w1_repeat_48"
+      }
+    },
+    {
+      "char": "門",
+      "zy": "ㄇㄣˊ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "大門",
+      "wordZy": "ㄉㄚˋ ㄇㄣˊ",
+      "speakRepeat": "門，大門！",
+      "speakRepeatZy": "ㄇㄣˊ ㄉㄚˋ ㄇㄣˊ",
+      "distractors": [
+        "們",
+        "開",
+        "同"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄇㄣˊ",
+      "audioIds": {
+        "char": "w1_char_49",
+        "word": "w1_word_39",
+        "repeat": "w1_repeat_49"
+      }
+    },
+    {
+      "char": "裡",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "門裡",
+      "wordZy": "ㄇㄣˊ ㄌㄧˇ",
+      "speakRepeat": "裡，門裡！",
+      "speakRepeatZy": "ㄌㄧˇ ㄇㄣˊ ㄌㄧˇ",
+      "distractors": [
+        "外",
+        "路",
+        "在"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄌㄧˇ",
+      "audioIds": {
+        "char": "w1_char_50",
+        "word": "w1_word_40",
+        "repeat": "w1_repeat_50"
+      }
+    },
+    {
+      "char": "外",
+      "zy": "ㄨㄞˋ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "門外",
+      "wordZy": "ㄇㄣˊ ㄨㄞˋ",
+      "speakRepeat": "外，門外！",
+      "speakRepeatZy": "ㄨㄞˋ ㄇㄣˊ ㄨㄞˋ",
+      "distractors": [
+        "裡",
+        "門",
+        "白"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄞˋ",
+      "audioIds": {
+        "char": "w1_char_51",
+        "word": "w1_word_41",
+        "repeat": "w1_repeat_51"
+      }
+    },
+    {
+      "char": "有",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "有人",
+      "wordZy": "ㄧㄡˇ ㄖㄣˊ",
+      "speakRepeat": "有，有人！",
+      "speakRepeatZy": "ㄧㄡˇ ㄧㄡˇ ㄖㄣˊ",
+      "distractors": [
+        "友",
+        "又",
+        "右"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄧㄡˇ",
+      "audioIds": {
+        "char": "w1_char_52",
+        "word": "w1_word_42",
+        "repeat": "w1_repeat_52"
+      }
+    },
+    {
+      "char": "什",
+      "zy": "ㄕㄣˊ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "什麼",
+      "wordZy": "ㄕㄣˊ ˙ㄇㄜ",
+      "speakRepeat": "什，什麼！",
+      "speakRepeatZy": "ㄕㄣˊ ㄕㄣˊ ˙ㄇㄜ",
+      "distractors": [
+        "誰",
+        "是",
+        "說"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄣˊ",
+      "audioIds": {
+        "char": "w1_char_53",
+        "word": "w1_word_43",
+        "repeat": "w1_repeat_53"
+      }
+    },
+    {
+      "char": "麼",
+      "zy": "˙ㄇㄜ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "什麼",
+      "wordZy": "ㄕㄣˊ ˙ㄇㄜ",
+      "speakRepeat": "麼，什麼！",
+      "speakRepeatZy": "˙ㄇㄜ ㄕㄣˊ ˙ㄇㄜ",
+      "distractors": [
+        "什",
+        "啊",
+        "的"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄇㄜ˙",
+      "audioIds": {
+        "char": "w1_char_54",
+        "word": "w1_word_43",
+        "repeat": "w1_repeat_54"
+      }
+    },
+    {
+      "char": "不",
+      "zy": "ㄅㄨˋ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "不同",
+      "wordZy": "ㄅㄨˋ ㄊㄨㄥˊ",
+      "speakRepeat": "不，不同！",
+      "speakRepeatZy": "ㄅㄨˊ ㄅㄨˋ ㄊㄨㄥˊ",
+      "distractors": [
+        "下",
+        "小",
+        "比"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄅㄨˋ",
+      "audioIds": {
+        "char": "w1_char_55",
+        "word": "w1_word_44",
+        "repeat": "w1_repeat_55"
+      }
+    },
+    {
+      "char": "同",
+      "zy": "ㄊㄨㄥˊ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "不同",
+      "wordZy": "ㄅㄨˋ ㄊㄨㄥˊ",
+      "speakRepeat": "同，不同！",
+      "speakRepeatZy": "ㄊㄨㄥˊ ㄅㄨˋ ㄊㄨㄥˊ",
+      "distractors": [
+        "門",
+        "們",
+        "高"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄊㄨㄥˊ",
+      "audioIds": {
+        "char": "w1_char_56",
+        "word": "w1_word_44",
+        "repeat": "w1_repeat_56"
+      }
+    },
+    {
+      "char": "早",
+      "zy": "ㄗㄠˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "早上",
+      "wordZy": "ㄗㄠˇ ㄕㄤˋ",
+      "speakRepeat": "早，早上！",
+      "speakRepeatZy": "ㄗㄠˇ ㄗㄠˇ ㄕㄤˋ",
+      "distractors": [
+        "晚",
+        "找",
+        "好"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄗㄠˇ",
+      "audioIds": {
+        "char": "w1_char_57",
+        "word": "w1_word_45",
+        "repeat": "w1_repeat_57"
+      }
+    },
+    {
+      "char": "晚",
+      "zy": "ㄨㄢˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "晚上",
+      "wordZy": "ㄨㄢˇ ㄕㄤˋ",
+      "speakRepeat": "晚，晚上！",
+      "speakRepeatZy": "ㄨㄢˇ ㄨㄢˇ ㄕㄤˋ",
+      "distractors": [
+        "早",
+        "玩",
+        "看"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄢˇ",
+      "audioIds": {
+        "char": "w1_char_58",
+        "word": "w1_word_46",
+        "repeat": "w1_repeat_58"
+      }
+    },
+    {
+      "char": "王",
+      "zy": "ㄨㄤˊ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "王子",
+      "wordZy": "ㄨㄤˊ ㄗˇ",
+      "speakRepeat": "王，王子！",
+      "speakRepeatZy": "ㄨㄤˊ ㄨㄤˊ ㄗˇ",
+      "distractors": [
+        "主",
+        "玩",
+        "上"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄨㄤˊ",
+      "audioIds": {
+        "char": "w1_char_59",
+        "word": "w1_word_47",
+        "repeat": "w1_repeat_59"
+      }
+    },
+    {
+      "char": "主",
+      "zy": "ㄓㄨˇ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "主人",
+      "wordZy": "ㄓㄨˇ ㄖㄣˊ",
+      "speakRepeat": "主，主人！",
+      "speakRepeatZy": "ㄓㄨˇ ㄓㄨˇ ㄖㄣˊ",
+      "distractors": [
+        "王",
+        "上",
+        "子"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄓㄨˇ",
+      "audioIds": {
+        "char": "w1_char_60",
+        "word": "w1_word_48",
+        "repeat": "w1_repeat_60"
+      }
+    },
+    {
+      "char": "又",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "word": "又有",
+      "wordZy": "ㄧㄡˋ ㄧㄡˇ",
+      "speakRepeat": "又，又有！",
+      "speakRepeatZy": "ㄧㄡˋ ㄧㄡˋ ㄧㄡˇ",
+      "distractors": [
+        "有",
+        "友",
+        "右"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄧㄡˋ",
+      "audioIds": {
+        "char": "w1_char_61",
+        "word": "w1_word_49",
+        "repeat": "w1_repeat_61"
+      }
+    },
+    {
+      "char": "路",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "小路",
+      "wordZy": "ㄒㄧㄠˇ ㄌㄨˋ",
+      "speakRepeat": "路，小路！",
+      "speakRepeatZy": "ㄌㄨˋ ㄒㄧㄠˇ ㄌㄨˋ",
+      "distractors": [
+        "走",
+        "裡",
+        "門"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄌㄨˋ",
+      "audioIds": {
+        "char": "w1_char_62",
+        "word": "w1_word_50",
+        "repeat": "w1_repeat_62"
+      }
+    },
+    {
+      "char": "長",
+      "zy": "ㄔㄤˊ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "長路",
+      "wordZy": "ㄔㄤˊ ㄌㄨˋ",
+      "speakRepeat": "長，長路！",
+      "speakRepeatZy": "ㄔㄤˊ ㄔㄤˊ ㄌㄨˋ",
+      "distractors": [
+        "高",
+        "大",
+        "頭"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄔㄤˊ",
+      "audioIds": {
+        "char": "w1_char_63",
+        "word": "w1_word_51",
+        "repeat": "w1_repeat_63"
+      }
+    },
+    {
+      "char": "白",
+      "zy": "ㄅㄞˊ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "白花",
+      "wordZy": "ㄅㄞˊ ㄏㄨㄚ",
+      "speakRepeat": "白，白花！",
+      "speakRepeatZy": "ㄅㄞˊ ㄅㄞˊ ㄏㄨㄚ",
+      "distractors": [
+        "紅",
+        "花",
+        "比"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄅㄞˊ",
+      "audioIds": {
+        "char": "w1_char_64",
+        "word": "w1_word_52",
+        "repeat": "w1_repeat_64"
+      }
+    },
+    {
+      "char": "花",
+      "zy": "ㄏㄨㄚ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "白花",
+      "wordZy": "ㄅㄞˊ ㄏㄨㄚ",
+      "speakRepeat": "花，白花！",
+      "speakRepeatZy": "ㄏㄨㄚ ㄅㄞˊ ㄏㄨㄚ",
+      "distractors": [
+        "蛙",
+        "白",
+        "紅"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄏㄨㄚ",
+      "audioIds": {
+        "char": "w1_char_65",
+        "word": "w1_word_52",
+        "repeat": "w1_repeat_65"
+      }
+    },
+    {
+      "char": "紅",
+      "zy": "ㄏㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "紅花",
+      "wordZy": "ㄏㄨㄥˊ ㄏㄨㄚ",
+      "speakRepeat": "紅，紅花！",
+      "speakRepeatZy": "ㄏㄨㄥˊ ㄏㄨㄥˊ ㄏㄨㄚ",
+      "distractors": [
+        "花",
+        "青",
+        "白"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄏㄨㄥˊ",
+      "audioIds": {
+        "char": "w1_char_66",
+        "word": "w1_word_53",
+        "repeat": "w1_repeat_66"
+      }
+    },
+    {
+      "char": "走",
+      "zy": "ㄗㄡˇ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "走路",
+      "wordZy": "ㄗㄡˇ ㄌㄨˋ",
+      "speakRepeat": "走，走路！",
+      "speakRepeatZy": "ㄗㄡˇ ㄗㄡˇ ㄌㄨˋ",
+      "distractors": [
+        "路",
+        "起",
+        "找"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄗㄡˇ",
+      "audioIds": {
+        "char": "w1_char_67",
+        "word": "w1_word_54",
+        "repeat": "w1_repeat_67"
+      }
+    },
+    {
+      "char": "在",
+      "zy": "ㄗㄞˋ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "在家",
+      "wordZy": "ㄗㄞˋ ㄐㄧㄚ",
+      "speakRepeat": "在，在家！",
+      "speakRepeatZy": "ㄗㄞˋ ㄗㄞˋ ㄐㄧㄚ",
+      "distractors": [
+        "左",
+        "有",
+        "找"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄗㄞˋ",
+      "audioIds": {
+        "char": "w1_char_68",
+        "word": "w1_word_55",
+        "repeat": "w1_repeat_68"
+      }
+    },
+    {
+      "char": "向",
+      "zy": "ㄒㄧㄤˋ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "向前",
+      "wordZy": "ㄒㄧㄤˋ ㄑㄧㄢˊ",
+      "speakRepeat": "向，向前！",
+      "speakRepeatZy": "ㄒㄧㄤˋ ㄒㄧㄤˋ ㄑㄧㄢˊ",
+      "distractors": [
+        "同",
+        "上"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄒㄧㄤˋ",
+      "audioIds": {
+        "char": "w1_char_69",
+        "word": "w1_word_56",
+        "repeat": "w1_repeat_69"
+      }
+    },
+    {
+      "char": "說",
+      "zy": "ㄕㄨㄛ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "說話",
+      "wordZy": "ㄕㄨㄛ ㄏㄨㄚˋ",
+      "speakRepeat": "說，說話！",
+      "speakRepeatZy": "ㄕㄨㄛ ㄕㄨㄛ ㄏㄨㄚˋ",
+      "distractors": [
+        "誰",
+        "課",
+        "好"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄕㄨㄛ",
+      "audioIds": {
+        "char": "w1_char_70",
+        "word": "w1_word_57",
+        "repeat": "w1_repeat_70"
+      }
+    },
+    {
+      "char": "朵",
+      "zy": "ㄉㄨㄛˇ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "花朵",
+      "wordZy": "ㄏㄨㄚ ㄉㄨㄛˇ",
+      "speakRepeat": "朵，花朵！",
+      "speakRepeatZy": "ㄉㄨㄛˇ ㄏㄨㄚ ㄉㄨㄛˇ",
+      "distractors": [
+        "多",
+        "花",
+        "個"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄉㄨㄛˇ",
+      "audioIds": {
+        "char": "w1_char_71",
+        "word": "w1_word_58",
+        "repeat": "w1_repeat_71"
+      }
+    },
+    {
+      "char": "從",
+      "zy": "ㄘㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "從前",
+      "wordZy": "ㄘㄨㄥˊ ㄑㄧㄢˊ",
+      "speakRepeat": "從，從前！",
+      "speakRepeatZy": "ㄘㄨㄥˊ ㄘㄨㄥˊ ㄑㄧㄢˊ",
+      "distractors": [
+        "走",
+        "兩",
+        "頭"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄘㄨㄥˊ",
+      "audioIds": {
+        "char": "w1_char_72",
+        "word": "w1_word_59",
+        "repeat": "w1_repeat_72"
+      }
+    },
+    {
+      "char": "頭",
+      "zy": "ㄊㄡˊ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "頭上",
+      "wordZy": "ㄊㄡˊ ㄕㄤˋ",
+      "speakRepeat": "頭，頭上！",
+      "speakRepeatZy": "ㄊㄡˊ ㄊㄡˊ ㄕㄤˋ",
+      "distractors": [
+        "手",
+        "大",
+        "高"
+      ],
+      "polyphone": false,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄊㄡˊ",
+      "audioIds": {
+        "char": "w1_char_73",
+        "word": "w1_word_60",
+        "repeat": "w1_repeat_73"
+      }
+    },
+    {
+      "char": "那",
+      "zy": "ㄋㄚˋ",
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "word": "那裡",
+      "wordZy": "ㄋㄚˋ ㄌㄧˇ",
+      "speakRepeat": "那，那裡！",
+      "speakRepeatZy": "ㄋㄚˋ ㄋㄚˋ ㄌㄧˇ",
+      "distractors": [
+        "這",
+        "他",
+        "的"
+      ],
+      "polyphone": true,
+      "zhuyinNeedsReview": false,
+      "sourceZhuyin": "ㄋㄚˋ",
+      "audioIds": {
+        "char": "w1_char_74",
+        "word": "w1_word_61",
+        "repeat": "w1_repeat_74"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "G1S1-L1",
+      "lesson": 1,
+      "lessonTitle": "拍拍手",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150101",
+      "characters": [
+        "拍",
+        "手",
+        "左",
+        "右",
+        "你",
+        "他",
+        "也",
+        "上",
+        "下"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l01-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "拍",
+            "手",
+            "左",
+            "右",
+            "你"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "拍",
+            "手",
+            "左",
+            "右",
+            "你"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l01-b",
+          "stage": "B",
+          "name": "短句應用／小 Boss 挑戰",
+          "newChars": [
+            "他",
+            "也",
+            "上",
+            "下"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "他",
+            "也",
+            "上",
+            "下"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l01_fill_01",
+            "w1_l01_fill_02",
+            "w1_l01_fill_03",
+            "w1_l01_fill_04",
+            "w1_l01_fill_05",
+            "w1_l01_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l01_order_01",
+            "w1_l01_order_02",
+            "w1_l01_order_03"
+          ],
+          "boss": "小 Boss 挑戰"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l01_fill_01",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "左＿拍，右拍拍。",
+          "answer": "手",
+          "answerZy": "ㄕㄡˇ",
+          "options": [
+            "手",
+            "門",
+            "花"
+          ],
+          "fullSentence": "左手拍，右拍拍。",
+          "fullSentenceZy": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄧㄡˋ ㄆㄞ ㄆㄞ",
+          "audioText": "左手拍，右拍拍。",
+          "focus": [
+            "手"
+          ],
+          "audioId": "w1_fill_01"
+        },
+        {
+          "id": "w1_l01_fill_02",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "左拍拍，＿拍拍。",
+          "answer": "右",
+          "answerZy": "ㄧㄡˋ",
+          "options": [
+            "右",
+            "左",
+            "上"
+          ],
+          "fullSentence": "左拍拍，右拍拍。",
+          "fullSentenceZy": "ㄗㄨㄛˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄆㄞ ㄆㄞ",
+          "audioText": "左拍拍，右拍拍。",
+          "focus": [
+            "右"
+          ],
+          "audioId": "w1_fill_02"
+        },
+        {
+          "id": "w1_l01_fill_03",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "你拍拍，＿也拍。",
+          "answer": "他",
+          "answerZy": "ㄊㄚ",
+          "options": [
+            "他",
+            "我",
+            "下"
+          ],
+          "fullSentence": "你拍拍，他也拍。",
+          "fullSentenceZy": "ㄋㄧˇ ㄆㄞ ㄆㄞ ㄊㄚ ㄧㄝˇ ㄆㄞ",
+          "audioText": "你拍拍，他也拍。",
+          "focus": [
+            "他"
+          ],
+          "audioId": "w1_fill_03"
+        },
+        {
+          "id": "w1_l01_fill_04",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "＿上下下拍拍拍。",
+          "answer": "上",
+          "answerZy": "ㄕㄤˋ",
+          "options": [
+            "上",
+            "下",
+            "大"
+          ],
+          "fullSentence": "上上下下拍拍拍。",
+          "fullSentenceZy": "ㄕㄤˋ ㄕㄤˋ ㄒㄧㄚˋ ㄒㄧㄚˋ ㄆㄞ ㄆㄞ ㄆㄞ",
+          "audioText": "上上下下拍拍拍。",
+          "focus": [
+            "上"
+          ],
+          "audioId": "w1_fill_04"
+        },
+        {
+          "id": "w1_l01_fill_05",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "你拍＿，我也拍手。",
+          "answer": "手",
+          "answerZy": "ㄕㄡˇ",
+          "options": [
+            "手",
+            "心",
+            "頭"
+          ],
+          "fullSentence": "你拍手，我也拍手。",
+          "fullSentenceZy": "ㄋㄧˇ ㄆㄞ ㄕㄡˇ ㄨㄛˇ ㄧㄝˇ ㄆㄞ ㄕㄡˇ",
+          "audioText": "你拍手，我也拍手。",
+          "focus": [
+            "手"
+          ],
+          "audioId": "w1_fill_05"
+        },
+        {
+          "id": "w1_l01_fill_06",
+          "type": "fill",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "＿手拍拍，右手拍拍。",
+          "answer": "左",
+          "answerZy": "ㄗㄨㄛˇ",
+          "options": [
+            "左",
+            "右",
+            "上"
+          ],
+          "fullSentence": "左手拍拍，右手拍拍。",
+          "fullSentenceZy": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄕㄡˇ ㄆㄞ ㄆㄞ",
+          "audioText": "左手拍拍，右手拍拍。",
+          "focus": [
+            "左"
+          ],
+          "audioId": "w1_fill_06"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l01_order_01",
+          "type": "sentence",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "你拍拍，",
+            "他也拍，",
+            "上下拍。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            2,
+            0
+          ],
+          "presentedCards": [
+            "他也拍，",
+            "上下拍。",
+            "你拍拍，"
+          ],
+          "answer": [
+            "你拍拍，",
+            "他也拍，",
+            "上下拍。"
+          ],
+          "fullSentence": "你拍拍，他也拍，上下拍。",
+          "fullSentenceZy": "ㄋㄧˇ ㄆㄞ ㄆㄞ ㄊㄚ ㄧㄝˇ ㄆㄞ ㄕㄤˋ ㄒㄧㄚˋ ㄆㄞ",
+          "audioText": "你拍拍，他也拍，上下拍。",
+          "focus": [
+            "拍",
+            "你",
+            "他",
+            "也",
+            "上",
+            "下"
+          ],
+          "audioId": "w1_order_01"
+        },
+        {
+          "id": "w1_l01_order_02",
+          "type": "sentence",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "左手拍拍，",
+            "右手拍拍，",
+            "上下拍拍。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            0,
+            1
+          ],
+          "presentedCards": [
+            "上下拍拍。",
+            "左手拍拍，",
+            "右手拍拍，"
+          ],
+          "answer": [
+            "左手拍拍，",
+            "右手拍拍，",
+            "上下拍拍。"
+          ],
+          "fullSentence": "左手拍拍，右手拍拍，上下拍拍。",
+          "fullSentenceZy": "ㄗㄨㄛˇ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄧㄡˋ ㄕㄡˇ ㄆㄞ ㄆㄞ ㄕㄤˋ ㄒㄧㄚˋ ㄆㄞ ㄆㄞ",
+          "audioText": "左手拍拍，右手拍拍，上下拍拍。",
+          "focus": [
+            "拍",
+            "手",
+            "左",
+            "右",
+            "上",
+            "下"
+          ],
+          "audioId": "w1_order_02"
+        },
+        {
+          "id": "w1_l01_order_03",
+          "type": "sentence",
+          "lesson": 1,
+          "stageId": "w1-l01-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "你拍手，",
+            "我也拍手，",
+            "大家一起拍手。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            0,
+            2
+          ],
+          "presentedCards": [
+            "我也拍手，",
+            "你拍手，",
+            "大家一起拍手。"
+          ],
+          "answer": [
+            "你拍手，",
+            "我也拍手，",
+            "大家一起拍手。"
+          ],
+          "fullSentence": "你拍手，我也拍手，大家一起拍手。",
+          "fullSentenceZy": "ㄋㄧˇ ㄆㄞ ㄕㄡˇ ㄨㄛˇ ㄧㄝˇ ㄆㄞ ㄕㄡˇ ㄉㄚˋ ㄐㄧㄚ ㄧˋ ㄑㄧˇ ㄆㄞ ㄕㄡˇ",
+          "audioText": "你拍手，我也拍手，大家一起拍手。",
+          "focus": [
+            "拍",
+            "手",
+            "你",
+            "也",
+            "我",
+            "大",
+            "起"
+          ],
+          "audioId": "w1_order_03"
+        }
+      ]
+    },
+    {
+      "lessonId": "G1S1-L2",
+      "lesson": 2,
+      "lessonTitle": "這是誰的?",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150102",
+      "characters": [
+        "這",
+        "是",
+        "誰",
+        "的",
+        "我",
+        "分",
+        "好",
+        "了",
+        "啊",
+        "多",
+        "個"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l02-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "這",
+            "是",
+            "誰",
+            "的",
+            "我",
+            "分"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "這",
+            "是",
+            "誰",
+            "的",
+            "我",
+            "分"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l02-b",
+          "stage": "B",
+          "name": "短句應用／小 Boss 挑戰",
+          "newChars": [
+            "好",
+            "了",
+            "啊",
+            "多",
+            "個"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "好",
+            "了",
+            "啊",
+            "多",
+            "個"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l02_fill_01",
+            "w1_l02_fill_02",
+            "w1_l02_fill_03",
+            "w1_l02_fill_04",
+            "w1_l02_fill_05",
+            "w1_l02_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l02_order_01",
+            "w1_l02_order_02",
+            "w1_l02_order_03"
+          ],
+          "boss": "小 Boss 挑戰"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l02_fill_01",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "這是＿的？",
+          "answer": "誰",
+          "answerZy": "ㄕㄟˊ",
+          "options": [
+            "誰",
+            "我",
+            "你"
+          ],
+          "fullSentence": "這是誰的？",
+          "fullSentenceZy": "ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+          "audioText": "這是誰的？",
+          "focus": [
+            "誰"
+          ],
+          "audioId": "w1_fill_07"
+        },
+        {
+          "id": "w1_l02_fill_02",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "一二三，這是＿的。",
+          "answer": "我",
+          "answerZy": "ㄨㄛˇ",
+          "options": [
+            "我",
+            "你",
+            "他"
+          ],
+          "fullSentence": "一二三，這是我的。",
+          "fullSentenceZy": "ㄧ ㄦˋ ㄙㄢ ㄓㄜˋ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+          "audioText": "一二三，這是我的。",
+          "focus": [
+            "我"
+          ],
+          "audioId": "w1_fill_08"
+        },
+        {
+          "id": "w1_l02_fill_03",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "分好＿，啊！",
+          "answer": "了",
+          "answerZy": "˙ㄌㄜ",
+          "options": [
+            "了",
+            "的",
+            "好"
+          ],
+          "fullSentence": "分好了，啊！",
+          "fullSentenceZy": "ㄈㄣ ㄏㄠˇ ˙ㄌㄜ ㄚ",
+          "audioText": "分好了，啊！",
+          "focus": [
+            "了"
+          ],
+          "audioId": "w1_fill_09"
+        },
+        {
+          "id": "w1_l02_fill_04",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "這＿我的。",
+          "answer": "是",
+          "answerZy": "ㄕˋ",
+          "options": [
+            "是",
+            "有",
+            "在"
+          ],
+          "fullSentence": "這是我的。",
+          "fullSentenceZy": "ㄓㄜˋ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+          "audioText": "這是我的。",
+          "focus": [
+            "是"
+          ],
+          "audioId": "w1_fill_10"
+        },
+        {
+          "id": "w1_l02_fill_05",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "多＿一個，這是誰的？",
+          "answer": "了",
+          "answerZy": "˙ㄌㄜ",
+          "options": [
+            "了",
+            "好",
+            "分"
+          ],
+          "fullSentence": "多了一個，這是誰的？",
+          "fullSentenceZy": "ㄉㄨㄛ ˙ㄌㄜ ㄧˊ ˙ㄍㄜ ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+          "audioText": "多了一個，這是誰的？",
+          "focus": [
+            "了"
+          ],
+          "audioId": "w1_fill_11"
+        },
+        {
+          "id": "w1_l02_fill_06",
+          "type": "fill",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "多了一個，＿！",
+          "answer": "啊",
+          "answerZy": "ㄚ",
+          "options": [
+            "啊",
+            "的",
+            "了"
+          ],
+          "fullSentence": "多了一個，啊！",
+          "fullSentenceZy": "ㄉㄨㄛ ˙ㄌㄜ ㄧˊ ˙ㄍㄜ ㄚ",
+          "audioText": "多了一個，啊！",
+          "focus": [
+            "啊"
+          ],
+          "audioId": "w1_fill_12"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l02_order_01",
+          "type": "sentence",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "一二三，",
+            "這是",
+            "我的。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            0,
+            1
+          ],
+          "presentedCards": [
+            "我的。",
+            "一二三，",
+            "這是"
+          ],
+          "answer": [
+            "一二三，",
+            "這是",
+            "我的。"
+          ],
+          "fullSentence": "一二三，這是我的。",
+          "fullSentenceZy": "ㄧ ㄦˋ ㄙㄢ ㄓㄜˋ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+          "audioText": "一二三，這是我的。",
+          "focus": [
+            "這",
+            "是",
+            "的",
+            "我"
+          ],
+          "audioId": "w1_fill_08"
+        },
+        {
+          "id": "w1_l02_order_02",
+          "type": "sentence",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "多了一個，",
+            "這是",
+            "誰的？"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            2,
+            0
+          ],
+          "presentedCards": [
+            "這是",
+            "誰的？",
+            "多了一個，"
+          ],
+          "answer": [
+            "多了一個，",
+            "這是",
+            "誰的？"
+          ],
+          "fullSentence": "多了一個，這是誰的？",
+          "fullSentenceZy": "ㄉㄨㄛ ˙ㄌㄜ ㄧˊ ˙ㄍㄜ ㄓㄜˋ ㄕˋ ㄕㄟˊ ˙ㄉㄜ",
+          "audioText": "多了一個，這是誰的？",
+          "focus": [
+            "這",
+            "是",
+            "誰",
+            "的",
+            "了",
+            "多",
+            "個"
+          ],
+          "audioId": "w1_fill_11"
+        },
+        {
+          "id": "w1_l02_order_03",
+          "type": "sentence",
+          "lesson": 2,
+          "stageId": "w1-l02-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "這是",
+            "你的，",
+            "也是我的。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            0,
+            2,
+            1
+          ],
+          "presentedCards": [
+            "這是",
+            "也是我的。",
+            "你的，"
+          ],
+          "answer": [
+            "這是",
+            "你的，",
+            "也是我的。"
+          ],
+          "fullSentence": "這是你的，也是我的。",
+          "fullSentenceZy": "ㄓㄜˋ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ㄧㄝˇ ㄕˋ ㄨㄛˇ ˙ㄉㄜ",
+          "audioText": "這是你的，也是我的。",
+          "focus": [
+            "你",
+            "也",
+            "這",
+            "是",
+            "的",
+            "我"
+          ],
+          "audioId": "w1_order_04"
+        }
+      ]
+    },
+    {
+      "lessonId": "G1S1-L3",
+      "lesson": 3,
+      "lessonTitle": "秋千",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150103",
+      "characters": [
+        "秋",
+        "千",
+        "和",
+        "玩",
+        "陪",
+        "高",
+        "山",
+        "到",
+        "大",
+        "海",
+        "朋",
+        "友",
+        "們",
+        "起"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l03-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "秋",
+            "千",
+            "和",
+            "玩",
+            "陪",
+            "高",
+            "山"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "秋",
+            "千",
+            "和",
+            "玩",
+            "陪",
+            "高",
+            "山"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l03-b",
+          "stage": "B",
+          "name": "短句應用／小 Boss 挑戰",
+          "newChars": [
+            "到",
+            "大",
+            "海",
+            "朋",
+            "友",
+            "們",
+            "起"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "到",
+            "大",
+            "海",
+            "朋",
+            "友",
+            "們",
+            "起"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l03_fill_01",
+            "w1_l03_fill_02",
+            "w1_l03_fill_03",
+            "w1_l03_fill_04",
+            "w1_l03_fill_05",
+            "w1_l03_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l03_order_01",
+            "w1_l03_order_02",
+            "w1_l03_order_03"
+          ],
+          "boss": "小 Boss 挑戰"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l03_fill_01",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "秋千，秋千，＿我玩。",
+          "answer": "和",
+          "answerZy": "ㄏㄢˋ",
+          "options": [
+            "和",
+            "陪",
+            "在"
+          ],
+          "fullSentence": "秋千，秋千，和我玩。",
+          "fullSentenceZy": "ㄑㄧㄡ ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ ㄏㄢˋ ㄨㄛˇ ㄨㄢˊ",
+          "audioText": "秋千，秋千，和我玩。",
+          "focus": [
+            "和"
+          ],
+          "audioId": "w1_fill_13"
+        },
+        {
+          "id": "w1_l03_fill_02",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "陪我上＿山。",
+          "answer": "高",
+          "answerZy": "ㄍㄠ",
+          "options": [
+            "高",
+            "大",
+            "長"
+          ],
+          "fullSentence": "陪我上高山。",
+          "fullSentenceZy": "ㄆㄟˊ ㄨㄛˇ ㄕㄤˋ ㄍㄠ ㄕㄢ",
+          "audioText": "陪我上高山。",
+          "focus": [
+            "高"
+          ],
+          "audioId": "w1_fill_14"
+        },
+        {
+          "id": "w1_l03_fill_03",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "陪我到大＿。",
+          "answer": "海",
+          "answerZy": "ㄏㄞˇ",
+          "options": [
+            "海",
+            "山",
+            "門"
+          ],
+          "fullSentence": "陪我到大海。",
+          "fullSentenceZy": "ㄆㄟˊ ㄨㄛˇ ㄉㄠˋ ㄉㄚˋ ㄏㄞˇ",
+          "audioText": "陪我到大海。",
+          "focus": [
+            "海"
+          ],
+          "audioId": "w1_fill_15"
+        },
+        {
+          "id": "w1_l03_fill_04",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "秋千，我的好＿友。",
+          "answer": "朋",
+          "answerZy": "ㄆㄥˊ",
+          "options": [
+            "朋",
+            "有",
+            "玩"
+          ],
+          "fullSentence": "秋千，我的好朋友。",
+          "fullSentenceZy": "ㄑㄧㄡ ㄑㄧㄢ ㄨㄛˇ ˙ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ",
+          "audioText": "秋千，我的好朋友。",
+          "focus": [
+            "朋"
+          ],
+          "audioId": "w1_fill_16"
+        },
+        {
+          "id": "w1_l03_fill_05",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "我們一＿玩秋千。",
+          "answer": "起",
+          "answerZy": "ㄑㄧˇ",
+          "options": [
+            "起",
+            "走",
+            "開"
+          ],
+          "fullSentence": "我們一起玩秋千。",
+          "fullSentenceZy": "ㄨㄛˇ ˙ㄇㄣ ㄧˋ ㄑㄧˇ ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ",
+          "audioText": "我們一起玩秋千。",
+          "focus": [
+            "起"
+          ],
+          "audioId": "w1_fill_17"
+        },
+        {
+          "id": "w1_l03_fill_06",
+          "type": "fill",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "我和＿友一起玩秋千。",
+          "answer": "朋",
+          "answerZy": "ㄆㄥˊ",
+          "options": [
+            "朋",
+            "有",
+            "玩"
+          ],
+          "fullSentence": "我和朋友一起玩秋千。",
+          "fullSentenceZy": "ㄨㄛˇ ㄏㄢˋ ㄆㄥˊ ㄧㄡˇ ㄧˋ ㄑㄧˇ ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ",
+          "audioText": "我和朋友一起玩秋千。",
+          "focus": [
+            "朋"
+          ],
+          "audioId": "w1_fill_18"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l03_order_01",
+          "type": "sentence",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "秋千，秋千，",
+            "和我玩，",
+            "陪我上高山。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            1,
+            0
+          ],
+          "presentedCards": [
+            "陪我上高山。",
+            "和我玩，",
+            "秋千，秋千，"
+          ],
+          "answer": [
+            "秋千，秋千，",
+            "和我玩，",
+            "陪我上高山。"
+          ],
+          "fullSentence": "秋千，秋千，和我玩，陪我上高山。",
+          "fullSentenceZy": "ㄑㄧㄡ ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ ㄏㄢˋ ㄨㄛˇ ㄨㄢˊ ㄆㄟˊ ㄨㄛˇ ㄕㄤˋ ㄍㄠ ㄕㄢ",
+          "audioText": "秋千，秋千，和我玩，陪我上高山。",
+          "focus": [
+            "上",
+            "我",
+            "秋",
+            "千",
+            "和",
+            "玩",
+            "陪",
+            "高",
+            "山"
+          ],
+          "audioId": "w1_order_05"
+        },
+        {
+          "id": "w1_l03_order_02",
+          "type": "sentence",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "我們",
+            "一起",
+            "玩秋千。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            0,
+            2
+          ],
+          "presentedCards": [
+            "一起",
+            "我們",
+            "玩秋千。"
+          ],
+          "answer": [
+            "我們",
+            "一起",
+            "玩秋千。"
+          ],
+          "fullSentence": "我們一起玩秋千。",
+          "fullSentenceZy": "ㄨㄛˇ ˙ㄇㄣ ㄧˋ ㄑㄧˇ ㄨㄢˊ ㄑㄧㄡ ㄑㄧㄢ",
+          "audioText": "我們一起玩秋千。",
+          "focus": [
+            "我",
+            "秋",
+            "千",
+            "玩",
+            "們",
+            "起"
+          ],
+          "audioId": "w1_fill_17"
+        },
+        {
+          "id": "w1_l03_order_03",
+          "type": "sentence",
+          "lesson": 3,
+          "stageId": "w1-l03-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "秋千是",
+            "我的",
+            "好朋友。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            0,
+            1
+          ],
+          "presentedCards": [
+            "好朋友。",
+            "秋千是",
+            "我的"
+          ],
+          "answer": [
+            "秋千是",
+            "我的",
+            "好朋友。"
+          ],
+          "fullSentence": "秋千是我的好朋友。",
+          "fullSentenceZy": "ㄑㄧㄡ ㄑㄧㄢ ㄕˋ ㄨㄛˇ ˙ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ",
+          "audioText": "秋千是我的好朋友。",
+          "focus": [
+            "是",
+            "的",
+            "我",
+            "好",
+            "秋",
+            "千",
+            "朋",
+            "友"
+          ],
+          "audioId": "w1_order_06"
+        }
+      ]
+    },
+    {
+      "lessonId": "G1S1-L4",
+      "lesson": 4,
+      "lessonTitle": "大個子，小個子",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150104",
+      "characters": [
+        "子",
+        "小",
+        "課",
+        "兩",
+        "人",
+        "拉",
+        "看",
+        "找",
+        "隻",
+        "青",
+        "蛙",
+        "開",
+        "心"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l04-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "子",
+            "小",
+            "課",
+            "兩",
+            "人",
+            "拉",
+            "看"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "子",
+            "小",
+            "課",
+            "兩",
+            "人",
+            "拉",
+            "看"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l04-b",
+          "stage": "B",
+          "name": "短句應用／小 Boss 挑戰",
+          "newChars": [
+            "找",
+            "隻",
+            "青",
+            "蛙",
+            "開",
+            "心"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "找",
+            "隻",
+            "青",
+            "蛙",
+            "開",
+            "心"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l04_fill_01",
+            "w1_l04_fill_02",
+            "w1_l04_fill_03",
+            "w1_l04_fill_04",
+            "w1_l04_fill_05",
+            "w1_l04_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l04_order_01",
+            "w1_l04_order_02",
+            "w1_l04_order_03"
+          ],
+          "boss": "小 Boss 挑戰"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l04_fill_01",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "兩個＿，手拉手。",
+          "answer": "人",
+          "answerZy": "ㄖㄣˊ",
+          "options": [
+            "人",
+            "子",
+            "隻"
+          ],
+          "fullSentence": "兩個人，手拉手。",
+          "fullSentenceZy": "ㄌㄧㄤˇ ˙ㄍㄜ ㄖㄣˊ ㄕㄡˇ ㄌㄚ ㄕㄡˇ",
+          "audioText": "兩個人，手拉手。",
+          "focus": [
+            "人"
+          ],
+          "audioId": "w1_fill_19"
+        },
+        {
+          "id": "w1_l04_fill_02",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "左看看，右＿找。",
+          "answer": "找",
+          "answerZy": "ㄓㄠˇ",
+          "options": [
+            "找",
+            "看",
+            "拉"
+          ],
+          "fullSentence": "左看看，右找找。",
+          "fullSentenceZy": "ㄗㄨㄛˇ ㄎㄢˋ ㄎㄢˋ ㄧㄡˋ ㄓㄠˇ ㄓㄠˇ",
+          "audioText": "左看看，右找找。",
+          "focus": [
+            "找"
+          ],
+          "audioId": "w1_fill_20"
+        },
+        {
+          "id": "w1_l04_fill_03",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "小個子看到一＿大青蛙。",
+          "answer": "隻",
+          "answerZy": "ㄓ",
+          "options": [
+            "隻",
+            "個",
+            "朵"
+          ],
+          "fullSentence": "小個子看到一隻大青蛙。",
+          "fullSentenceZy": "ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ ㄎㄢˋ ㄉㄠˋ ㄧˋ ㄓ ㄉㄚˋ ㄑㄧㄥ ㄨㄚ",
+          "audioText": "小個子看到一隻大青蛙。",
+          "focus": [
+            "隻"
+          ],
+          "audioId": "w1_fill_21"
+        },
+        {
+          "id": "w1_l04_fill_04",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "一起上＿一起玩。",
+          "answer": "課",
+          "answerZy": "ㄎㄜˋ",
+          "options": [
+            "課",
+            "門",
+            "山"
+          ],
+          "fullSentence": "一起上課一起玩。",
+          "fullSentenceZy": "ㄧˋ ㄑㄧˇ ㄕㄤˋ ㄎㄜˋ ㄧˋ ㄑㄧˇ ㄨㄢˊ",
+          "audioText": "一起上課一起玩。",
+          "focus": [
+            "課"
+          ],
+          "audioId": "w1_fill_22"
+        },
+        {
+          "id": "w1_l04_fill_05",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "看看找找好開＿。",
+          "answer": "心",
+          "answerZy": "ㄒㄧㄣ",
+          "options": [
+            "心",
+            "門",
+            "手"
+          ],
+          "fullSentence": "看看找找好開心。",
+          "fullSentenceZy": "ㄎㄢˋ ㄎㄢˋ ㄓㄠˇ ㄓㄠˇ ㄏㄠˇ ㄎㄞ ㄒㄧㄣ",
+          "audioText": "看看找找好開心。",
+          "focus": [
+            "心"
+          ],
+          "audioId": "w1_fill_23"
+        },
+        {
+          "id": "w1_l04_fill_06",
+          "type": "fill",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "大個子，＿個子。",
+          "answer": "小",
+          "answerZy": "ㄒㄧㄠˇ",
+          "options": [
+            "小",
+            "大",
+            "多"
+          ],
+          "fullSentence": "大個子，小個子。",
+          "fullSentenceZy": "ㄉㄚˋ ㄍㄜˋ ˙ㄗ ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ",
+          "audioText": "大個子，小個子。",
+          "focus": [
+            "小"
+          ],
+          "audioId": "w1_fill_24"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l04_order_01",
+          "type": "sentence",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "兩個人，",
+            "手拉手，",
+            "一起上課。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            0,
+            2
+          ],
+          "presentedCards": [
+            "手拉手，",
+            "兩個人，",
+            "一起上課。"
+          ],
+          "answer": [
+            "兩個人，",
+            "手拉手，",
+            "一起上課。"
+          ],
+          "fullSentence": "兩個人，手拉手，一起上課。",
+          "fullSentenceZy": "ㄌㄧㄤˇ ˙ㄍㄜ ㄖㄣˊ ㄕㄡˇ ㄌㄚ ㄕㄡˇ ㄧˋ ㄑㄧˇ ㄕㄤˋ ㄎㄜˋ",
+          "audioText": "兩個人，手拉手，一起上課。",
+          "focus": [
+            "手",
+            "上",
+            "個",
+            "起",
+            "課",
+            "兩",
+            "人",
+            "拉"
+          ],
+          "audioId": "w1_order_07"
+        },
+        {
+          "id": "w1_l04_order_02",
+          "type": "sentence",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "小個子",
+            "看到",
+            "一隻大青蛙。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            1,
+            0
+          ],
+          "presentedCards": [
+            "一隻大青蛙。",
+            "看到",
+            "小個子"
+          ],
+          "answer": [
+            "小個子",
+            "看到",
+            "一隻大青蛙。"
+          ],
+          "fullSentence": "小個子看到一隻大青蛙。",
+          "fullSentenceZy": "ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ ㄎㄢˋ ㄉㄠˋ ㄧˋ ㄓ ㄉㄚˋ ㄑㄧㄥ ㄨㄚ",
+          "audioText": "小個子看到一隻大青蛙。",
+          "focus": [
+            "個",
+            "到",
+            "大",
+            "子",
+            "小",
+            "看",
+            "隻",
+            "青",
+            "蛙"
+          ],
+          "audioId": "w1_fill_21"
+        },
+        {
+          "id": "w1_l04_order_03",
+          "type": "sentence",
+          "lesson": 4,
+          "stageId": "w1-l04-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "大個子，小個子，",
+            "看看找找，",
+            "好開心。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            0,
+            2,
+            1
+          ],
+          "presentedCards": [
+            "大個子，小個子，",
+            "好開心。",
+            "看看找找，"
+          ],
+          "answer": [
+            "大個子，小個子，",
+            "看看找找，",
+            "好開心。"
+          ],
+          "fullSentence": "大個子，小個子，看看找找，好開心。",
+          "fullSentenceZy": "ㄉㄚˋ ㄍㄜˋ ˙ㄗ ㄒㄧㄠˇ ㄍㄜˋ ˙ㄗ ㄎㄢˋ ㄎㄢˋ ㄓㄠˇ ㄓㄠˇ ㄏㄠˇ ㄎㄞ ㄒㄧㄣ",
+          "audioText": "大個子，小個子，看看找找，好開心。",
+          "focus": [
+            "好",
+            "個",
+            "大",
+            "子",
+            "小",
+            "看",
+            "找",
+            "開",
+            "心"
+          ],
+          "audioId": "w1_order_08"
+        }
+      ]
+    },
+    {
+      "lessonId": "G1S1-L5",
+      "lesson": 5,
+      "lessonTitle": "比一比",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150105",
+      "characters": [
+        "比",
+        "門",
+        "裡",
+        "外",
+        "有",
+        "什",
+        "麼",
+        "不",
+        "同",
+        "早",
+        "晚",
+        "王",
+        "主",
+        "又"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l05-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "比",
+            "門",
+            "裡",
+            "外",
+            "有",
+            "什",
+            "麼"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "比",
+            "門",
+            "裡",
+            "外",
+            "有",
+            "什",
+            "麼"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l05-b",
+          "stage": "B",
+          "name": "短句應用／小 Boss 挑戰",
+          "newChars": [
+            "不",
+            "同",
+            "早",
+            "晚",
+            "王",
+            "主",
+            "又"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "不",
+            "同",
+            "早",
+            "晚",
+            "王",
+            "主",
+            "又"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l05_fill_01",
+            "w1_l05_fill_02",
+            "w1_l05_fill_03",
+            "w1_l05_fill_04",
+            "w1_l05_fill_05",
+            "w1_l05_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l05_order_01",
+            "w1_l05_order_02",
+            "w1_l05_order_03"
+          ],
+          "boss": "小 Boss 挑戰"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l05_fill_01",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "門裡門＿，比一比。",
+          "answer": "外",
+          "answerZy": "ㄨㄞˋ",
+          "options": [
+            "外",
+            "裡",
+            "上"
+          ],
+          "fullSentence": "門裡門外，比一比。",
+          "fullSentenceZy": "ㄇㄣˊ ㄌㄧˇ ㄇㄣˊ ㄨㄞˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+          "audioText": "門裡門外，比一比。",
+          "focus": [
+            "外"
+          ],
+          "audioId": "w1_fill_25"
+        },
+        {
+          "id": "w1_l05_fill_02",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "有＿麼不同？",
+          "answer": "什",
+          "answerZy": "ㄕㄣˊ",
+          "options": [
+            "什",
+            "誰",
+            "是"
+          ],
+          "fullSentence": "有什麼不同？",
+          "fullSentenceZy": "ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+          "audioText": "有什麼不同？",
+          "focus": [
+            "什"
+          ],
+          "audioId": "w1_fill_26"
+        },
+        {
+          "id": "w1_l05_fill_03",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "早上＿上，比一比。",
+          "answer": "晚",
+          "answerZy": "ㄨㄢˇ",
+          "options": [
+            "晚",
+            "早",
+            "好"
+          ],
+          "fullSentence": "早上晚上，比一比。",
+          "fullSentenceZy": "ㄗㄠˇ ㄕㄤˋ ㄨㄢˇ ㄕㄤˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ",
+          "audioText": "早上晚上，比一比。",
+          "focus": [
+            "晚"
+          ],
+          "audioId": "w1_fill_27"
+        },
+        {
+          "id": "w1_l05_fill_04",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "王子的＿，主人的主。",
+          "answer": "王",
+          "answerZy": "ㄨㄤˊ",
+          "options": [
+            "王",
+            "主",
+            "大"
+          ],
+          "fullSentence": "王子的王，主人的主。",
+          "fullSentenceZy": "ㄨㄤˊ ㄗˇ ˙ㄉㄜ ㄨㄤˊ ㄓㄨˇ ㄖㄣˊ ˙ㄉㄜ ㄓㄨˇ",
+          "audioText": "王子的王，主人的主。",
+          "focus": [
+            "王"
+          ],
+          "audioId": "w1_fill_28"
+        },
+        {
+          "id": "w1_l05_fill_05",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "比一比，＿有什麼不同？",
+          "answer": "又",
+          "answerZy": "ㄧㄡˋ",
+          "options": [
+            "又",
+            "也",
+            "不"
+          ],
+          "fullSentence": "比一比，又有什麼不同？",
+          "fullSentenceZy": "ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˋ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+          "audioText": "比一比，又有什麼不同？",
+          "focus": [
+            "又"
+          ],
+          "audioId": "w1_fill_29"
+        },
+        {
+          "id": "w1_l05_fill_06",
+          "type": "fill",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "我在門＿，你在門外。",
+          "answer": "裡",
+          "answerZy": "ㄌㄧˇ",
+          "options": [
+            "裡",
+            "外",
+            "上"
+          ],
+          "fullSentence": "我在門裡，你在門外。",
+          "fullSentenceZy": "ㄨㄛˇ ㄗㄞˋ ㄇㄣˊ ㄌㄧˇ ㄋㄧˇ ㄗㄞˋ ㄇㄣˊ ㄨㄞˋ",
+          "audioText": "我在門裡，你在門外。",
+          "focus": [
+            "裡"
+          ],
+          "audioId": "w1_fill_30"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l05_order_01",
+          "type": "sentence",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "門裡門外，",
+            "比一比，",
+            "有什麼不同？"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            2,
+            0
+          ],
+          "presentedCards": [
+            "比一比，",
+            "有什麼不同？",
+            "門裡門外，"
+          ],
+          "answer": [
+            "門裡門外，",
+            "比一比，",
+            "有什麼不同？"
+          ],
+          "fullSentence": "門裡門外，比一比，有什麼不同？",
+          "fullSentenceZy": "ㄇㄣˊ ㄌㄧˇ ㄇㄣˊ ㄨㄞˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+          "audioText": "門裡門外，比一比，有什麼不同？",
+          "focus": [
+            "比",
+            "門",
+            "裡",
+            "外",
+            "有",
+            "什",
+            "麼",
+            "不",
+            "同"
+          ],
+          "audioId": "w1_order_09"
+        },
+        {
+          "id": "w1_l05_order_02",
+          "type": "sentence",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "早上晚上，",
+            "比一比，",
+            "有什麼不同？"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            0,
+            1
+          ],
+          "presentedCards": [
+            "有什麼不同？",
+            "早上晚上，",
+            "比一比，"
+          ],
+          "answer": [
+            "早上晚上，",
+            "比一比，",
+            "有什麼不同？"
+          ],
+          "fullSentence": "早上晚上，比一比，有什麼不同？",
+          "fullSentenceZy": "ㄗㄠˇ ㄕㄤˋ ㄨㄢˇ ㄕㄤˋ ㄅㄧˇ ㄧˋ ㄅㄧˇ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+          "audioText": "早上晚上，比一比，有什麼不同？",
+          "focus": [
+            "上",
+            "比",
+            "有",
+            "什",
+            "麼",
+            "不",
+            "同",
+            "早",
+            "晚"
+          ],
+          "audioId": "w1_order_10"
+        },
+        {
+          "id": "w1_l05_order_03",
+          "type": "sentence",
+          "lesson": 5,
+          "stageId": "w1-l05-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "王子的王，",
+            "主人的主，",
+            "又有什麼不同？"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            1,
+            0
+          ],
+          "presentedCards": [
+            "又有什麼不同？",
+            "主人的主，",
+            "王子的王，"
+          ],
+          "answer": [
+            "王子的王，",
+            "主人的主，",
+            "又有什麼不同？"
+          ],
+          "fullSentence": "王子的王，主人的主，又有什麼不同？",
+          "fullSentenceZy": "ㄨㄤˊ ㄗˇ ˙ㄉㄜ ㄨㄤˊ ㄓㄨˇ ㄖㄣˊ ˙ㄉㄜ ㄓㄨˇ ㄧㄡˋ ㄧㄡˇ ㄕㄣˊ ˙ㄇㄜ ㄅㄨˋ ㄊㄨㄥˊ",
+          "audioText": "王子的王，主人的主，又有什麼不同？",
+          "focus": [
+            "的",
+            "子",
+            "人",
+            "有",
+            "什",
+            "麼",
+            "不",
+            "同",
+            "王",
+            "主",
+            "又"
+          ],
+          "audioId": "w1_order_11"
+        }
+      ]
+    },
+    {
+      "lessonId": "G1S1-L6",
+      "lesson": 6,
+      "lessonTitle": "小路",
+      "sourceUrl": "https://pedia.cloud.edu.tw/Bookmark/TCollection?TextNameId=0103011150106",
+      "characters": [
+        "路",
+        "長",
+        "白",
+        "花",
+        "紅",
+        "走",
+        "在",
+        "向",
+        "說",
+        "朵",
+        "從",
+        "頭",
+        "那"
+      ],
+      "stages": [
+        {
+          "stageId": "w1-l06-a",
+          "stage": "A",
+          "name": "識字配詞修練",
+          "newChars": [
+            "路",
+            "長",
+            "白",
+            "花",
+            "紅",
+            "走",
+            "在"
+          ],
+          "questionTypes": [
+            "listen",
+            "match"
+          ],
+          "characterIds": [
+            "路",
+            "長",
+            "白",
+            "花",
+            "紅",
+            "走",
+            "在"
+          ],
+          "note": "以本關新字的聽音辨字與二字詞配對為主，答對時播放 speakRepeat 並顯示組詞。"
+        },
+        {
+          "stageId": "w1-l06-b",
+          "stage": "B",
+          "name": "短句應用／世界 1 最終魔王",
+          "newChars": [
+            "向",
+            "說",
+            "朵",
+            "從",
+            "頭",
+            "那"
+          ],
+          "questionTypes": [
+            "listen",
+            "match",
+            "fill",
+            "sentence"
+          ],
+          "characterIds": [
+            "向",
+            "說",
+            "朵",
+            "從",
+            "頭",
+            "那"
+          ],
+          "fillBlankQuestionIds": [
+            "w1_l06_fill_01",
+            "w1_l06_fill_02",
+            "w1_l06_fill_03",
+            "w1_l06_fill_04",
+            "w1_l06_fill_05",
+            "w1_l06_fill_06"
+          ],
+          "sentenceOrderQuestionIds": [
+            "w1_l06_order_01",
+            "w1_l06_order_02",
+            "w1_l06_order_03",
+            "w1_l06_order_04"
+          ],
+          "boss": "世界魔王：冰霜入侵者（最後一擊為句卡重組）"
+        }
+      ],
+      "fillBlankQuestions": [
+        {
+          "id": "w1_l06_fill_01",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "＿長的小路。",
+          "answer": "長",
+          "answerZy": "ㄔㄤˊ",
+          "options": [
+            "長",
+            "小",
+            "大"
+          ],
+          "fullSentence": "長長的小路。",
+          "fullSentenceZy": "ㄔㄤˊ ㄔㄤˊ ˙ㄉㄜ ㄒㄧㄠˇ ㄌㄨˋ",
+          "audioText": "長長的小路。",
+          "focus": [
+            "長"
+          ],
+          "audioId": "w1_fill_31"
+        },
+        {
+          "id": "w1_l06_fill_02",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "開了小小的＿花。",
+          "answer": "白",
+          "answerZy": "ㄅㄞˊ",
+          "options": [
+            "白",
+            "紅",
+            "青"
+          ],
+          "fullSentence": "開了小小的白花。",
+          "fullSentenceZy": "ㄎㄞ ˙ㄌㄜ ㄒㄧㄠˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄅㄞˊ ㄏㄨㄚ",
+          "audioText": "開了小小的白花。",
+          "focus": [
+            "白"
+          ],
+          "audioId": "w1_fill_32"
+        },
+        {
+          "id": "w1_l06_fill_03",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "走＿小路上。",
+          "answer": "在",
+          "answerZy": "ㄗㄞˋ",
+          "options": [
+            "在",
+            "向",
+            "從"
+          ],
+          "fullSentence": "走在小路上。",
+          "fullSentenceZy": "ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ",
+          "audioText": "走在小路上。",
+          "focus": [
+            "在"
+          ],
+          "audioId": "w1_fill_33"
+        },
+        {
+          "id": "w1_l06_fill_04",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "我向小紅花＿你早。",
+          "answer": "說",
+          "answerZy": "ㄕㄨㄛ",
+          "options": [
+            "說",
+            "看",
+            "找"
+          ],
+          "fullSentence": "我向小紅花說你早。",
+          "fullSentenceZy": "ㄨㄛˇ ㄒㄧㄤˋ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄕㄨㄛ ㄋㄧˇ ㄗㄠˇ",
+          "audioText": "我向小紅花說你早。",
+          "focus": [
+            "說"
+          ],
+          "audioId": "w1_fill_34"
+        },
+        {
+          "id": "w1_l06_fill_05",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "一＿又一朵。",
+          "answer": "朵",
+          "answerZy": "ㄉㄨㄛˇ",
+          "options": [
+            "朵",
+            "多",
+            "隻"
+          ],
+          "fullSentence": "一朵又一朵。",
+          "fullSentenceZy": "ㄧˋ ㄉㄨㄛˇ ㄧㄡˋ ㄧˋ ㄉㄨㄛˇ",
+          "audioText": "一朵又一朵。",
+          "focus": [
+            "朵"
+          ],
+          "audioId": "w1_fill_35"
+        },
+        {
+          "id": "w1_l06_fill_06",
+          "type": "fill",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "＿這一頭開到那一頭。",
+          "answer": "從",
+          "answerZy": "ㄘㄨㄥˊ",
+          "options": [
+            "從",
+            "在",
+            "向"
+          ],
+          "fullSentence": "從這一頭開到那一頭。",
+          "fullSentenceZy": "ㄘㄨㄥˊ ㄓㄜˋ ㄧˋ ㄊㄡˊ ㄎㄞ ㄉㄠˋ ㄋㄚˋ ㄧˋ ㄊㄡˊ",
+          "audioText": "從這一頭開到那一頭。",
+          "focus": [
+            "從"
+          ],
+          "audioId": "w1_fill_36"
+        }
+      ],
+      "sentenceOrderQuestions": [
+        {
+          "id": "w1_l06_order_01",
+          "type": "sentence",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "長長的小路，",
+            "開了小小的",
+            "白花。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            0,
+            1
+          ],
+          "presentedCards": [
+            "白花。",
+            "長長的小路，",
+            "開了小小的"
+          ],
+          "answer": [
+            "長長的小路，",
+            "開了小小的",
+            "白花。"
+          ],
+          "fullSentence": "長長的小路，開了小小的白花。",
+          "fullSentenceZy": "ㄔㄤˊ ㄔㄤˊ ˙ㄉㄜ ㄒㄧㄠˇ ㄌㄨˋ ㄎㄞ ˙ㄌㄜ ㄒㄧㄠˇ ㄒㄧㄠˇ ˙ㄉㄜ ㄅㄞˊ ㄏㄨㄚ",
+          "audioText": "長長的小路，開了小小的白花。",
+          "focus": [
+            "的",
+            "了",
+            "小",
+            "開",
+            "路",
+            "長",
+            "白",
+            "花"
+          ],
+          "audioId": "w1_order_12"
+        },
+        {
+          "id": "w1_l06_order_02",
+          "type": "sentence",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "走在小路上，",
+            "我向小紅花",
+            "說你早。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            1,
+            2,
+            0
+          ],
+          "presentedCards": [
+            "我向小紅花",
+            "說你早。",
+            "走在小路上，"
+          ],
+          "answer": [
+            "走在小路上，",
+            "我向小紅花",
+            "說你早。"
+          ],
+          "fullSentence": "走在小路上，我向小紅花說你早。",
+          "fullSentenceZy": "ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ ㄨㄛˇ ㄒㄧㄤˋ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄕㄨㄛ ㄋㄧˇ ㄗㄠˇ",
+          "audioText": "走在小路上，我向小紅花說你早。",
+          "focus": [
+            "你",
+            "上",
+            "我",
+            "小",
+            "早",
+            "路",
+            "花",
+            "紅",
+            "走",
+            "在",
+            "向",
+            "說"
+          ],
+          "audioId": "w1_order_13"
+        },
+        {
+          "id": "w1_l06_order_03",
+          "type": "sentence",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "一朵又一朵，",
+            "從這一頭",
+            "開到那一頭。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            0,
+            2,
+            1
+          ],
+          "presentedCards": [
+            "一朵又一朵，",
+            "開到那一頭。",
+            "從這一頭"
+          ],
+          "answer": [
+            "一朵又一朵，",
+            "從這一頭",
+            "開到那一頭。"
+          ],
+          "fullSentence": "一朵又一朵，從這一頭開到那一頭。",
+          "fullSentenceZy": "ㄧˋ ㄉㄨㄛˇ ㄧㄡˋ ㄧˋ ㄉㄨㄛˇ ㄘㄨㄥˊ ㄓㄜˋ ㄧˋ ㄊㄡˊ ㄎㄞ ㄉㄠˋ ㄋㄚˋ ㄧˋ ㄊㄡˊ",
+          "audioText": "一朵又一朵，從這一頭開到那一頭。",
+          "focus": [
+            "這",
+            "到",
+            "開",
+            "又",
+            "朵",
+            "從",
+            "頭",
+            "那"
+          ],
+          "audioId": "w1_order_14"
+        },
+        {
+          "id": "w1_l06_order_04",
+          "type": "sentence",
+          "lesson": 6,
+          "stageId": "w1-l06-b",
+          "prompt": "排出通順的句子，放出必殺技！",
+          "cards": [
+            "小白花，",
+            "小紅花，",
+            "陪我走在小路上。"
+          ],
+          "correctOrder": [
+            0,
+            1,
+            2
+          ],
+          "presentationOrder": [
+            2,
+            1,
+            0
+          ],
+          "presentedCards": [
+            "陪我走在小路上。",
+            "小紅花，",
+            "小白花，"
+          ],
+          "answer": [
+            "小白花，",
+            "小紅花，",
+            "陪我走在小路上。"
+          ],
+          "fullSentence": "小白花，小紅花，陪我走在小路上。",
+          "fullSentenceZy": "ㄒㄧㄠˇ ㄅㄞˊ ㄏㄨㄚ ㄒㄧㄠˇ ㄏㄨㄥˊ ㄏㄨㄚ ㄆㄟˊ ㄨㄛˇ ㄗㄡˇ ㄗㄞˋ ㄒㄧㄠˇ ㄌㄨˋ ㄕㄤˋ",
+          "audioText": "小白花，小紅花，陪我走在小路上。",
+          "focus": [
+            "上",
+            "我",
+            "陪",
+            "小",
+            "路",
+            "白",
+            "花",
+            "紅",
+            "走",
+            "在"
+          ],
+          "audioId": "w1_order_15"
+        }
+      ]
+    }
+  ],
+  "bonusStages": [
+    {
+      "stageId": "w1-midboss",
+      "type": "midboss",
+      "name": "冰霜小兵頭目",
+      "afterLesson": 3,
+      "reviewPool": [
+        "拍",
+        "手",
+        "左",
+        "右",
+        "你",
+        "他",
+        "也",
+        "上",
+        "下",
+        "這",
+        "是",
+        "誰",
+        "的",
+        "我",
+        "分",
+        "好",
+        "了",
+        "啊",
+        "多",
+        "個",
+        "秋",
+        "千",
+        "和",
+        "玩",
+        "陪",
+        "高",
+        "山",
+        "到",
+        "大",
+        "海",
+        "朋",
+        "友",
+        "們",
+        "起"
+      ],
+      "questionsPerStage": 6
+    },
+    {
+      "stageId": "w1-boss",
+      "type": "worldboss",
+      "name": "冰霜入侵者",
+      "reviewPool": [
+        "拍",
+        "手",
+        "左",
+        "右",
+        "你",
+        "他",
+        "也",
+        "上",
+        "下",
+        "這",
+        "是",
+        "誰",
+        "的",
+        "我",
+        "分",
+        "好",
+        "了",
+        "啊",
+        "多",
+        "個",
+        "秋",
+        "千",
+        "和",
+        "玩",
+        "陪",
+        "高",
+        "山",
+        "到",
+        "大",
+        "海",
+        "朋",
+        "友",
+        "們",
+        "起",
+        "子",
+        "小",
+        "課",
+        "兩",
+        "人",
+        "拉",
+        "看",
+        "找",
+        "隻",
+        "青",
+        "蛙",
+        "開",
+        "心",
+        "比",
+        "門",
+        "裡",
+        "外",
+        "有",
+        "什",
+        "麼",
+        "不",
+        "同",
+        "早",
+        "晚",
+        "王",
+        "主",
+        "又",
+        "路",
+        "長",
+        "白",
+        "花",
+        "紅",
+        "走",
+        "在",
+        "向",
+        "說",
+        "朵",
+        "從",
+        "頭",
+        "那"
+      ],
+      "spiralReviewFromPreviousWorlds": [],
+      "questionsPerStage": 6,
+      "finalMove": "sentence"
+    }
+  ],
+  "auditChangelog": [
+    {
+      "char": "拍",
+      "lesson": 1,
+      "sourceZhuyin": "ㄆㄞ",
+      "verifiedZhuyin": "ㄆㄞ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "手",
+      "lesson": 1,
+      "sourceZhuyin": "ㄕㄡˇ",
+      "verifiedZhuyin": "ㄕㄡˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "左",
+      "lesson": 1,
+      "sourceZhuyin": "ㄗㄨㄛˇ",
+      "verifiedZhuyin": "ㄗㄨㄛˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "右",
+      "lesson": 1,
+      "sourceZhuyin": "ㄧㄡˋ",
+      "verifiedZhuyin": "ㄧㄡˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "你",
+      "lesson": 1,
+      "sourceZhuyin": "ㄋㄧˇ",
+      "verifiedZhuyin": "ㄋㄧˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "他",
+      "lesson": 1,
+      "sourceZhuyin": "ㄊㄚ",
+      "verifiedZhuyin": "ㄊㄚ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "也",
+      "lesson": 1,
+      "sourceZhuyin": "ㄧㄝˇ",
+      "verifiedZhuyin": "ㄧㄝˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "上",
+      "lesson": 1,
+      "sourceZhuyin": "ㄕㄤˋ",
+      "verifiedZhuyin": "ㄕㄤˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第1課「上上下下拍拍拍」，方向、位置，與「下」相對。ㄕㄤˇ 只用於「上聲」。"
+    },
+    {
+      "char": "下",
+      "lesson": 1,
+      "sourceZhuyin": "ㄒㄧㄚˋ",
+      "verifiedZhuyin": "ㄒㄧㄚˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "這",
+      "lesson": 2,
+      "sourceZhuyin": "ㄓㄜˋ",
+      "verifiedZhuyin": "ㄓㄜˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "ㄓㄟˋ 是「這一」的合音，單字不採用。"
+    },
+    {
+      "char": "是",
+      "lesson": 2,
+      "sourceZhuyin": "ㄕˋ",
+      "verifiedZhuyin": "ㄕˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "誰",
+      "lesson": 2,
+      "sourceZhuyin": "ㄕㄨㄟˊ",
+      "verifiedZhuyin": "ㄕㄟˊ",
+      "change": "reading_corrected",
+      "wasFlaggedForReview": false,
+      "reason": "教育部重編國語辭典：ㄕㄟˊ 是常用語音（什麼人），ㄕㄨㄟˊ 標為「讀音」；教育部國語小字典只收 ㄕㄟˊ。第2課「這是誰的？」依小學標準讀 ㄕㄟˊ，原資料 ㄕㄨㄟˊ 改為 ㄕㄟˊ。"
+    },
+    {
+      "char": "的",
+      "lesson": 2,
+      "sourceZhuyin": "ㄉㄜ˙",
+      "verifiedZhuyin": "˙ㄉㄜ",
+      "change": "format_neutral_dot_moved_to_front",
+      "wasFlaggedForReview": false,
+      "reason": "輕聲點原本寫在注音後面，改成台灣直排標準：˙ 放在注音最前面，直排時顯示在最上方。",
+      "polyphoneNote": "第2課「這是誰的？」、第6課「長長的小路」，結構助詞，輕聲。"
+    },
+    {
+      "char": "我",
+      "lesson": 2,
+      "sourceZhuyin": "ㄨㄛˇ",
+      "verifiedZhuyin": "ㄨㄛˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "分",
+      "lesson": 2,
+      "sourceZhuyin": "ㄈㄣ",
+      "verifiedZhuyin": "ㄈㄣ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第2課「分好了」，動詞「分配、分開」。ㄈㄣˋ 用於「本分、緣分」。"
+    },
+    {
+      "char": "好",
+      "lesson": 2,
+      "sourceZhuyin": "ㄏㄠˇ",
+      "verifiedZhuyin": "ㄏㄠˇ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第2課「分好了」、第3課「好朋友」，形容詞或動作完成。ㄏㄠˋ 是「喜愛」（好奇、好學）。"
+    },
+    {
+      "char": "了",
+      "lesson": 2,
+      "sourceZhuyin": "ㄌㄜ˙",
+      "verifiedZhuyin": "˙ㄌㄜ",
+      "change": "format_neutral_dot_moved_to_front",
+      "wasFlaggedForReview": false,
+      "reason": "輕聲點原本寫在注音後面，改成台灣直排標準：˙ 放在注音最前面，直排時顯示在最上方。",
+      "polyphoneNote": "第2課「分好了」「多了一個」、第6課「開了」，助詞，輕聲。ㄌㄧㄠˇ 用於「了解、受不了」。"
+    },
+    {
+      "char": "啊",
+      "lesson": 2,
+      "sourceZhuyin": "ㄚ˙",
+      "verifiedZhuyin": "ㄚ",
+      "change": "reading_corrected",
+      "wasFlaggedForReview": true,
+      "reason": "第2課課文「分好了，啊！」的「啊」是獨立嘆詞，表示驚訝。教育部重編國語辭典與國語小字典：嘆詞讀 ㄚ（如「啊！他又長高了！」），語尾助詞才讀輕聲 ˙ㄚ（如「好美啊！」）。原資料 ㄚ˙ 是輕聲助詞讀法，改為 ㄚ。"
+    },
+    {
+      "char": "多",
+      "lesson": 2,
+      "sourceZhuyin": "ㄉㄨㄛ",
+      "verifiedZhuyin": "ㄉㄨㄛ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "個",
+      "lesson": 2,
+      "sourceZhuyin": "ㄍㄜˋ",
+      "verifiedZhuyin": "ㄍㄜˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "單字本調 ㄍㄜˋ（個子、個人）。課文「多了一個」作量詞時口語輕讀 ˙ㄍㄜ，句子注音依此標 ˙ㄍㄜ，並套用「一」的變調 ㄧˊ。"
+    },
+    {
+      "char": "秋",
+      "lesson": 3,
+      "sourceZhuyin": "ㄑㄧㄡ",
+      "verifiedZhuyin": "ㄑㄧㄡ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "千",
+      "lesson": 3,
+      "sourceZhuyin": "ㄑㄧㄢ",
+      "verifiedZhuyin": "ㄑㄧㄢ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "和",
+      "lesson": 3,
+      "sourceZhuyin": "ㄏㄜˊ",
+      "verifiedZhuyin": "ㄏㄢˋ",
+      "change": "reading_corrected",
+      "wasFlaggedForReview": true,
+      "reason": "第3課課文「秋千，秋千，和我玩。」的「和」是連接詞「與、跟」。教育部重編國語辭典修訂本把 ㄏㄢˋ 列為「和」作連接詞的語音；教育部國語小字典也列 ㄏㄢˋ。台灣國小課堂口語讀 ㄏㄢˋ，原資料 ㄏㄜˊ 是書面讀音，改為 ㄏㄢˋ。"
+    },
+    {
+      "char": "玩",
+      "lesson": 3,
+      "sourceZhuyin": "ㄨㄢˊ",
+      "verifiedZhuyin": "ㄨㄢˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "陪",
+      "lesson": 3,
+      "sourceZhuyin": "ㄆㄟˊ",
+      "verifiedZhuyin": "ㄆㄟˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "高",
+      "lesson": 3,
+      "sourceZhuyin": "ㄍㄠ",
+      "verifiedZhuyin": "ㄍㄠ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "山",
+      "lesson": 3,
+      "sourceZhuyin": "ㄕㄢ",
+      "verifiedZhuyin": "ㄕㄢ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "到",
+      "lesson": 3,
+      "sourceZhuyin": "ㄉㄠˋ",
+      "verifiedZhuyin": "ㄉㄠˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "大",
+      "lesson": 3,
+      "sourceZhuyin": "ㄉㄚˋ",
+      "verifiedZhuyin": "ㄉㄚˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "「大海」「大個子」，ㄉㄞˋ 只用於「大夫」。"
+    },
+    {
+      "char": "海",
+      "lesson": 3,
+      "sourceZhuyin": "ㄏㄞˇ",
+      "verifiedZhuyin": "ㄏㄞˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "朋",
+      "lesson": 3,
+      "sourceZhuyin": "ㄆㄥˊ",
+      "verifiedZhuyin": "ㄆㄥˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "友",
+      "lesson": 3,
+      "sourceZhuyin": "ㄧㄡˇ",
+      "verifiedZhuyin": "ㄧㄡˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "們",
+      "lesson": 3,
+      "sourceZhuyin": "ㄇㄣ˙",
+      "verifiedZhuyin": "˙ㄇㄣ",
+      "change": "format_neutral_dot_moved_to_front",
+      "wasFlaggedForReview": false,
+      "reason": "輕聲點原本寫在注音後面，改成台灣直排標準：˙ 放在注音最前面，直排時顯示在最上方。",
+      "polyphoneNote": "第3課「我們一起玩」，複數詞尾，輕聲（語音）。"
+    },
+    {
+      "char": "起",
+      "lesson": 3,
+      "sourceZhuyin": "ㄑㄧˇ",
+      "verifiedZhuyin": "ㄑㄧˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "子",
+      "lesson": 4,
+      "sourceZhuyin": "ㄗˇ",
+      "verifiedZhuyin": "ㄗˇ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "第4課課名「大個子，小個子」。單字 ㄗˇ；「個子」的「子」是詞尾，教育部國語小字典標 ˙ㄗ，詞語與句子注音依此標 ˙ㄗ。"
+    },
+    {
+      "char": "小",
+      "lesson": 4,
+      "sourceZhuyin": "ㄒㄧㄠˇ",
+      "verifiedZhuyin": "ㄒㄧㄠˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "課",
+      "lesson": 4,
+      "sourceZhuyin": "ㄎㄜˋ",
+      "verifiedZhuyin": "ㄎㄜˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "兩",
+      "lesson": 4,
+      "sourceZhuyin": "ㄌㄧㄤˇ",
+      "verifiedZhuyin": "ㄌㄧㄤˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "人",
+      "lesson": 4,
+      "sourceZhuyin": "ㄖㄣˊ",
+      "verifiedZhuyin": "ㄖㄣˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "拉",
+      "lesson": 4,
+      "sourceZhuyin": "ㄌㄚ",
+      "verifiedZhuyin": "ㄌㄚ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第4課「手拉手」，動詞。教育部重編國語辭典此義只收 ㄌㄚ。"
+    },
+    {
+      "char": "看",
+      "lesson": 4,
+      "sourceZhuyin": "ㄎㄢˋ",
+      "verifiedZhuyin": "ㄎㄢˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第4課「左看看，右找找」，看、瞧。ㄎㄢ 是「看守、看門」。"
+    },
+    {
+      "char": "找",
+      "lesson": 4,
+      "sourceZhuyin": "ㄓㄠˇ",
+      "verifiedZhuyin": "ㄓㄠˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "隻",
+      "lesson": 4,
+      "sourceZhuyin": "ㄓ",
+      "verifiedZhuyin": "ㄓ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "青",
+      "lesson": 4,
+      "sourceZhuyin": "ㄑㄧㄥ",
+      "verifiedZhuyin": "ㄑㄧㄥ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "蛙",
+      "lesson": 4,
+      "sourceZhuyin": "ㄨㄚ",
+      "verifiedZhuyin": "ㄨㄚ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "開",
+      "lesson": 4,
+      "sourceZhuyin": "ㄎㄞ",
+      "verifiedZhuyin": "ㄎㄞ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "心",
+      "lesson": 4,
+      "sourceZhuyin": "ㄒㄧㄣ",
+      "verifiedZhuyin": "ㄒㄧㄣ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "比",
+      "lesson": 5,
+      "sourceZhuyin": "ㄅㄧˇ",
+      "verifiedZhuyin": "ㄅㄧˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "門",
+      "lesson": 5,
+      "sourceZhuyin": "ㄇㄣˊ",
+      "verifiedZhuyin": "ㄇㄣˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "裡",
+      "lesson": 5,
+      "sourceZhuyin": "ㄌㄧˇ",
+      "verifiedZhuyin": "ㄌㄧˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "外",
+      "lesson": 5,
+      "sourceZhuyin": "ㄨㄞˋ",
+      "verifiedZhuyin": "ㄨㄞˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "有",
+      "lesson": 5,
+      "sourceZhuyin": "ㄧㄡˇ",
+      "verifiedZhuyin": "ㄧㄡˇ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第5課「有什麼不同？」，ㄧㄡˋ 是文言通「又」。"
+    },
+    {
+      "char": "什",
+      "lesson": 5,
+      "sourceZhuyin": "ㄕㄣˊ",
+      "verifiedZhuyin": "ㄕㄣˊ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "「什麼」。"
+    },
+    {
+      "char": "麼",
+      "lesson": 5,
+      "sourceZhuyin": "ㄇㄜ˙",
+      "verifiedZhuyin": "˙ㄇㄜ",
+      "change": "format_neutral_dot_moved_to_front",
+      "wasFlaggedForReview": false,
+      "reason": "輕聲點原本寫在注音後面，改成台灣直排標準：˙ 放在注音最前面，直排時顯示在最上方。",
+      "polyphoneNote": "第5課「有什麼不同？」，「什麼」的詞尾，輕聲。"
+    },
+    {
+      "char": "不",
+      "lesson": 5,
+      "sourceZhuyin": "ㄅㄨˋ",
+      "verifiedZhuyin": "ㄅㄨˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "第5課「有什麼不同？」。後面接第四聲時口語變調 ㄅㄨˊ，本冊句子沒有這種情況。"
+    },
+    {
+      "char": "同",
+      "lesson": 5,
+      "sourceZhuyin": "ㄊㄨㄥˊ",
+      "verifiedZhuyin": "ㄊㄨㄥˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "早",
+      "lesson": 5,
+      "sourceZhuyin": "ㄗㄠˇ",
+      "verifiedZhuyin": "ㄗㄠˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "晚",
+      "lesson": 5,
+      "sourceZhuyin": "ㄨㄢˇ",
+      "verifiedZhuyin": "ㄨㄢˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "王",
+      "lesson": 5,
+      "sourceZhuyin": "ㄨㄤˊ",
+      "verifiedZhuyin": "ㄨㄤˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "主",
+      "lesson": 5,
+      "sourceZhuyin": "ㄓㄨˇ",
+      "verifiedZhuyin": "ㄓㄨˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "又",
+      "lesson": 5,
+      "sourceZhuyin": "ㄧㄡˋ",
+      "verifiedZhuyin": "ㄧㄡˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "路",
+      "lesson": 6,
+      "sourceZhuyin": "ㄌㄨˋ",
+      "verifiedZhuyin": "ㄌㄨˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "長",
+      "lesson": 6,
+      "sourceZhuyin": "ㄔㄤˊ",
+      "verifiedZhuyin": "ㄔㄤˊ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第6課「長長的小路」，長度。ㄓㄤˇ 是「長大、長高」。"
+    },
+    {
+      "char": "白",
+      "lesson": 6,
+      "sourceZhuyin": "ㄅㄞˊ",
+      "verifiedZhuyin": "ㄅㄞˊ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "花",
+      "lesson": 6,
+      "sourceZhuyin": "ㄏㄨㄚ",
+      "verifiedZhuyin": "ㄏㄨㄚ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "紅",
+      "lesson": 6,
+      "sourceZhuyin": "ㄏㄨㄥˊ",
+      "verifiedZhuyin": "ㄏㄨㄥˊ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "「紅花」。ㄍㄨㄥ 只用於「女紅」。"
+    },
+    {
+      "char": "走",
+      "lesson": 6,
+      "sourceZhuyin": "ㄗㄡˇ",
+      "verifiedZhuyin": "ㄗㄡˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "在",
+      "lesson": 6,
+      "sourceZhuyin": "ㄗㄞˋ",
+      "verifiedZhuyin": "ㄗㄞˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "向",
+      "lesson": 6,
+      "sourceZhuyin": "ㄒㄧㄤˋ",
+      "verifiedZhuyin": "ㄒㄧㄤˋ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "說",
+      "lesson": 6,
+      "sourceZhuyin": "ㄕㄨㄛ",
+      "verifiedZhuyin": "ㄕㄨㄛ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第6課「我向小紅花說你早」，說話。ㄕㄨㄟˋ 是「說服、遊說」。"
+    },
+    {
+      "char": "朵",
+      "lesson": 6,
+      "sourceZhuyin": "ㄉㄨㄛˇ",
+      "verifiedZhuyin": "ㄉㄨㄛˇ",
+      "change": "verified_unchanged",
+      "wasFlaggedForReview": false,
+      "reason": "對照教育部重編國語辭典修訂本與教育部國語小字典，讀音正確，未修改。"
+    },
+    {
+      "char": "從",
+      "lesson": 6,
+      "sourceZhuyin": "ㄘㄨㄥˊ",
+      "verifiedZhuyin": "ㄘㄨㄥˊ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第6課「從這一頭開到那一頭」。ㄘㄨㄥ 只用於「從容」，ㄗㄨㄥˋ 是「隨從」。"
+    },
+    {
+      "char": "頭",
+      "lesson": 6,
+      "sourceZhuyin": "ㄊㄡˊ",
+      "verifiedZhuyin": "ㄊㄡˊ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": false,
+      "reason": "第6課「這一頭」「那一頭」，一端。輕聲 ˙ㄊㄡ 只用於「石頭、前頭」這類詞尾。"
+    },
+    {
+      "char": "那",
+      "lesson": 6,
+      "sourceZhuyin": "ㄋㄚˋ",
+      "verifiedZhuyin": "ㄋㄚˋ",
+      "change": "polyphone_confirmed",
+      "wasFlaggedForReview": true,
+      "reason": "第6課「開到那一頭」，指示詞，與「這」相對。"
+    }
+  ]
+}

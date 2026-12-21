@@ -1,0 +1,612 @@
+{
+  "version": "v6-modes",
+  "mode": "卷軸封印",
+  "source": "/workspace/danny-game-review/world1-g1s1-verified.json",
+  "strokeCountSource": "教育部《國語小字典》（國家教育研究院，dict.mini.moe.edu.tw）各字「總筆畫數」，逐字查詢於 2026-12-20",
+  "tierRule": {
+    "early": "1-5 畫",
+    "mid": "6-9 畫",
+    "boss": "10 畫以上"
+  },
+  "tierCounts": {
+    "early": 25,
+    "mid": 29,
+    "boss": 20
+  },
+  "count": 74,
+  "usage": "tier 用來調整提示與容錯：early 可直接描寫；mid 建議顯示筆順光點；boss 建議放寬 leniency 並提早顯示下一筆提示。筆順動畫建議使用支援台灣標準字體的筆順資料，並以 strokeCount 核對筆數。",
+  "entries": [
+    {
+      "char": "拍",
+      "unicode": "U+62CD",
+      "zy": "ㄆㄞ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "手",
+      "unicode": "U+624B",
+      "zy": "ㄕㄡˇ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "左",
+      "unicode": "U+5DE6",
+      "zy": "ㄗㄨㄛˇ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "右",
+      "unicode": "U+53F3",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "你",
+      "unicode": "U+4F60",
+      "zy": "ㄋㄧˇ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 7,
+      "tier": "mid"
+    },
+    {
+      "char": "他",
+      "unicode": "U+4ED6",
+      "zy": "ㄊㄚ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "也",
+      "unicode": "U+4E5F",
+      "zy": "ㄧㄝˇ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "上",
+      "unicode": "U+4E0A",
+      "zy": "ㄕㄤˋ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "下",
+      "unicode": "U+4E0B",
+      "zy": "ㄒㄧㄚˋ",
+      "lessonId": "G1S1-L1",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "這",
+      "unicode": "U+9019",
+      "zy": "ㄓㄜˋ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 11,
+      "tier": "boss"
+    },
+    {
+      "char": "是",
+      "unicode": "U+662F",
+      "zy": "ㄕˋ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 9,
+      "tier": "mid"
+    },
+    {
+      "char": "誰",
+      "unicode": "U+8AB0",
+      "zy": "ㄕㄟˊ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 15,
+      "tier": "boss"
+    },
+    {
+      "char": "的",
+      "unicode": "U+7684",
+      "zy": "˙ㄉㄜ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "我",
+      "unicode": "U+6211",
+      "zy": "ㄨㄛˇ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 7,
+      "tier": "mid"
+    },
+    {
+      "char": "分",
+      "unicode": "U+5206",
+      "zy": "ㄈㄣ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "好",
+      "unicode": "U+597D",
+      "zy": "ㄏㄠˇ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "了",
+      "unicode": "U+4E86",
+      "zy": "˙ㄌㄜ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 2,
+      "tier": "early"
+    },
+    {
+      "char": "啊",
+      "unicode": "U+554A",
+      "zy": "ㄚ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 11,
+      "tier": "boss"
+    },
+    {
+      "char": "多",
+      "unicode": "U+591A",
+      "zy": "ㄉㄨㄛ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "個",
+      "unicode": "U+500B",
+      "zy": "ㄍㄜˋ",
+      "lessonId": "G1S1-L2",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "秋",
+      "unicode": "U+79CB",
+      "zy": "ㄑㄧㄡ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 9,
+      "tier": "mid"
+    },
+    {
+      "char": "千",
+      "unicode": "U+5343",
+      "zy": "ㄑㄧㄢ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "和",
+      "unicode": "U+548C",
+      "zy": "ㄏㄢˋ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "玩",
+      "unicode": "U+73A9",
+      "zy": "ㄨㄢˊ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "陪",
+      "unicode": "U+966A",
+      "zy": "ㄆㄟˊ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 11,
+      "tier": "boss"
+    },
+    {
+      "char": "高",
+      "unicode": "U+9AD8",
+      "zy": "ㄍㄠ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "山",
+      "unicode": "U+5C71",
+      "zy": "ㄕㄢ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "到",
+      "unicode": "U+5230",
+      "zy": "ㄉㄠˋ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "大",
+      "unicode": "U+5927",
+      "zy": "ㄉㄚˋ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "海",
+      "unicode": "U+6D77",
+      "zy": "ㄏㄞˇ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "朋",
+      "unicode": "U+670B",
+      "zy": "ㄆㄥˊ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "友",
+      "unicode": "U+53CB",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "們",
+      "unicode": "U+5011",
+      "zy": "˙ㄇㄣ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "起",
+      "unicode": "U+8D77",
+      "zy": "ㄑㄧˇ",
+      "lessonId": "G1S1-L3",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "子",
+      "unicode": "U+5B50",
+      "zy": "ㄗˇ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "小",
+      "unicode": "U+5C0F",
+      "zy": "ㄒㄧㄠˇ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 3,
+      "tier": "early"
+    },
+    {
+      "char": "課",
+      "unicode": "U+8AB2",
+      "zy": "ㄎㄜˋ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 15,
+      "tier": "boss"
+    },
+    {
+      "char": "兩",
+      "unicode": "U+5169",
+      "zy": "ㄌㄧㄤˇ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "人",
+      "unicode": "U+4EBA",
+      "zy": "ㄖㄣˊ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 2,
+      "tier": "early"
+    },
+    {
+      "char": "拉",
+      "unicode": "U+62C9",
+      "zy": "ㄌㄚ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "看",
+      "unicode": "U+770B",
+      "zy": "ㄎㄢˋ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 9,
+      "tier": "mid"
+    },
+    {
+      "char": "找",
+      "unicode": "U+627E",
+      "zy": "ㄓㄠˇ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 7,
+      "tier": "mid"
+    },
+    {
+      "char": "隻",
+      "unicode": "U+96BB",
+      "zy": "ㄓ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 10,
+      "tier": "boss"
+    },
+    {
+      "char": "青",
+      "unicode": "U+9752",
+      "zy": "ㄑㄧㄥ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "蛙",
+      "unicode": "U+86D9",
+      "zy": "ㄨㄚ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 12,
+      "tier": "boss"
+    },
+    {
+      "char": "開",
+      "unicode": "U+958B",
+      "zy": "ㄎㄞ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 12,
+      "tier": "boss"
+    },
+    {
+      "char": "心",
+      "unicode": "U+5FC3",
+      "zy": "ㄒㄧㄣ",
+      "lessonId": "G1S1-L4",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "比",
+      "unicode": "U+6BD4",
+      "zy": "ㄅㄧˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "門",
+      "unicode": "U+9580",
+      "zy": "ㄇㄣˊ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "裡",
+      "unicode": "U+88E1",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 13,
+      "tier": "boss"
+    },
+    {
+      "char": "外",
+      "unicode": "U+5916",
+      "zy": "ㄨㄞˋ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "有",
+      "unicode": "U+6709",
+      "zy": "ㄧㄡˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "什",
+      "unicode": "U+4EC0",
+      "zy": "ㄕㄣˊ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "麼",
+      "unicode": "U+9EBC",
+      "zy": "˙ㄇㄜ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 14,
+      "tier": "boss"
+    },
+    {
+      "char": "不",
+      "unicode": "U+4E0D",
+      "zy": "ㄅㄨˋ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "同",
+      "unicode": "U+540C",
+      "zy": "ㄊㄨㄥˊ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "早",
+      "unicode": "U+65E9",
+      "zy": "ㄗㄠˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "晚",
+      "unicode": "U+665A",
+      "zy": "ㄨㄢˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 11,
+      "tier": "boss"
+    },
+    {
+      "char": "王",
+      "unicode": "U+738B",
+      "zy": "ㄨㄤˊ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 4,
+      "tier": "early"
+    },
+    {
+      "char": "主",
+      "unicode": "U+4E3B",
+      "zy": "ㄓㄨˇ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "又",
+      "unicode": "U+53C8",
+      "zy": "ㄧㄡˋ",
+      "lessonId": "G1S1-L5",
+      "strokeCount": 2,
+      "tier": "early"
+    },
+    {
+      "char": "路",
+      "unicode": "U+8DEF",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 13,
+      "tier": "boss"
+    },
+    {
+      "char": "長",
+      "unicode": "U+9577",
+      "zy": "ㄔㄤˊ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "白",
+      "unicode": "U+767D",
+      "zy": "ㄅㄞˊ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 5,
+      "tier": "early"
+    },
+    {
+      "char": "花",
+      "unicode": "U+82B1",
+      "zy": "ㄏㄨㄚ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 8,
+      "tier": "mid"
+    },
+    {
+      "char": "紅",
+      "unicode": "U+7D05",
+      "zy": "ㄏㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 9,
+      "tier": "mid"
+    },
+    {
+      "char": "走",
+      "unicode": "U+8D70",
+      "zy": "ㄗㄡˇ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 7,
+      "tier": "mid"
+    },
+    {
+      "char": "在",
+      "unicode": "U+5728",
+      "zy": "ㄗㄞˋ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "向",
+      "unicode": "U+5411",
+      "zy": "ㄒㄧㄤˋ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "說",
+      "unicode": "U+8AAA",
+      "zy": "ㄕㄨㄛ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 14,
+      "tier": "boss"
+    },
+    {
+      "char": "朵",
+      "unicode": "U+6735",
+      "zy": "ㄉㄨㄛˇ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 6,
+      "tier": "mid"
+    },
+    {
+      "char": "從",
+      "unicode": "U+5F9E",
+      "zy": "ㄘㄨㄥˊ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 11,
+      "tier": "boss"
+    },
+    {
+      "char": "頭",
+      "unicode": "U+982D",
+      "zy": "ㄊㄡˊ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 16,
+      "tier": "boss"
+    },
+    {
+      "char": "那",
+      "unicode": "U+90A3",
+      "zy": "ㄋㄚˋ",
+      "lessonId": "G1S1-L6",
+      "strokeCount": 7,
+      "tier": "mid"
+    }
+  ]
+}
