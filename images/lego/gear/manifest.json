@@ -1,0 +1,3135 @@
+{
+ "version": "v5-gear",
+ "title": "旋風漢字忍術道場 v5 角色裝備疊加圖層包",
+ "coordinateSpace": "512x512 sprite frame pixels, origin top-left; same canvas for every frames-20/individual/hero-*.png",
+ "layers": [
+  {
+   "order": 1,
+   "id": "headband",
+   "layer": "behind_hero"
+  },
+  {
+   "order": 2,
+   "id": "hero",
+   "layer": "hero"
+  },
+  {
+   "order": 3,
+   "id": "weaponAura",
+   "layer": "above_hero"
+  },
+  {
+   "order": 4,
+   "id": "itemCharms",
+   "layer": "above_hero"
+  }
+ ],
+ "overlays": {
+  "gear-headband-green": {
+   "file": "gear-headband-green.png",
+   "bytes": 37381,
+   "nameZh": "疾風綠頭巾",
+   "type": "headband",
+   "layer": "behind_hero",
+   "anchorOnOverlay": [
+    209.0,
+    114.9
+   ],
+   "anchorMeaning": "頭巾結中心，對齊角色 headbandAnchor（後腦左側）",
+   "scale": 0.5,
+   "drawnSizePx": 128,
+   "animation": {
+    "type": "sway",
+    "rotateDegAmplitude": 4,
+    "pivot": "anchorOnOverlay",
+    "periodSec": 1.6,
+    "bobPx": 2,
+    "ease": "sin"
+   }
+  },
+  "gear-headband-flame": {
+   "file": "gear-headband-flame.png",
+   "bytes": 47656,
+   "nameZh": "烈焰橙紅頭巾",
+   "type": "headband",
+   "layer": "behind_hero",
+   "anchorOnOverlay": [
+    209.3,
+    117.7
+   ],
+   "anchorMeaning": "頭巾結中心，對齊角色 headbandAnchor（後腦左側）",
+   "scale": 0.5,
+   "drawnSizePx": 128,
+   "animation": {
+    "type": "sway",
+    "rotateDegAmplitude": 4,
+    "pivot": "anchorOnOverlay",
+    "periodSec": 1.6,
+    "bobPx": 2,
+    "ease": "sin"
+   }
+  },
+  "gear-headband-gold": {
+   "file": "gear-headband-gold.png",
+   "bytes": 43609,
+   "nameZh": "大師金頭巾",
+   "type": "headband",
+   "layer": "behind_hero",
+   "anchorOnOverlay": [
+    209.6,
+    120.9
+   ],
+   "anchorMeaning": "頭巾結中心，對齊角色 headbandAnchor（後腦左側）",
+   "scale": 0.5,
+   "drawnSizePx": 128,
+   "animation": {
+    "type": "sway",
+    "rotateDegAmplitude": 4,
+    "pivot": "anchorOnOverlay",
+    "periodSec": 1.6,
+    "bobPx": 2,
+    "ease": "sin"
+   }
+  },
+  "gear-weapon-lv2-aura": {
+   "file": "gear-weapon-lv2-aura.png",
+   "bytes": 75488,
+   "nameZh": "Lv2 武器附魔光暈（銀金）",
+   "type": "weaponAura",
+   "layer": "above_hero",
+   "anchorOnOverlay": [
+    128,
+    128
+   ],
+   "scale": 0.42,
+   "drawnSizePx": 108,
+   "blendMode": "lighter",
+   "fallbackBlendMode": "source-over",
+   "animation": {
+    "type": "pulse",
+    "scaleRange": [
+     0.92,
+     1.06
+    ],
+    "alphaRange": [
+     0.75,
+     1.0
+    ],
+    "rotateDegPerSec": 12,
+    "periodSec": 1.2,
+    "ease": "sin"
+   }
+  },
+  "gear-weapon-lv3-legend": {
+   "file": "gear-weapon-lv3-legend.png",
+   "bytes": 69938,
+   "nameZh": "Lv3 傳說黃金旋風武器光暈",
+   "type": "weaponAura",
+   "layer": "above_hero",
+   "anchorOnOverlay": [
+    128,
+    128
+   ],
+   "scale": 0.5,
+   "drawnSizePx": 128,
+   "blendMode": "lighter",
+   "fallbackBlendMode": "source-over",
+   "animation": {
+    "type": "pulse",
+    "scaleRange": [
+     0.9,
+     1.08
+    ],
+    "alphaRange": [
+     0.8,
+     1.0
+    ],
+    "rotateDegPerSec": 20,
+    "periodSec": 1.0,
+    "ease": "sin"
+   }
+  }
+ },
+ "itemCharms": {
+  "source": "v5-items/item-*.png",
+  "layer": "above_hero",
+  "drawnMaxPx": 74,
+  "drawnMaxPxRange": [
+   68,
+   80
+  ],
+  "fit": "crop to alpha bbox, scale so longest side = drawnMaxPx, center on slot",
+  "slotRule": "equip order fills slots 1,2,3; item-review-chest is a reward popup, not a carried charm",
+  "carryable": [
+   "item-hourglass",
+   "item-bento",
+   "item-magnifier",
+   "item-substitute-log"
+  ],
+  "animation": {
+   "type": "bob",
+   "bobPx": 5,
+   "periodSec": 1.8,
+   "phaseOffsetSecPerSlot": 0.3,
+   "ease": "sin"
+  },
+  "activate": "on use, the charm flies out from its slot toward the effect target"
+ },
+ "frameTracking": "headband & charms follow the head: per-frame anchor = idle0 anchor + headDelta. weaponAura uses a per-frame weapon/blade-center position. Frames marked weaponHidden=true (ice tornado) place the aura at the tornado centre.",
+ "heroes": {
+  "fire": {
+   "nameZh": "阿剛 Kai（火）",
+   "framePrefix": "frames-20/individual/hero-fire-<action>-<0-4>.png",
+   "idle0": {
+    "headbandAnchor": [
+     214,
+     244
+    ],
+    "weaponAuraAnchor": [
+     384,
+     311
+    ],
+    "itemCharmAnchors": [
+     [
+      150,
+      168
+     ],
+     [
+      118,
+      236
+     ],
+     [
+      150,
+      300
+     ]
+    ]
+   },
+   "frames": {
+    "idle-0": {
+     "headband": [
+      214,
+      244
+     ],
+     "weaponAura": [
+      384,
+      311
+     ],
+     "itemCharms": [
+      [
+       150,
+       168
+      ],
+      [
+       118,
+       236
+      ],
+      [
+       150,
+       300
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-1": {
+     "headband": [
+      213,
+      245
+     ],
+     "weaponAura": [
+      384,
+      311
+     ],
+     "itemCharms": [
+      [
+       149,
+       169
+      ],
+      [
+       117,
+       237
+      ],
+      [
+       149,
+       301
+      ]
+     ],
+     "headDelta": [
+      -1,
+      1
+     ]
+    },
+    "idle-2": {
+     "headband": [
+      214,
+      245
+     ],
+     "weaponAura": [
+      378,
+      310
+     ],
+     "itemCharms": [
+      [
+       150,
+       169
+      ],
+      [
+       118,
+       237
+      ],
+      [
+       150,
+       301
+      ]
+     ],
+     "headDelta": [
+      0,
+      1
+     ]
+    },
+    "idle-3": {
+     "headband": [
+      215,
+      246
+     ],
+     "weaponAura": [
+      380,
+      310
+     ],
+     "itemCharms": [
+      [
+       151,
+       170
+      ],
+      [
+       119,
+       238
+      ],
+      [
+       151,
+       302
+      ]
+     ],
+     "headDelta": [
+      1,
+      2
+     ]
+    },
+    "idle-4": {
+     "headband": [
+      214,
+      246
+     ],
+     "weaponAura": [
+      378,
+      310
+     ],
+     "itemCharms": [
+      [
+       150,
+       170
+      ],
+      [
+       118,
+       238
+      ],
+      [
+       150,
+       302
+      ]
+     ],
+     "headDelta": [
+      0,
+      2
+     ]
+    },
+    "dodge-0": {
+     "headband": [
+      197,
+      247
+     ],
+     "weaponAura": [
+      392,
+      308
+     ],
+     "itemCharms": [
+      [
+       133,
+       171
+      ],
+      [
+       101,
+       239
+      ],
+      [
+       133,
+       303
+      ]
+     ],
+     "headDelta": [
+      -17,
+      3
+     ]
+    },
+    "dodge-1": {
+     "headband": [
+      142,
+      266
+     ],
+     "weaponAura": [
+      372,
+      318
+     ],
+     "itemCharms": [
+      [
+       78,
+       190
+      ],
+      [
+       46,
+       258
+      ],
+      [
+       78,
+       322
+      ]
+     ],
+     "headDelta": [
+      -72,
+      22
+     ]
+    },
+    "dodge-2": {
+     "headband": [
+      223,
+      388
+     ],
+     "weaponAura": [
+      400,
+      362
+     ],
+     "itemCharms": [
+      [
+       159,
+       312
+      ],
+      [
+       127,
+       380
+      ],
+      [
+       159,
+       444
+      ]
+     ],
+     "headDelta": [
+      9,
+      144
+     ]
+    },
+    "dodge-3": {
+     "headband": [
+      215,
+      244
+     ],
+     "weaponAura": [
+      408,
+      302
+     ],
+     "itemCharms": [
+      [
+       151,
+       168
+      ],
+      [
+       119,
+       236
+      ],
+      [
+       151,
+       300
+      ]
+     ],
+     "headDelta": [
+      1,
+      0
+     ]
+    },
+    "dodge-4": {
+     "headband": [
+      221,
+      243
+     ],
+     "weaponAura": [
+      414,
+      302
+     ],
+     "itemCharms": [
+      [
+       157,
+       167
+      ],
+      [
+       125,
+       235
+      ],
+      [
+       157,
+       299
+      ]
+     ],
+     "headDelta": [
+      7,
+      -1
+     ]
+    },
+    "attack-0": {
+     "headband": [
+      229,
+      249
+     ],
+     "weaponAura": [
+      392,
+      300
+     ],
+     "itemCharms": [
+      [
+       165,
+       173
+      ],
+      [
+       133,
+       241
+      ],
+      [
+       165,
+       305
+      ]
+     ],
+     "headDelta": [
+      15,
+      5
+     ]
+    },
+    "attack-1": {
+     "headband": [
+      229,
+      252
+     ],
+     "weaponAura": [
+      300,
+      222
+     ],
+     "itemCharms": [
+      [
+       165,
+       176
+      ],
+      [
+       133,
+       244
+      ],
+      [
+       165,
+       308
+      ]
+     ],
+     "headDelta": [
+      15,
+      8
+     ]
+    },
+    "attack-2": {
+     "headband": [
+      206,
+      255
+     ],
+     "weaponAura": [
+      440,
+      306
+     ],
+     "itemCharms": [
+      [
+       142,
+       179
+      ],
+      [
+       110,
+       247
+      ],
+      [
+       142,
+       311
+      ]
+     ],
+     "headDelta": [
+      -8,
+      11
+     ]
+    },
+    "attack-3": {
+     "headband": [
+      217,
+      263
+     ],
+     "weaponAura": [
+      398,
+      372
+     ],
+     "itemCharms": [
+      [
+       153,
+       187
+      ],
+      [
+       121,
+       255
+      ],
+      [
+       153,
+       319
+      ]
+     ],
+     "headDelta": [
+      3,
+      19
+     ]
+    },
+    "attack-4": {
+     "headband": [
+      230,
+      251
+     ],
+     "weaponAura": [
+      404,
+      308
+     ],
+     "itemCharms": [
+      [
+       166,
+       175
+      ],
+      [
+       134,
+       243
+      ],
+      [
+       166,
+       307
+      ]
+     ],
+     "headDelta": [
+      16,
+      7
+     ]
+    },
+    "ult-0": {
+     "headband": [
+      243,
+      254
+     ],
+     "weaponAura": [
+      398,
+      330
+     ],
+     "itemCharms": [
+      [
+       179,
+       178
+      ],
+      [
+       147,
+       246
+      ],
+      [
+       179,
+       310
+      ]
+     ],
+     "headDelta": [
+      29,
+      10
+     ]
+    },
+    "ult-1": {
+     "headband": [
+      206,
+      190
+     ],
+     "weaponAura": [
+      372,
+      296
+     ],
+     "itemCharms": [
+      [
+       142,
+       114
+      ],
+      [
+       110,
+       182
+      ],
+      [
+       142,
+       246
+      ]
+     ],
+     "headDelta": [
+      -8,
+      -54
+     ]
+    },
+    "ult-2": {
+     "headband": [
+      214,
+      174
+     ],
+     "weaponAura": [
+      366,
+      272
+     ],
+     "itemCharms": [
+      [
+       150,
+       98
+      ],
+      [
+       118,
+       166
+      ],
+      [
+       150,
+       230
+      ]
+     ],
+     "headDelta": [
+      0,
+      -70
+     ]
+    },
+    "ult-3": {
+     "headband": [
+      229,
+      193
+     ],
+     "weaponAura": [
+      376,
+      284
+     ],
+     "itemCharms": [
+      [
+       165,
+       117
+      ],
+      [
+       133,
+       185
+      ],
+      [
+       165,
+       249
+      ]
+     ],
+     "headDelta": [
+      15,
+      -51
+     ]
+    },
+    "ult-4": {
+     "headband": [
+      234,
+      242
+     ],
+     "weaponAura": [
+      404,
+      314
+     ],
+     "itemCharms": [
+      [
+       170,
+       166
+      ],
+      [
+       138,
+       234
+      ],
+      [
+       170,
+       298
+      ]
+     ],
+     "headDelta": [
+      20,
+      -2
+     ]
+    }
+   }
+  },
+  "lightning": {
+   "nameZh": "阿亮 Jay（雷）",
+   "framePrefix": "frames-20/individual/hero-lightning-<action>-<0-4>.png",
+   "idle0": {
+    "headbandAnchor": [
+     212,
+     226
+    ],
+    "weaponAuraAnchor": [
+     366,
+     272
+    ],
+    "itemCharmAnchors": [
+     [
+      150,
+      156
+     ],
+     [
+      118,
+      224
+     ],
+     [
+      150,
+      290
+     ]
+    ]
+   },
+   "frames": {
+    "idle-0": {
+     "headband": [
+      212,
+      226
+     ],
+     "weaponAura": [
+      366,
+      272
+     ],
+     "itemCharms": [
+      [
+       150,
+       156
+      ],
+      [
+       118,
+       224
+      ],
+      [
+       150,
+       290
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-1": {
+     "headband": [
+      213,
+      227
+     ],
+     "weaponAura": [
+      366,
+      272
+     ],
+     "itemCharms": [
+      [
+       151,
+       157
+      ],
+      [
+       119,
+       225
+      ],
+      [
+       151,
+       291
+      ]
+     ],
+     "headDelta": [
+      1,
+      1
+     ]
+    },
+    "idle-2": {
+     "headband": [
+      212,
+      227
+     ],
+     "weaponAura": [
+      364,
+      272
+     ],
+     "itemCharms": [
+      [
+       150,
+       157
+      ],
+      [
+       118,
+       225
+      ],
+      [
+       150,
+       291
+      ]
+     ],
+     "headDelta": [
+      0,
+      1
+     ]
+    },
+    "idle-3": {
+     "headband": [
+      212,
+      227
+     ],
+     "weaponAura": [
+      365,
+      272
+     ],
+     "itemCharms": [
+      [
+       150,
+       157
+      ],
+      [
+       118,
+       225
+      ],
+      [
+       150,
+       291
+      ]
+     ],
+     "headDelta": [
+      0,
+      1
+     ]
+    },
+    "idle-4": {
+     "headband": [
+      213,
+      227
+     ],
+     "weaponAura": [
+      364,
+      272
+     ],
+     "itemCharms": [
+      [
+       151,
+       157
+      ],
+      [
+       119,
+       225
+      ],
+      [
+       151,
+       291
+      ]
+     ],
+     "headDelta": [
+      1,
+      1
+     ]
+    },
+    "dodge-0": {
+     "headband": [
+      144,
+      248
+     ],
+     "weaponAura": [
+      326,
+      272
+     ],
+     "itemCharms": [
+      [
+       82,
+       178
+      ],
+      [
+       50,
+       246
+      ],
+      [
+       82,
+       312
+      ]
+     ],
+     "headDelta": [
+      -68,
+      22
+     ]
+    },
+    "dodge-1": {
+     "headband": [
+      121,
+      259
+     ],
+     "weaponAura": [
+      300,
+      268
+     ],
+     "itemCharms": [
+      [
+       59,
+       189
+      ],
+      [
+       27,
+       257
+      ],
+      [
+       59,
+       323
+      ]
+     ],
+     "headDelta": [
+      -91,
+      33
+     ]
+    },
+    "dodge-2": {
+     "headband": [
+      103,
+      279
+     ],
+     "weaponAura": [
+      290,
+      300
+     ],
+     "itemCharms": [
+      [
+       41,
+       209
+      ],
+      [
+       9,
+       277
+      ],
+      [
+       41,
+       343
+      ]
+     ],
+     "headDelta": [
+      -109,
+      53
+     ]
+    },
+    "dodge-3": {
+     "headband": [
+      209,
+      222
+     ],
+     "weaponAura": [
+      352,
+      262
+     ],
+     "itemCharms": [
+      [
+       147,
+       152
+      ],
+      [
+       115,
+       220
+      ],
+      [
+       147,
+       286
+      ]
+     ],
+     "headDelta": [
+      -3,
+      -4
+     ]
+    },
+    "dodge-4": {
+     "headband": [
+      214,
+      214
+     ],
+     "weaponAura": [
+      368,
+      268
+     ],
+     "itemCharms": [
+      [
+       152,
+       144
+      ],
+      [
+       120,
+       212
+      ],
+      [
+       152,
+       278
+      ]
+     ],
+     "headDelta": [
+      2,
+      -12
+     ]
+    },
+    "attack-0": {
+     "headband": [
+      214,
+      226
+     ],
+     "weaponAura": [
+      362,
+      270
+     ],
+     "itemCharms": [
+      [
+       152,
+       156
+      ],
+      [
+       120,
+       224
+      ],
+      [
+       152,
+       290
+      ]
+     ],
+     "headDelta": [
+      2,
+      0
+     ]
+    },
+    "attack-1": {
+     "headband": [
+      195,
+      223
+     ],
+     "weaponAura": [
+      362,
+      214
+     ],
+     "itemCharms": [
+      [
+       133,
+       153
+      ],
+      [
+       101,
+       221
+      ],
+      [
+       133,
+       287
+      ]
+     ],
+     "headDelta": [
+      -17,
+      -3
+     ]
+    },
+    "attack-2": {
+     "headband": [
+      199,
+      239
+     ],
+     "weaponAura": [
+      404,
+      268
+     ],
+     "itemCharms": [
+      [
+       137,
+       169
+      ],
+      [
+       105,
+       237
+      ],
+      [
+       137,
+       303
+      ]
+     ],
+     "headDelta": [
+      -13,
+      13
+     ]
+    },
+    "attack-3": {
+     "headband": [
+      271,
+      265
+     ],
+     "weaponAura": [
+      372,
+      342
+     ],
+     "itemCharms": [
+      [
+       209,
+       195
+      ],
+      [
+       177,
+       263
+      ],
+      [
+       209,
+       329
+      ]
+     ],
+     "headDelta": [
+      59,
+      39
+     ]
+    },
+    "attack-4": {
+     "headband": [
+      219,
+      229
+     ],
+     "weaponAura": [
+      372,
+      274
+     ],
+     "itemCharms": [
+      [
+       157,
+       159
+      ],
+      [
+       125,
+       227
+      ],
+      [
+       157,
+       293
+      ]
+     ],
+     "headDelta": [
+      7,
+      3
+     ]
+    },
+    "ult-0": {
+     "headband": [
+      254,
+      250
+     ],
+     "weaponAura": [
+      300,
+      362
+     ],
+     "itemCharms": [
+      [
+       192,
+       180
+      ],
+      [
+       160,
+       248
+      ],
+      [
+       192,
+       314
+      ]
+     ],
+     "headDelta": [
+      42,
+      24
+     ]
+    },
+    "ult-1": {
+     "headband": [
+      227,
+      185
+     ],
+     "weaponAura": [
+      330,
+      282
+     ],
+     "itemCharms": [
+      [
+       165,
+       115
+      ],
+      [
+       133,
+       183
+      ],
+      [
+       165,
+       249
+      ]
+     ],
+     "headDelta": [
+      15,
+      -41
+     ]
+    },
+    "ult-2": {
+     "headband": [
+      224,
+      170
+     ],
+     "weaponAura": [
+      330,
+      250
+     ],
+     "itemCharms": [
+      [
+       162,
+       100
+      ],
+      [
+       130,
+       168
+      ],
+      [
+       162,
+       234
+      ]
+     ],
+     "headDelta": [
+      12,
+      -56
+     ]
+    },
+    "ult-3": {
+     "headband": [
+      235,
+      180
+     ],
+     "weaponAura": [
+      342,
+      250
+     ],
+     "itemCharms": [
+      [
+       173,
+       110
+      ],
+      [
+       141,
+       178
+      ],
+      [
+       173,
+       244
+      ]
+     ],
+     "headDelta": [
+      23,
+      -46
+     ]
+    },
+    "ult-4": {
+     "headband": [
+      245,
+      216
+     ],
+     "weaponAura": [
+      392,
+      322
+     ],
+     "itemCharms": [
+      [
+       183,
+       146
+      ],
+      [
+       151,
+       214
+      ],
+      [
+       183,
+       280
+      ]
+     ],
+     "headDelta": [
+      33,
+      -10
+     ]
+    }
+   }
+  },
+  "ice": {
+   "nameZh": "阿冰 Zane（冰）",
+   "framePrefix": "frames-20/individual/hero-ice-<action>-<0-4>.png",
+   "idle0": {
+    "headbandAnchor": [
+     214,
+     204
+    ],
+    "weaponAuraAnchor": [
+     256,
+     366
+    ],
+    "itemCharmAnchors": [
+     [
+      150,
+      150
+     ],
+     [
+      118,
+      218
+     ],
+     [
+      150,
+      284
+     ]
+    ]
+   },
+   "frames": {
+    "idle-0": {
+     "headband": [
+      214,
+      204
+     ],
+     "weaponAura": [
+      256,
+      366
+     ],
+     "itemCharms": [
+      [
+       150,
+       150
+      ],
+      [
+       118,
+       218
+      ],
+      [
+       150,
+       284
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-1": {
+     "headband": [
+      215,
+      204
+     ],
+     "weaponAura": [
+      256,
+      366
+     ],
+     "itemCharms": [
+      [
+       151,
+       150
+      ],
+      [
+       119,
+       218
+      ],
+      [
+       151,
+       284
+      ]
+     ],
+     "headDelta": [
+      1,
+      0
+     ]
+    },
+    "idle-2": {
+     "headband": [
+      213,
+      204
+     ],
+     "weaponAura": [
+      368,
+      224
+     ],
+     "itemCharms": [
+      [
+       149,
+       150
+      ],
+      [
+       117,
+       218
+      ],
+      [
+       149,
+       284
+      ]
+     ],
+     "headDelta": [
+      -1,
+      0
+     ]
+    },
+    "idle-3": {
+     "headband": [
+      213,
+      204
+     ],
+     "weaponAura": [
+      360,
+      224
+     ],
+     "itemCharms": [
+      [
+       149,
+       150
+      ],
+      [
+       117,
+       218
+      ],
+      [
+       149,
+       284
+      ]
+     ],
+     "headDelta": [
+      -1,
+      0
+     ]
+    },
+    "idle-4": {
+     "headband": [
+      212,
+      204
+     ],
+     "weaponAura": [
+      256,
+      366
+     ],
+     "itemCharms": [
+      [
+       148,
+       150
+      ],
+      [
+       116,
+       218
+      ],
+      [
+       148,
+       284
+      ]
+     ],
+     "headDelta": [
+      -2,
+      0
+     ]
+    },
+    "dodge-0": {
+     "headband": [
+      194,
+      208
+     ],
+     "weaponAura": [
+      176,
+      350
+     ],
+     "itemCharms": [
+      [
+       130,
+       154
+      ],
+      [
+       98,
+       222
+      ],
+      [
+       130,
+       288
+      ]
+     ],
+     "headDelta": [
+      -20,
+      4
+     ]
+    },
+    "dodge-1": {
+     "headband": [
+      152,
+      226
+     ],
+     "weaponAura": [
+      150,
+      372
+     ],
+     "itemCharms": [
+      [
+       88,
+       172
+      ],
+      [
+       56,
+       240
+      ],
+      [
+       88,
+       306
+      ]
+     ],
+     "headDelta": [
+      -62,
+      22
+     ]
+    },
+    "dodge-2": {
+     "headband": [
+      124,
+      256
+     ],
+     "weaponAura": [
+      176,
+      392
+     ],
+     "itemCharms": [
+      [
+       60,
+       202
+      ],
+      [
+       28,
+       270
+      ],
+      [
+       60,
+       336
+      ]
+     ],
+     "headDelta": [
+      -90,
+      52
+     ]
+    },
+    "dodge-3": {
+     "headband": [
+      214,
+      203
+     ],
+     "weaponAura": [
+      200,
+      340
+     ],
+     "itemCharms": [
+      [
+       150,
+       149
+      ],
+      [
+       118,
+       217
+      ],
+      [
+       150,
+       283
+      ]
+     ],
+     "headDelta": [
+      0,
+      -1
+     ]
+    },
+    "dodge-4": {
+     "headband": [
+      224,
+      202
+     ],
+     "weaponAura": [
+      200,
+      344
+     ],
+     "itemCharms": [
+      [
+       160,
+       148
+      ],
+      [
+       128,
+       216
+      ],
+      [
+       160,
+       282
+      ]
+     ],
+     "headDelta": [
+      10,
+      -2
+     ]
+    },
+    "attack-0": {
+     "headband": [
+      238,
+      208
+     ],
+     "weaponAura": [
+      330,
+      290
+     ],
+     "itemCharms": [
+      [
+       174,
+       154
+      ],
+      [
+       142,
+       222
+      ],
+      [
+       174,
+       288
+      ]
+     ],
+     "headDelta": [
+      24,
+      4
+     ]
+    },
+    "attack-1": {
+     "headband": [
+      255,
+      210
+     ],
+     "weaponAura": [
+      382,
+      250
+     ],
+     "itemCharms": [
+      [
+       191,
+       156
+      ],
+      [
+       159,
+       224
+      ],
+      [
+       191,
+       290
+      ]
+     ],
+     "headDelta": [
+      41,
+      6
+     ]
+    },
+    "attack-2": {
+     "headband": [
+      190,
+      215
+     ],
+     "weaponAura": [
+      440,
+      268
+     ],
+     "itemCharms": [
+      [
+       126,
+       161
+      ],
+      [
+       94,
+       229
+      ],
+      [
+       126,
+       295
+      ]
+     ],
+     "headDelta": [
+      -24,
+      11
+     ]
+    },
+    "attack-3": {
+     "headband": [
+      236,
+      230
+     ],
+     "weaponAura": [
+      330,
+      360
+     ],
+     "itemCharms": [
+      [
+       172,
+       176
+      ],
+      [
+       140,
+       244
+      ],
+      [
+       172,
+       310
+      ]
+     ],
+     "headDelta": [
+      22,
+      26
+     ]
+    },
+    "attack-4": {
+     "headband": [
+      237,
+      206
+     ],
+     "weaponAura": [
+      362,
+      280
+     ],
+     "itemCharms": [
+      [
+       173,
+       152
+      ],
+      [
+       141,
+       220
+      ],
+      [
+       173,
+       286
+      ]
+     ],
+     "headDelta": [
+      23,
+      2
+     ]
+    },
+    "ult-0": {
+     "headband": [
+      241,
+      216
+     ],
+     "weaponAura": [
+      200,
+      340
+     ],
+     "itemCharms": [
+      [
+       177,
+       162
+      ],
+      [
+       145,
+       230
+      ],
+      [
+       177,
+       296
+      ]
+     ],
+     "headDelta": [
+      27,
+      12
+     ]
+    },
+    "ult-1": {
+     "headband": [
+      233,
+      204
+     ],
+     "weaponAura": [
+      250,
+      300
+     ],
+     "itemCharms": [
+      [
+       169,
+       150
+      ],
+      [
+       137,
+       218
+      ],
+      [
+       169,
+       284
+      ]
+     ],
+     "headDelta": [
+      19,
+      0
+     ],
+     "weaponHidden": true
+    },
+    "ult-2": {
+     "headband": [
+      238,
+      168
+     ],
+     "weaponAura": [
+      262,
+      282
+     ],
+     "itemCharms": [
+      [
+       174,
+       114
+      ],
+      [
+       142,
+       182
+      ],
+      [
+       174,
+       248
+      ]
+     ],
+     "headDelta": [
+      24,
+      -36
+     ],
+     "weaponHidden": true
+    },
+    "ult-3": {
+     "headband": [
+      250,
+      148
+     ],
+     "weaponAura": [
+      272,
+      250
+     ],
+     "itemCharms": [
+      [
+       186,
+       94
+      ],
+      [
+       154,
+       162
+      ],
+      [
+       186,
+       228
+      ]
+     ],
+     "headDelta": [
+      36,
+      -56
+     ],
+     "weaponHidden": true
+    },
+    "ult-4": {
+     "headband": [
+      236,
+      195
+     ],
+     "weaponAura": [
+      362,
+      280
+     ],
+     "itemCharms": [
+      [
+       172,
+       141
+      ],
+      [
+       140,
+       209
+      ],
+      [
+       172,
+       275
+      ]
+     ],
+     "headDelta": [
+      22,
+      -9
+     ]
+    }
+   }
+  },
+  "earth": {
+   "nameZh": "阿剛 Cole（土）",
+   "framePrefix": "frames-20/individual/hero-earth-<action>-<0-4>.png",
+   "idle0": {
+    "headbandAnchor": [
+     202,
+     266
+    ],
+    "weaponAuraAnchor": [
+     352,
+     272
+    ],
+    "itemCharmAnchors": [
+     [
+      140,
+      196
+     ],
+     [
+      108,
+      264
+     ],
+     [
+      140,
+      330
+     ]
+    ]
+   },
+   "frames": {
+    "idle-0": {
+     "headband": [
+      202,
+      266
+     ],
+     "weaponAura": [
+      352,
+      272
+     ],
+     "itemCharms": [
+      [
+       140,
+       196
+      ],
+      [
+       108,
+       264
+      ],
+      [
+       140,
+       330
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-1": {
+     "headband": [
+      205,
+      265
+     ],
+     "weaponAura": [
+      354,
+      270
+     ],
+     "itemCharms": [
+      [
+       143,
+       195
+      ],
+      [
+       111,
+       263
+      ],
+      [
+       143,
+       329
+      ]
+     ],
+     "headDelta": [
+      3,
+      -1
+     ]
+    },
+    "idle-2": {
+     "headband": [
+      205,
+      264
+     ],
+     "weaponAura": [
+      354,
+      270
+     ],
+     "itemCharms": [
+      [
+       143,
+       194
+      ],
+      [
+       111,
+       262
+      ],
+      [
+       143,
+       328
+      ]
+     ],
+     "headDelta": [
+      3,
+      -2
+     ]
+    },
+    "idle-3": {
+     "headband": [
+      204,
+      266
+     ],
+     "weaponAura": [
+      354,
+      272
+     ],
+     "itemCharms": [
+      [
+       142,
+       196
+      ],
+      [
+       110,
+       264
+      ],
+      [
+       142,
+       330
+      ]
+     ],
+     "headDelta": [
+      2,
+      0
+     ]
+    },
+    "idle-4": {
+     "headband": [
+      202,
+      269
+     ],
+     "weaponAura": [
+      354,
+      274
+     ],
+     "itemCharms": [
+      [
+       140,
+       199
+      ],
+      [
+       108,
+       267
+      ],
+      [
+       140,
+       333
+      ]
+     ],
+     "headDelta": [
+      0,
+      3
+     ]
+    },
+    "dodge-0": {
+     "headband": [
+      195,
+      283
+     ],
+     "weaponAura": [
+      346,
+      286
+     ],
+     "itemCharms": [
+      [
+       133,
+       213
+      ],
+      [
+       101,
+       281
+      ],
+      [
+       133,
+       347
+      ]
+     ],
+     "headDelta": [
+      -7,
+      17
+     ]
+    },
+    "dodge-1": {
+     "headband": [
+      290,
+      266
+     ],
+     "weaponAura": [
+      330,
+      262
+     ],
+     "itemCharms": [
+      [
+       228,
+       196
+      ],
+      [
+       196,
+       264
+      ],
+      [
+       228,
+       330
+      ]
+     ],
+     "headDelta": [
+      88,
+      0
+     ]
+    },
+    "dodge-2": {
+     "headband": [
+      292,
+      266
+     ],
+     "weaponAura": [
+      372,
+      262
+     ],
+     "itemCharms": [
+      [
+       230,
+       196
+      ],
+      [
+       198,
+       264
+      ],
+      [
+       230,
+       330
+      ]
+     ],
+     "headDelta": [
+      90,
+      0
+     ]
+    },
+    "dodge-3": {
+     "headband": [
+      209,
+      282
+     ],
+     "weaponAura": [
+      358,
+      288
+     ],
+     "itemCharms": [
+      [
+       147,
+       212
+      ],
+      [
+       115,
+       280
+      ],
+      [
+       147,
+       346
+      ]
+     ],
+     "headDelta": [
+      7,
+      16
+     ]
+    },
+    "dodge-4": {
+     "headband": [
+      209,
+      286
+     ],
+     "weaponAura": [
+      360,
+      288
+     ],
+     "itemCharms": [
+      [
+       147,
+       216
+      ],
+      [
+       115,
+       284
+      ],
+      [
+       147,
+       350
+      ]
+     ],
+     "headDelta": [
+      7,
+      20
+     ]
+    },
+    "attack-0": {
+     "headband": [
+      194,
+      270
+     ],
+     "weaponAura": [
+      344,
+      276
+     ],
+     "itemCharms": [
+      [
+       132,
+       200
+      ],
+      [
+       100,
+       268
+      ],
+      [
+       132,
+       334
+      ]
+     ],
+     "headDelta": [
+      -8,
+      4
+     ]
+    },
+    "attack-1": {
+     "headband": [
+      197,
+      263
+     ],
+     "weaponAura": [
+      348,
+      240
+     ],
+     "itemCharms": [
+      [
+       135,
+       193
+      ],
+      [
+       103,
+       261
+      ],
+      [
+       135,
+       327
+      ]
+     ],
+     "headDelta": [
+      -5,
+      -3
+     ]
+    },
+    "attack-2": {
+     "headband": [
+      214,
+      281
+     ],
+     "weaponAura": [
+      372,
+      340
+     ],
+     "itemCharms": [
+      [
+       152,
+       211
+      ],
+      [
+       120,
+       279
+      ],
+      [
+       152,
+       345
+      ]
+     ],
+     "headDelta": [
+      12,
+      15
+     ]
+    },
+    "attack-3": {
+     "headband": [
+      215,
+      289
+     ],
+     "weaponAura": [
+      382,
+      362
+     ],
+     "itemCharms": [
+      [
+       153,
+       219
+      ],
+      [
+       121,
+       287
+      ],
+      [
+       153,
+       353
+      ]
+     ],
+     "headDelta": [
+      13,
+      23
+     ]
+    },
+    "attack-4": {
+     "headband": [
+      191,
+      272
+     ],
+     "weaponAura": [
+      340,
+      280
+     ],
+     "itemCharms": [
+      [
+       129,
+       202
+      ],
+      [
+       97,
+       270
+      ],
+      [
+       129,
+       336
+      ]
+     ],
+     "headDelta": [
+      -11,
+      6
+     ]
+    },
+    "ult-0": {
+     "headband": [
+      226,
+      274
+     ],
+     "weaponAura": [
+      376,
+      280
+     ],
+     "itemCharms": [
+      [
+       164,
+       204
+      ],
+      [
+       132,
+       272
+      ],
+      [
+       164,
+       338
+      ]
+     ],
+     "headDelta": [
+      24,
+      8
+     ]
+    },
+    "ult-1": {
+     "headband": [
+      222,
+      216
+     ],
+     "weaponAura": [
+      372,
+      224
+     ],
+     "itemCharms": [
+      [
+       160,
+       146
+      ],
+      [
+       128,
+       214
+      ],
+      [
+       160,
+       280
+      ]
+     ],
+     "headDelta": [
+      20,
+      -50
+     ]
+    },
+    "ult-2": {
+     "headband": [
+      221,
+      191
+     ],
+     "weaponAura": [
+      372,
+      200
+     ],
+     "itemCharms": [
+      [
+       159,
+       121
+      ],
+      [
+       127,
+       189
+      ],
+      [
+       159,
+       255
+      ]
+     ],
+     "headDelta": [
+      19,
+      -75
+     ]
+    },
+    "ult-3": {
+     "headband": [
+      229,
+      182
+     ],
+     "weaponAura": [
+      380,
+      190
+     ],
+     "itemCharms": [
+      [
+       167,
+       112
+      ],
+      [
+       135,
+       180
+      ],
+      [
+       167,
+       246
+      ]
+     ],
+     "headDelta": [
+      27,
+      -84
+     ]
+    },
+    "ult-4": {
+     "headband": [
+      244,
+      268
+     ],
+     "weaponAura": [
+      394,
+      274
+     ],
+     "itemCharms": [
+      [
+       182,
+       198
+      ],
+      [
+       150,
+       266
+      ],
+      [
+       182,
+       332
+      ]
+     ],
+     "headDelta": [
+      42,
+      2
+     ]
+    }
+   }
+  },
+  "energy": {
+   "nameZh": "勞埃德 Lloyd（能量）",
+   "framePrefix": "frames-20/individual/hero-energy-<action>-<0-4>.png",
+   "idle0": {
+    "headbandAnchor": [
+     217,
+     248
+    ],
+    "weaponAuraAnchor": [
+     382,
+     312
+    ],
+    "itemCharmAnchors": [
+     [
+      152,
+      184
+     ],
+     [
+      120,
+      252
+     ],
+     [
+      152,
+      318
+     ]
+    ]
+   },
+   "frames": {
+    "idle-0": {
+     "headband": [
+      217,
+      248
+     ],
+     "weaponAura": [
+      382,
+      312
+     ],
+     "itemCharms": [
+      [
+       152,
+       184
+      ],
+      [
+       120,
+       252
+      ],
+      [
+       152,
+       318
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-1": {
+     "headband": [
+      217,
+      249
+     ],
+     "weaponAura": [
+      380,
+      312
+     ],
+     "itemCharms": [
+      [
+       152,
+       185
+      ],
+      [
+       120,
+       253
+      ],
+      [
+       152,
+       319
+      ]
+     ],
+     "headDelta": [
+      0,
+      1
+     ]
+    },
+    "idle-2": {
+     "headband": [
+      217,
+      248
+     ],
+     "weaponAura": [
+      378,
+      312
+     ],
+     "itemCharms": [
+      [
+       152,
+       184
+      ],
+      [
+       120,
+       252
+      ],
+      [
+       152,
+       318
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "idle-3": {
+     "headband": [
+      218,
+      249
+     ],
+     "weaponAura": [
+      380,
+      312
+     ],
+     "itemCharms": [
+      [
+       153,
+       185
+      ],
+      [
+       121,
+       253
+      ],
+      [
+       153,
+       319
+      ]
+     ],
+     "headDelta": [
+      1,
+      1
+     ]
+    },
+    "idle-4": {
+     "headband": [
+      217,
+      248
+     ],
+     "weaponAura": [
+      382,
+      312
+     ],
+     "itemCharms": [
+      [
+       152,
+       184
+      ],
+      [
+       120,
+       252
+      ],
+      [
+       152,
+       318
+      ]
+     ],
+     "headDelta": [
+      0,
+      0
+     ]
+    },
+    "dodge-0": {
+     "headband": [
+      187,
+      249
+     ],
+     "weaponAura": [
+      352,
+      310
+     ],
+     "itemCharms": [
+      [
+       122,
+       185
+      ],
+      [
+       90,
+       253
+      ],
+      [
+       122,
+       319
+      ]
+     ],
+     "headDelta": [
+      -30,
+      1
+     ]
+    },
+    "dodge-1": {
+     "headband": [
+      121,
+      279
+     ],
+     "weaponAura": [
+      312,
+      262
+     ],
+     "itemCharms": [
+      [
+       56,
+       215
+      ],
+      [
+       24,
+       283
+      ],
+      [
+       56,
+       349
+      ]
+     ],
+     "headDelta": [
+      -96,
+      31
+     ]
+    },
+    "dodge-2": {
+     "headband": [
+      134,
+      299
+     ],
+     "weaponAura": [
+      330,
+      272
+     ],
+     "itemCharms": [
+      [
+       69,
+       235
+      ],
+      [
+       37,
+       303
+      ],
+      [
+       69,
+       369
+      ]
+     ],
+     "headDelta": [
+      -83,
+      51
+     ]
+    },
+    "dodge-3": {
+     "headband": [
+      211,
+      246
+     ],
+     "weaponAura": [
+      376,
+      308
+     ],
+     "itemCharms": [
+      [
+       146,
+       182
+      ],
+      [
+       114,
+       250
+      ],
+      [
+       146,
+       316
+      ]
+     ],
+     "headDelta": [
+      -6,
+      -2
+     ]
+    },
+    "dodge-4": {
+     "headband": [
+      218,
+      250
+     ],
+     "weaponAura": [
+      404,
+      314
+     ],
+     "itemCharms": [
+      [
+       153,
+       186
+      ],
+      [
+       121,
+       254
+      ],
+      [
+       153,
+       320
+      ]
+     ],
+     "headDelta": [
+      1,
+      2
+     ]
+    },
+    "attack-0": {
+     "headband": [
+      219,
+      245
+     ],
+     "weaponAura": [
+      404,
+      306
+     ],
+     "itemCharms": [
+      [
+       154,
+       181
+      ],
+      [
+       122,
+       249
+      ],
+      [
+       154,
+       315
+      ]
+     ],
+     "headDelta": [
+      2,
+      -3
+     ]
+    },
+    "attack-1": {
+     "headband": [
+      202,
+      248
+     ],
+     "weaponAura": [
+      376,
+      262
+     ],
+     "itemCharms": [
+      [
+       137,
+       184
+      ],
+      [
+       105,
+       252
+      ],
+      [
+       137,
+       318
+      ]
+     ],
+     "headDelta": [
+      -15,
+      0
+     ]
+    },
+    "attack-2": {
+     "headband": [
+      259,
+      264
+     ],
+     "weaponAura": [
+      420,
+      330
+     ],
+     "itemCharms": [
+      [
+       194,
+       200
+      ],
+      [
+       162,
+       268
+      ],
+      [
+       194,
+       334
+      ]
+     ],
+     "headDelta": [
+      42,
+      16
+     ]
+    },
+    "attack-3": {
+     "headband": [
+      232,
+      278
+     ],
+     "weaponAura": [
+      380,
+      360
+     ],
+     "itemCharms": [
+      [
+       167,
+       214
+      ],
+      [
+       135,
+       282
+      ],
+      [
+       167,
+       348
+      ]
+     ],
+     "headDelta": [
+      15,
+      30
+     ]
+    },
+    "attack-4": {
+     "headband": [
+      222,
+      254
+     ],
+     "weaponAura": [
+      400,
+      318
+     ],
+     "itemCharms": [
+      [
+       157,
+       190
+      ],
+      [
+       125,
+       258
+      ],
+      [
+       157,
+       324
+      ]
+     ],
+     "headDelta": [
+      5,
+      6
+     ]
+    },
+    "ult-0": {
+     "headband": [
+      237,
+      269
+     ],
+     "weaponAura": [
+      376,
+      334
+     ],
+     "itemCharms": [
+      [
+       172,
+       205
+      ],
+      [
+       140,
+       273
+      ],
+      [
+       172,
+       339
+      ]
+     ],
+     "headDelta": [
+      20,
+      21
+     ]
+    },
+    "ult-1": {
+     "headband": [
+      226,
+      226
+     ],
+     "weaponAura": [
+      352,
+      276
+     ],
+     "itemCharms": [
+      [
+       161,
+       162
+      ],
+      [
+       129,
+       230
+      ],
+      [
+       161,
+       296
+      ]
+     ],
+     "headDelta": [
+      9,
+      -22
+     ]
+    },
+    "ult-2": {
+     "headband": [
+      224,
+      216
+     ],
+     "weaponAura": [
+      364,
+      268
+     ],
+     "itemCharms": [
+      [
+       159,
+       152
+      ],
+      [
+       127,
+       220
+      ],
+      [
+       159,
+       286
+      ]
+     ],
+     "headDelta": [
+      7,
+      -32
+     ]
+    },
+    "ult-3": {
+     "headband": [
+      242,
+      217
+     ],
+     "weaponAura": [
+      372,
+      262
+     ],
+     "itemCharms": [
+      [
+       177,
+       153
+      ],
+      [
+       145,
+       221
+      ],
+      [
+       177,
+       287
+      ]
+     ],
+     "headDelta": [
+      25,
+      -31
+     ]
+    },
+    "ult-4": {
+     "headband": [
+      242,
+      234
+     ],
+     "weaponAura": [
+      384,
+      300
+     ],
+     "itemCharms": [
+      [
+       177,
+       170
+      ],
+      [
+       145,
+       238
+      ],
+      [
+       177,
+       304
+      ]
+     ],
+     "headDelta": [
+      25,
+      -14
+     ]
+    }
+   }
+  }
+ },
+ "qa": "v5-gear/qa-v5-gear-sheet.jpg"
+}

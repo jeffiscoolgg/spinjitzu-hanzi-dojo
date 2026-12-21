@@ -1,0 +1,53 @@
+{
+  "version": "v5-items",
+  "iconSize": [
+    512,
+    512
+  ],
+  "basePath": "/workspace/spinjitzu-lego-assets/v5-items/",
+  "format": "PNG RGBA, transparent background",
+  "paddingPx": 32,
+  "hudDisplaySizePx": "56-72",
+  "items": [
+    {
+      "id": "item-hourglass",
+      "nameZh": "時光沙漏",
+      "file": "item-hourglass.png",
+      "path": "/workspace/spinjitzu-lego-assets/v5-items/item-hourglass.png",
+      "trigger": "道具欄；每場免費 1 個，玩家主動點擊使用",
+      "effect": "將畫面上飛行中的火球（及敵方投射物）暫停 2 秒，方便閃避或彈反；暫停期間仍可操作"
+    },
+    {
+      "id": "item-bento",
+      "nameZh": "愛心便當",
+      "file": "item-bento.png",
+      "path": "/workspace/spinjitzu-lego-assets/v5-items/item-bento.png",
+      "trigger": "道具欄；用金幣購買（建議價格由小J 依現有金幣經濟設定），玩家主動點擊使用",
+      "effect": "回復 1 顆愛心，不超過上限；愛心已滿時不可使用"
+    },
+    {
+      "id": "item-magnifier",
+      "nameZh": "吳大師放大鏡",
+      "file": "item-magnifier.png",
+      "path": "/workspace/spinjitzu-lego-assets/v5-items/item-magnifier.png",
+      "trigger": "道具欄；子彈時間答題時玩家主動點擊使用",
+      "effect": "放大題目關鍵字並顯示注音（依注音位置設定），不扣吳大師提示次數"
+    },
+    {
+      "id": "item-substitute-log",
+      "nameZh": "忍者替身木",
+      "file": "item-substitute-log.png",
+      "path": "/workspace/spinjitzu-lego-assets/v5-items/item-substitute-log.png",
+      "trigger": "道具欄；每場 1 次，被打中時自動發動（被動）",
+      "effect": "被打中時自動發動，該次攻擊免傷，並在原地留下替身木特效、忍者瞬間位移閃出"
+    },
+    {
+      "id": "item-review-chest",
+      "nameZh": "錯題寶箱",
+      "file": "item-review-chest.png",
+      "path": "/workspace/spinjitzu-lego-assets/v5-items/item-review-chest.png",
+      "trigger": "獎勵；錯題本中的字連續答對 2 次（reviewStreak 達 2）移出錯題本時跳出",
+      "effect": "開啟後獲得積木或頭巾碎片"
+    }
+  ]
+}

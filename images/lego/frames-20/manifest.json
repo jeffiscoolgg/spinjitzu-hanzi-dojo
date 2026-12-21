@@ -1,0 +1,479 @@
+{
+  "version": "v5-20frames",
+  "frameSize": [
+    512,
+    512
+  ],
+  "framesPerAction": 5,
+  "framesPerCharacter": 20,
+  "groundOffsetPx": 31,
+  "recommendedPacing": {
+    "idleFps": 6,
+    "dodgeFps": 8,
+    "attackFps": 7,
+    "ultFps": 8,
+    "windupFps": 6,
+    "enrageFps": 7,
+    "hitFps": 8
+  },
+  "basePath": "/workspace/spinjitzu-lego-assets/frames-20/",
+  "layout": {
+    "actionSheet": {
+      "size": [
+        2560,
+        512
+      ],
+      "columns": 5,
+      "order": "frame 0..4 left to right"
+    },
+    "gridSheet": {
+      "size": [
+        2560,
+        2048
+      ],
+      "columns": 5,
+      "rows": 4,
+      "rowOrder": "character actions in listed order"
+    }
+  },
+  "notes": [
+    "Each frame bottom-aligned: lowest opaque pixel row is y=480, i.e. 31px above the bottom edge (same convention as the v4 frames).",
+    "Scale is consistent within each character: every action strip is normalized to the body height of that character idle strip.",
+    "Horizontal placement anchors each frame on the centre of its lower body (bottom 40%), so extended weapons do not shift the body.",
+    "Strips were generated at 16:9 (the widest ratio the image generator supports; 21:9 is unavailable)."
+  ],
+  "characters": [
+    {
+      "id": "hero-fire",
+      "role": "hero",
+      "facing": "right",
+      "actions": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "gridSheet": "sheet-hero-fire-20.png",
+      "actionSheets": {
+        "idle": "sheet-hero-fire-idle.png",
+        "dodge": "sheet-hero-fire-dodge.png",
+        "attack": "sheet-hero-fire-attack.png",
+        "ult": "sheet-hero-fire-ult.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/hero-fire-idle-0.png",
+          "individual/hero-fire-idle-1.png",
+          "individual/hero-fire-idle-2.png",
+          "individual/hero-fire-idle-3.png",
+          "individual/hero-fire-idle-4.png"
+        ],
+        "dodge": [
+          "individual/hero-fire-dodge-0.png",
+          "individual/hero-fire-dodge-1.png",
+          "individual/hero-fire-dodge-2.png",
+          "individual/hero-fire-dodge-3.png",
+          "individual/hero-fire-dodge-4.png"
+        ],
+        "attack": [
+          "individual/hero-fire-attack-0.png",
+          "individual/hero-fire-attack-1.png",
+          "individual/hero-fire-attack-2.png",
+          "individual/hero-fire-attack-3.png",
+          "individual/hero-fire-attack-4.png"
+        ],
+        "ult": [
+          "individual/hero-fire-ult-0.png",
+          "individual/hero-fire-ult-1.png",
+          "individual/hero-fire-ult-2.png",
+          "individual/hero-fire-ult-3.png",
+          "individual/hero-fire-ult-4.png"
+        ]
+      }
+    },
+    {
+      "id": "hero-lightning",
+      "role": "hero",
+      "facing": "right",
+      "actions": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "gridSheet": "sheet-hero-lightning-20.png",
+      "actionSheets": {
+        "idle": "sheet-hero-lightning-idle.png",
+        "dodge": "sheet-hero-lightning-dodge.png",
+        "attack": "sheet-hero-lightning-attack.png",
+        "ult": "sheet-hero-lightning-ult.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/hero-lightning-idle-0.png",
+          "individual/hero-lightning-idle-1.png",
+          "individual/hero-lightning-idle-2.png",
+          "individual/hero-lightning-idle-3.png",
+          "individual/hero-lightning-idle-4.png"
+        ],
+        "dodge": [
+          "individual/hero-lightning-dodge-0.png",
+          "individual/hero-lightning-dodge-1.png",
+          "individual/hero-lightning-dodge-2.png",
+          "individual/hero-lightning-dodge-3.png",
+          "individual/hero-lightning-dodge-4.png"
+        ],
+        "attack": [
+          "individual/hero-lightning-attack-0.png",
+          "individual/hero-lightning-attack-1.png",
+          "individual/hero-lightning-attack-2.png",
+          "individual/hero-lightning-attack-3.png",
+          "individual/hero-lightning-attack-4.png"
+        ],
+        "ult": [
+          "individual/hero-lightning-ult-0.png",
+          "individual/hero-lightning-ult-1.png",
+          "individual/hero-lightning-ult-2.png",
+          "individual/hero-lightning-ult-3.png",
+          "individual/hero-lightning-ult-4.png"
+        ]
+      }
+    },
+    {
+      "id": "hero-ice",
+      "role": "hero",
+      "facing": "right",
+      "actions": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "gridSheet": "sheet-hero-ice-20.png",
+      "actionSheets": {
+        "idle": "sheet-hero-ice-idle.png",
+        "dodge": "sheet-hero-ice-dodge.png",
+        "attack": "sheet-hero-ice-attack.png",
+        "ult": "sheet-hero-ice-ult.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/hero-ice-idle-0.png",
+          "individual/hero-ice-idle-1.png",
+          "individual/hero-ice-idle-2.png",
+          "individual/hero-ice-idle-3.png",
+          "individual/hero-ice-idle-4.png"
+        ],
+        "dodge": [
+          "individual/hero-ice-dodge-0.png",
+          "individual/hero-ice-dodge-1.png",
+          "individual/hero-ice-dodge-2.png",
+          "individual/hero-ice-dodge-3.png",
+          "individual/hero-ice-dodge-4.png"
+        ],
+        "attack": [
+          "individual/hero-ice-attack-0.png",
+          "individual/hero-ice-attack-1.png",
+          "individual/hero-ice-attack-2.png",
+          "individual/hero-ice-attack-3.png",
+          "individual/hero-ice-attack-4.png"
+        ],
+        "ult": [
+          "individual/hero-ice-ult-0.png",
+          "individual/hero-ice-ult-1.png",
+          "individual/hero-ice-ult-2.png",
+          "individual/hero-ice-ult-3.png",
+          "individual/hero-ice-ult-4.png"
+        ]
+      }
+    },
+    {
+      "id": "hero-earth",
+      "role": "hero",
+      "facing": "right",
+      "actions": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "gridSheet": "sheet-hero-earth-20.png",
+      "actionSheets": {
+        "idle": "sheet-hero-earth-idle.png",
+        "dodge": "sheet-hero-earth-dodge.png",
+        "attack": "sheet-hero-earth-attack.png",
+        "ult": "sheet-hero-earth-ult.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/hero-earth-idle-0.png",
+          "individual/hero-earth-idle-1.png",
+          "individual/hero-earth-idle-2.png",
+          "individual/hero-earth-idle-3.png",
+          "individual/hero-earth-idle-4.png"
+        ],
+        "dodge": [
+          "individual/hero-earth-dodge-0.png",
+          "individual/hero-earth-dodge-1.png",
+          "individual/hero-earth-dodge-2.png",
+          "individual/hero-earth-dodge-3.png",
+          "individual/hero-earth-dodge-4.png"
+        ],
+        "attack": [
+          "individual/hero-earth-attack-0.png",
+          "individual/hero-earth-attack-1.png",
+          "individual/hero-earth-attack-2.png",
+          "individual/hero-earth-attack-3.png",
+          "individual/hero-earth-attack-4.png"
+        ],
+        "ult": [
+          "individual/hero-earth-ult-0.png",
+          "individual/hero-earth-ult-1.png",
+          "individual/hero-earth-ult-2.png",
+          "individual/hero-earth-ult-3.png",
+          "individual/hero-earth-ult-4.png"
+        ]
+      }
+    },
+    {
+      "id": "hero-energy",
+      "role": "hero",
+      "facing": "right",
+      "actions": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "gridSheet": "sheet-hero-energy-20.png",
+      "actionSheets": {
+        "idle": "sheet-hero-energy-idle.png",
+        "dodge": "sheet-hero-energy-dodge.png",
+        "attack": "sheet-hero-energy-attack.png",
+        "ult": "sheet-hero-energy-ult.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/hero-energy-idle-0.png",
+          "individual/hero-energy-idle-1.png",
+          "individual/hero-energy-idle-2.png",
+          "individual/hero-energy-idle-3.png",
+          "individual/hero-energy-idle-4.png"
+        ],
+        "dodge": [
+          "individual/hero-energy-dodge-0.png",
+          "individual/hero-energy-dodge-1.png",
+          "individual/hero-energy-dodge-2.png",
+          "individual/hero-energy-dodge-3.png",
+          "individual/hero-energy-dodge-4.png"
+        ],
+        "attack": [
+          "individual/hero-energy-attack-0.png",
+          "individual/hero-energy-attack-1.png",
+          "individual/hero-energy-attack-2.png",
+          "individual/hero-energy-attack-3.png",
+          "individual/hero-energy-attack-4.png"
+        ],
+        "ult": [
+          "individual/hero-energy-ult-0.png",
+          "individual/hero-energy-ult-1.png",
+          "individual/hero-energy-ult-2.png",
+          "individual/hero-energy-ult-3.png",
+          "individual/hero-energy-ult-4.png"
+        ]
+      }
+    },
+    {
+      "id": "enemy-shadow",
+      "role": "minion",
+      "facing": "left",
+      "actions": [
+        "idle",
+        "windup",
+        "attack",
+        "hit"
+      ],
+      "gridSheet": "sheet-enemy-shadow-20.png",
+      "actionSheets": {
+        "idle": "sheet-enemy-shadow-idle.png",
+        "windup": "sheet-enemy-shadow-windup.png",
+        "attack": "sheet-enemy-shadow-attack.png",
+        "hit": "sheet-enemy-shadow-hit.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/enemy-shadow-idle-0.png",
+          "individual/enemy-shadow-idle-1.png",
+          "individual/enemy-shadow-idle-2.png",
+          "individual/enemy-shadow-idle-3.png",
+          "individual/enemy-shadow-idle-4.png"
+        ],
+        "windup": [
+          "individual/enemy-shadow-windup-0.png",
+          "individual/enemy-shadow-windup-1.png",
+          "individual/enemy-shadow-windup-2.png",
+          "individual/enemy-shadow-windup-3.png",
+          "individual/enemy-shadow-windup-4.png"
+        ],
+        "attack": [
+          "individual/enemy-shadow-attack-0.png",
+          "individual/enemy-shadow-attack-1.png",
+          "individual/enemy-shadow-attack-2.png",
+          "individual/enemy-shadow-attack-3.png",
+          "individual/enemy-shadow-attack-4.png"
+        ],
+        "hit": [
+          "individual/enemy-shadow-hit-0.png",
+          "individual/enemy-shadow-hit-1.png",
+          "individual/enemy-shadow-hit-2.png",
+          "individual/enemy-shadow-hit-3.png",
+          "individual/enemy-shadow-hit-4.png"
+        ]
+      }
+    },
+    {
+      "id": "enemy-serpent",
+      "role": "minion",
+      "facing": "left",
+      "actions": [
+        "idle",
+        "windup",
+        "attack",
+        "hit"
+      ],
+      "gridSheet": "sheet-enemy-serpent-20.png",
+      "actionSheets": {
+        "idle": "sheet-enemy-serpent-idle.png",
+        "windup": "sheet-enemy-serpent-windup.png",
+        "attack": "sheet-enemy-serpent-attack.png",
+        "hit": "sheet-enemy-serpent-hit.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/enemy-serpent-idle-0.png",
+          "individual/enemy-serpent-idle-1.png",
+          "individual/enemy-serpent-idle-2.png",
+          "individual/enemy-serpent-idle-3.png",
+          "individual/enemy-serpent-idle-4.png"
+        ],
+        "windup": [
+          "individual/enemy-serpent-windup-0.png",
+          "individual/enemy-serpent-windup-1.png",
+          "individual/enemy-serpent-windup-2.png",
+          "individual/enemy-serpent-windup-3.png",
+          "individual/enemy-serpent-windup-4.png"
+        ],
+        "attack": [
+          "individual/enemy-serpent-attack-0.png",
+          "individual/enemy-serpent-attack-1.png",
+          "individual/enemy-serpent-attack-2.png",
+          "individual/enemy-serpent-attack-3.png",
+          "individual/enemy-serpent-attack-4.png"
+        ],
+        "hit": [
+          "individual/enemy-serpent-hit-0.png",
+          "individual/enemy-serpent-hit-1.png",
+          "individual/enemy-serpent-hit-2.png",
+          "individual/enemy-serpent-hit-3.png",
+          "individual/enemy-serpent-hit-4.png"
+        ]
+      }
+    },
+    {
+      "id": "boss-samurai",
+      "role": "boss",
+      "facing": "front-left",
+      "actions": [
+        "idle",
+        "attack",
+        "enrage",
+        "hit"
+      ],
+      "gridSheet": "sheet-boss-samurai-20.png",
+      "actionSheets": {
+        "idle": "sheet-boss-samurai-idle.png",
+        "attack": "sheet-boss-samurai-attack.png",
+        "enrage": "sheet-boss-samurai-enrage.png",
+        "hit": "sheet-boss-samurai-hit.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/boss-samurai-idle-0.png",
+          "individual/boss-samurai-idle-1.png",
+          "individual/boss-samurai-idle-2.png",
+          "individual/boss-samurai-idle-3.png",
+          "individual/boss-samurai-idle-4.png"
+        ],
+        "attack": [
+          "individual/boss-samurai-attack-0.png",
+          "individual/boss-samurai-attack-1.png",
+          "individual/boss-samurai-attack-2.png",
+          "individual/boss-samurai-attack-3.png",
+          "individual/boss-samurai-attack-4.png"
+        ],
+        "enrage": [
+          "individual/boss-samurai-enrage-0.png",
+          "individual/boss-samurai-enrage-1.png",
+          "individual/boss-samurai-enrage-2.png",
+          "individual/boss-samurai-enrage-3.png",
+          "individual/boss-samurai-enrage-4.png"
+        ],
+        "hit": [
+          "individual/boss-samurai-hit-0.png",
+          "individual/boss-samurai-hit-1.png",
+          "individual/boss-samurai-hit-2.png",
+          "individual/boss-samurai-hit-3.png",
+          "individual/boss-samurai-hit-4.png"
+        ]
+      }
+    },
+    {
+      "id": "boss-chaos-dragon",
+      "role": "boss",
+      "facing": "left",
+      "actions": [
+        "idle",
+        "attack",
+        "enrage",
+        "hit"
+      ],
+      "gridSheet": "sheet-boss-chaos-dragon-20.png",
+      "actionSheets": {
+        "idle": "sheet-boss-chaos-dragon-idle.png",
+        "attack": "sheet-boss-chaos-dragon-attack.png",
+        "enrage": "sheet-boss-chaos-dragon-enrage.png",
+        "hit": "sheet-boss-chaos-dragon-hit.png"
+      },
+      "frames": {
+        "idle": [
+          "individual/boss-chaos-dragon-idle-0.png",
+          "individual/boss-chaos-dragon-idle-1.png",
+          "individual/boss-chaos-dragon-idle-2.png",
+          "individual/boss-chaos-dragon-idle-3.png",
+          "individual/boss-chaos-dragon-idle-4.png"
+        ],
+        "attack": [
+          "individual/boss-chaos-dragon-attack-0.png",
+          "individual/boss-chaos-dragon-attack-1.png",
+          "individual/boss-chaos-dragon-attack-2.png",
+          "individual/boss-chaos-dragon-attack-3.png",
+          "individual/boss-chaos-dragon-attack-4.png"
+        ],
+        "enrage": [
+          "individual/boss-chaos-dragon-enrage-0.png",
+          "individual/boss-chaos-dragon-enrage-1.png",
+          "individual/boss-chaos-dragon-enrage-2.png",
+          "individual/boss-chaos-dragon-enrage-3.png",
+          "individual/boss-chaos-dragon-enrage-4.png"
+        ],
+        "hit": [
+          "individual/boss-chaos-dragon-hit-0.png",
+          "individual/boss-chaos-dragon-hit-1.png",
+          "individual/boss-chaos-dragon-hit-2.png",
+          "individual/boss-chaos-dragon-hit-3.png",
+          "individual/boss-chaos-dragon-hit-4.png"
+        ]
+      }
+    }
+  ]
+}

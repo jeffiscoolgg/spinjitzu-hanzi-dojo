@@ -1,0 +1,423 @@
+{
+  "version": "v5-dragons",
+  "frameSize": [
+    512,
+    512
+  ],
+  "framesPerAction": 5,
+  "framesPerDragon": 10,
+  "recommendedPacing": {
+    "hoverFps": 6,
+    "breathFps": 7
+  },
+  "basePath": "/workspace/spinjitzu-lego-assets/v5-dragons/",
+  "layout": {
+    "actionSheet": {
+      "size": [
+        2560,
+        512
+      ],
+      "columns": 5,
+      "order": "frame 0..4 left to right"
+    },
+    "gridSheet": {
+      "size": [
+        2560,
+        1024
+      ],
+      "columns": 5,
+      "rows": 2,
+      "rowOrder": [
+        "hover",
+        "breath"
+      ]
+    }
+  },
+  "heroToDragon": {
+    "hero-fire": "dragon-fire",
+    "hero-lightning": "dragon-lightning",
+    "hero-ice": "dragon-ice",
+    "hero-earth": "dragon-earth",
+    "hero-energy": "dragon-energy"
+  },
+  "notes": [
+    "All 50 frames face RIGHT and are transparent RGBA.",
+    "Airborne alignment: each frame is centred vertically; horizontally anchored on the dragon body (median of the lower body/legs), so the breath stream extends to the right without shifting the body. Every frame keeps >= 20px transparent margin.",
+    "Scale is consistent across the 10 frames of each dragon (breath strip normalised to the hover strip by body pixel mass; each dragon scaled so its largest frame fills the canvas with 24px margins).",
+    "11 breath frames whose breath tip came within 20px of the right edge were shifted left by 4-12px (still >= 20px left margin).",
+    "Breath frame guide: 0 inhale/charge, 1 thrust & charge, 2 breath unleashed, 3 full blast flare, 4 recovery hover.",
+    "Strips were generated at 16:9 (the widest ratio the image generator supports; 21:9 is unavailable), same as frames-20."
+  ],
+  "dragons": [
+    {
+      "id": "dragon-fire",
+      "heroId": "hero-fire",
+      "element": "fire",
+      "nameZh": "烈焰火龍",
+      "ownerZh": "赤地 Kai",
+      "breathSkillZh": "烈焰吐息",
+      "facing": "right",
+      "companionOffset": {
+        "x": -150,
+        "y": -170,
+        "unit": "px in 512 canvas space, relative to ninja sprite centre; negative x = behind (left of) the right-facing ninja, negative y = above",
+        "scale": 0.62,
+        "note": "hover above-behind the ninja; mirror x when the ninja faces left"
+      },
+      "ultOffset": {
+        "x": 40,
+        "y": -230,
+        "scale": 0.8,
+        "note": "during combo ult the dragon dives to just above the ninja and plays breath to the right"
+      },
+      "actions": [
+        "hover",
+        "breath"
+      ],
+      "loop": {
+        "hover": true,
+        "breath": false
+      },
+      "gridSheet": "sheet-dragon-fire-10.png",
+      "actionSheets": {
+        "hover": "sheet-dragon-fire-hover.png",
+        "breath": "sheet-dragon-fire-breath.png"
+      },
+      "frames": {
+        "hover": [
+          "individual/dragon-fire-hover-0.png",
+          "individual/dragon-fire-hover-1.png",
+          "individual/dragon-fire-hover-2.png",
+          "individual/dragon-fire-hover-3.png",
+          "individual/dragon-fire-hover-4.png"
+        ],
+        "breath": [
+          "individual/dragon-fire-breath-0.png",
+          "individual/dragon-fire-breath-1.png",
+          "individual/dragon-fire-breath-2.png",
+          "individual/dragon-fire-breath-3.png",
+          "individual/dragon-fire-breath-4.png"
+        ]
+      },
+      "evolution": {
+        "storageKey": "dojo.dragon.fire.stage",
+        "stages": [
+          {
+            "stage": 1,
+            "nameZh": "幼龍",
+            "scale": 0.85,
+            "aura": null
+          },
+          {
+            "stage": 2,
+            "nameZh": "成長龍",
+            "scale": 1.0,
+            "aura": "element glow ring, soft"
+          },
+          {
+            "stage": 3,
+            "nameZh": "傳說元素龍",
+            "scale": 1.12,
+            "aura": "element aura + golden sparkle particles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragon-lightning",
+      "heroId": "hero-lightning",
+      "element": "lightning",
+      "nameZh": "閃電雷龍",
+      "ownerZh": "阿光 Jay",
+      "breathSkillZh": "十萬伏特雷擊",
+      "facing": "right",
+      "companionOffset": {
+        "x": -150,
+        "y": -170,
+        "unit": "px in 512 canvas space, relative to ninja sprite centre; negative x = behind (left of) the right-facing ninja, negative y = above",
+        "scale": 0.62,
+        "note": "hover above-behind the ninja; mirror x when the ninja faces left"
+      },
+      "ultOffset": {
+        "x": 40,
+        "y": -230,
+        "scale": 0.8,
+        "note": "during combo ult the dragon dives to just above the ninja and plays breath to the right"
+      },
+      "actions": [
+        "hover",
+        "breath"
+      ],
+      "loop": {
+        "hover": true,
+        "breath": false
+      },
+      "gridSheet": "sheet-dragon-lightning-10.png",
+      "actionSheets": {
+        "hover": "sheet-dragon-lightning-hover.png",
+        "breath": "sheet-dragon-lightning-breath.png"
+      },
+      "frames": {
+        "hover": [
+          "individual/dragon-lightning-hover-0.png",
+          "individual/dragon-lightning-hover-1.png",
+          "individual/dragon-lightning-hover-2.png",
+          "individual/dragon-lightning-hover-3.png",
+          "individual/dragon-lightning-hover-4.png"
+        ],
+        "breath": [
+          "individual/dragon-lightning-breath-0.png",
+          "individual/dragon-lightning-breath-1.png",
+          "individual/dragon-lightning-breath-2.png",
+          "individual/dragon-lightning-breath-3.png",
+          "individual/dragon-lightning-breath-4.png"
+        ]
+      },
+      "evolution": {
+        "storageKey": "dojo.dragon.lightning.stage",
+        "stages": [
+          {
+            "stage": 1,
+            "nameZh": "幼龍",
+            "scale": 0.85,
+            "aura": null
+          },
+          {
+            "stage": 2,
+            "nameZh": "成長龍",
+            "scale": 1.0,
+            "aura": "element glow ring, soft"
+          },
+          {
+            "stage": 3,
+            "nameZh": "傳說元素龍",
+            "scale": 1.12,
+            "aura": "element aura + golden sparkle particles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragon-ice",
+      "heroId": "hero-ice",
+      "element": "ice",
+      "nameZh": "寒冰霜龍",
+      "ownerZh": "冰忍 Zane",
+      "breathSkillZh": "極凍冰息",
+      "facing": "right",
+      "companionOffset": {
+        "x": -150,
+        "y": -170,
+        "unit": "px in 512 canvas space, relative to ninja sprite centre; negative x = behind (left of) the right-facing ninja, negative y = above",
+        "scale": 0.62,
+        "note": "hover above-behind the ninja; mirror x when the ninja faces left"
+      },
+      "ultOffset": {
+        "x": 40,
+        "y": -230,
+        "scale": 0.8,
+        "note": "during combo ult the dragon dives to just above the ninja and plays breath to the right"
+      },
+      "actions": [
+        "hover",
+        "breath"
+      ],
+      "loop": {
+        "hover": true,
+        "breath": false
+      },
+      "gridSheet": "sheet-dragon-ice-10.png",
+      "actionSheets": {
+        "hover": "sheet-dragon-ice-hover.png",
+        "breath": "sheet-dragon-ice-breath.png"
+      },
+      "frames": {
+        "hover": [
+          "individual/dragon-ice-hover-0.png",
+          "individual/dragon-ice-hover-1.png",
+          "individual/dragon-ice-hover-2.png",
+          "individual/dragon-ice-hover-3.png",
+          "individual/dragon-ice-hover-4.png"
+        ],
+        "breath": [
+          "individual/dragon-ice-breath-0.png",
+          "individual/dragon-ice-breath-1.png",
+          "individual/dragon-ice-breath-2.png",
+          "individual/dragon-ice-breath-3.png",
+          "individual/dragon-ice-breath-4.png"
+        ]
+      },
+      "evolution": {
+        "storageKey": "dojo.dragon.ice.stage",
+        "stages": [
+          {
+            "stage": 1,
+            "nameZh": "幼龍",
+            "scale": 0.85,
+            "aura": null
+          },
+          {
+            "stage": 2,
+            "nameZh": "成長龍",
+            "scale": 1.0,
+            "aura": "element glow ring, soft"
+          },
+          {
+            "stage": 3,
+            "nameZh": "傳說元素龍",
+            "scale": 1.12,
+            "aura": "element aura + golden sparkle particles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragon-earth",
+      "heroId": "hero-earth",
+      "element": "earth",
+      "nameZh": "大地岩龍",
+      "ownerZh": "阿剛 Cole",
+      "breathSkillZh": "地震衝擊",
+      "facing": "right",
+      "companionOffset": {
+        "x": -150,
+        "y": -170,
+        "unit": "px in 512 canvas space, relative to ninja sprite centre; negative x = behind (left of) the right-facing ninja, negative y = above",
+        "scale": 0.62,
+        "note": "hover above-behind the ninja; mirror x when the ninja faces left"
+      },
+      "ultOffset": {
+        "x": 40,
+        "y": -230,
+        "scale": 0.8,
+        "note": "during combo ult the dragon dives to just above the ninja and plays breath to the right"
+      },
+      "actions": [
+        "hover",
+        "breath"
+      ],
+      "loop": {
+        "hover": true,
+        "breath": false
+      },
+      "gridSheet": "sheet-dragon-earth-10.png",
+      "actionSheets": {
+        "hover": "sheet-dragon-earth-hover.png",
+        "breath": "sheet-dragon-earth-breath.png"
+      },
+      "frames": {
+        "hover": [
+          "individual/dragon-earth-hover-0.png",
+          "individual/dragon-earth-hover-1.png",
+          "individual/dragon-earth-hover-2.png",
+          "individual/dragon-earth-hover-3.png",
+          "individual/dragon-earth-hover-4.png"
+        ],
+        "breath": [
+          "individual/dragon-earth-breath-0.png",
+          "individual/dragon-earth-breath-1.png",
+          "individual/dragon-earth-breath-2.png",
+          "individual/dragon-earth-breath-3.png",
+          "individual/dragon-earth-breath-4.png"
+        ]
+      },
+      "evolution": {
+        "storageKey": "dojo.dragon.earth.stage",
+        "stages": [
+          {
+            "stage": 1,
+            "nameZh": "幼龍",
+            "scale": 0.85,
+            "aura": null
+          },
+          {
+            "stage": 2,
+            "nameZh": "成長龍",
+            "scale": 1.0,
+            "aura": "element glow ring, soft"
+          },
+          {
+            "stage": 3,
+            "nameZh": "傳說元素龍",
+            "scale": 1.12,
+            "aura": "element aura + golden sparkle particles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragon-energy",
+      "heroId": "hero-energy",
+      "element": "energy",
+      "nameZh": "翠綠能量龍",
+      "ownerZh": "勞埃德 Lloyd",
+      "breathSkillZh": "黃金能量吐息",
+      "facing": "right",
+      "companionOffset": {
+        "x": -150,
+        "y": -170,
+        "unit": "px in 512 canvas space, relative to ninja sprite centre; negative x = behind (left of) the right-facing ninja, negative y = above",
+        "scale": 0.62,
+        "note": "hover above-behind the ninja; mirror x when the ninja faces left"
+      },
+      "ultOffset": {
+        "x": 40,
+        "y": -230,
+        "scale": 0.8,
+        "note": "during combo ult the dragon dives to just above the ninja and plays breath to the right"
+      },
+      "actions": [
+        "hover",
+        "breath"
+      ],
+      "loop": {
+        "hover": true,
+        "breath": false
+      },
+      "gridSheet": "sheet-dragon-energy-10.png",
+      "actionSheets": {
+        "hover": "sheet-dragon-energy-hover.png",
+        "breath": "sheet-dragon-energy-breath.png"
+      },
+      "frames": {
+        "hover": [
+          "individual/dragon-energy-hover-0.png",
+          "individual/dragon-energy-hover-1.png",
+          "individual/dragon-energy-hover-2.png",
+          "individual/dragon-energy-hover-3.png",
+          "individual/dragon-energy-hover-4.png"
+        ],
+        "breath": [
+          "individual/dragon-energy-breath-0.png",
+          "individual/dragon-energy-breath-1.png",
+          "individual/dragon-energy-breath-2.png",
+          "individual/dragon-energy-breath-3.png",
+          "individual/dragon-energy-breath-4.png"
+        ]
+      },
+      "evolution": {
+        "storageKey": "dojo.dragon.energy.stage",
+        "stages": [
+          {
+            "stage": 1,
+            "nameZh": "幼龍",
+            "scale": 0.85,
+            "aura": null
+          },
+          {
+            "stage": 2,
+            "nameZh": "成長龍",
+            "scale": 1.0,
+            "aura": "element glow ring, soft"
+          },
+          {
+            "stage": 3,
+            "nameZh": "傳說元素龍",
+            "scale": 1.12,
+            "aura": "element aura + golden sparkle particles"
+          }
+        ]
+      }
+    }
+  ]
+}
