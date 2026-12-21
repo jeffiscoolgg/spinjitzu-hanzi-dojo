@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#2a100c" />
+    <title>旋風漢字忍術道場</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23ff4d2e'/><rect x='18' y='10' width='28' height='12' rx='3' fill='%23ffd166'/><rect x='16' y='24' width='32' height='28' rx='4' fill='%23fff4d6'/></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CGrdbxQq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D4G9dK60.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="arena"></canvas>
+      <div id="fx-layer"></div>
+      <div id="hud" class="hidden"></div>
+      <div id="orbs" class="hidden"></div>
+      <div id="touch-zones" class="hidden">
+        <button class="zone left" data-dir="-1" aria-label="往左閃避">◀ 左</button>
+        <button class="zone right" data-dir="1" aria-label="往右閃避">右 ▶</button>
+      </div>
+      <button id="shield-btn" class="hidden" aria-label="護盾彈反">護盾</button>
+      <div id="screen"></div>
+      <div id="toast" class="hidden"></div>
+    </div>
+  </body>
+</html>
