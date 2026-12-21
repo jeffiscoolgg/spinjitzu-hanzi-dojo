@@ -1,0 +1,514 @@
+{
+  "version": "v4",
+  "frameSize": [
+    512,
+    512
+  ],
+  "sheetSize": [
+    2048,
+    512
+  ],
+  "groundOffsetPx": 31,
+  "basePath": "/workspace/spinjitzu-lego-assets/frames/",
+  "characters": [
+    {
+      "id": "hero-fire",
+      "type": "hero",
+      "facing": "right",
+      "frameOrder": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "hero-fire-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-fire-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "dodge",
+          "index": 1,
+          "file": "hero-fire-dodge.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-fire-dodge.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "hero-fire-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-fire-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "ult",
+          "index": 3,
+          "file": "hero-fire-ult.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-fire-ult.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-hero-fire.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-hero-fire.png"
+    },
+    {
+      "id": "hero-lightning",
+      "type": "hero",
+      "facing": "right",
+      "frameOrder": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "hero-lightning-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-lightning-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "dodge",
+          "index": 1,
+          "file": "hero-lightning-dodge.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-lightning-dodge.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "hero-lightning-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-lightning-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "ult",
+          "index": 3,
+          "file": "hero-lightning-ult.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-lightning-ult.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-hero-lightning.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-hero-lightning.png"
+    },
+    {
+      "id": "hero-ice",
+      "type": "hero",
+      "facing": "right",
+      "frameOrder": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "hero-ice-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-ice-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "dodge",
+          "index": 1,
+          "file": "hero-ice-dodge.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-ice-dodge.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "hero-ice-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-ice-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "ult",
+          "index": 3,
+          "file": "hero-ice-ult.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-ice-ult.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-hero-ice.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-hero-ice.png"
+    },
+    {
+      "id": "hero-earth",
+      "type": "hero",
+      "facing": "right",
+      "frameOrder": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "hero-earth-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-earth-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "dodge",
+          "index": 1,
+          "file": "hero-earth-dodge.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-earth-dodge.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "hero-earth-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-earth-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "ult",
+          "index": 3,
+          "file": "hero-earth-ult.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-earth-ult.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-hero-earth.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-hero-earth.png"
+    },
+    {
+      "id": "hero-energy",
+      "type": "hero",
+      "facing": "right",
+      "frameOrder": [
+        "idle",
+        "dodge",
+        "attack",
+        "ult"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "hero-energy-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-energy-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "dodge",
+          "index": 1,
+          "file": "hero-energy-dodge.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-energy-dodge.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "hero-energy-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-energy-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "ult",
+          "index": 3,
+          "file": "hero-energy-ult.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/hero-energy-ult.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-hero-energy.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-hero-energy.png"
+    },
+    {
+      "id": "enemy-shadow",
+      "type": "minion",
+      "facing": "left",
+      "frameOrder": [
+        "idle",
+        "windup",
+        "attack",
+        "hit"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "enemy-shadow-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-shadow-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "windup",
+          "index": 1,
+          "file": "enemy-shadow-windup.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-shadow-windup.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "enemy-shadow-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-shadow-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "hit",
+          "index": 3,
+          "file": "enemy-shadow-hit.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-shadow-hit.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-enemy-shadow.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-enemy-shadow.png"
+    },
+    {
+      "id": "enemy-serpent",
+      "type": "minion",
+      "facing": "left",
+      "frameOrder": [
+        "idle",
+        "windup",
+        "attack",
+        "hit"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "enemy-serpent-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-serpent-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "windup",
+          "index": 1,
+          "file": "enemy-serpent-windup.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-serpent-windup.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 2,
+          "file": "enemy-serpent-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-serpent-attack.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "hit",
+          "index": 3,
+          "file": "enemy-serpent-hit.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/enemy-serpent-hit.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-enemy-serpent.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-enemy-serpent.png"
+    },
+    {
+      "id": "boss-samurai",
+      "type": "boss",
+      "facing": "front",
+      "frameOrder": [
+        "idle",
+        "attack",
+        "enrage",
+        "hit"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "boss-samurai-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-samurai-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 1,
+          "file": "boss-samurai-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-samurai-attack.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "enrage",
+          "index": 2,
+          "file": "boss-samurai-enrage.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-samurai-enrage.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "hit",
+          "index": 3,
+          "file": "boss-samurai-hit.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-samurai-hit.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-boss-samurai.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-boss-samurai.png"
+    },
+    {
+      "id": "boss-chaos-dragon",
+      "type": "boss",
+      "facing": "left",
+      "frameOrder": [
+        "idle",
+        "attack",
+        "enrage",
+        "hit"
+      ],
+      "frames": [
+        {
+          "action": "idle",
+          "index": 0,
+          "file": "boss-chaos-dragon-idle.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-chaos-dragon-idle.png",
+          "x": 0,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "attack",
+          "index": 1,
+          "file": "boss-chaos-dragon-attack.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-chaos-dragon-attack.png",
+          "x": 512,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "enrage",
+          "index": 2,
+          "file": "boss-chaos-dragon-enrage.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-chaos-dragon-enrage.png",
+          "x": 1024,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        },
+        {
+          "action": "hit",
+          "index": 3,
+          "file": "boss-chaos-dragon-hit.png",
+          "path": "/workspace/spinjitzu-lego-assets/frames/boss-chaos-dragon-hit.png",
+          "x": 1536,
+          "y": 0,
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "spriteSheet": "sheet-boss-chaos-dragon.png",
+      "spriteSheetPath": "/workspace/spinjitzu-lego-assets/frames/sheet-boss-chaos-dragon.png"
+    }
+  ],
+  "notes": [
+    "boss-samurai (Lord Garmadon) idle and action frames are front/three-quarter views; attack sweeps toward the left.",
+    "Each frame is bottom-aligned: lowest opaque pixel is 31px above the bottom edge."
+  ]
+}
