@@ -18,8 +18,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CjKDGweS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DQbYnSLQ.css">
+    <script type="module" crossorigin src="./assets/index-CibG7R8j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DPjNoPNt.css">
   </head>
   <body>
     <div id="app">
@@ -52,7 +52,18 @@
       </div>
       <div id="sweep-callout" class="hidden" aria-live="polite">🔥 地面烈焰橫掃！按住 🛡️ 護盾！</div>
       <div id="arc-callout" class="hidden" aria-live="polite">☄️ 高空重擊！按住 🛡️ 護盾！</div>
-      <div id="enrage-banner" class="hidden">🔥 魔王狂暴！體型暴增 2 倍！</div>
+      <div id="enrage-banner" class="hidden">🔥 魔王狂暴！體型暴增 3 倍！</div>
+      <div id="shield-gain" class="hidden" aria-hidden="true">+護盾</div>
+      <div id="hero-hp" class="hidden">
+        <div class="boss-hp-head">
+          <strong id="hero-hp-name">忍者</strong>
+          <span id="hero-hp-num">100 / 100</span>
+        </div>
+        <div class="boss-hp-track hero-hp-track">
+          <i id="hero-hp-trail"></i>
+          <i id="hero-hp-fill"></i>
+        </div>
+      </div>
       <div id="boss-hp" class="hidden">
         <div class="boss-hp-head">
           <strong id="boss-hp-name">敵人</strong>
@@ -72,7 +83,7 @@
         </div>
       </div>
       <div id="guide-banner" class="hidden">
-        <img id="guide-sensei" alt="吳大師" />
+        <img id="guide-sensei" class="wu-head" src="./images/lego/master-wu-head.png" alt="吳大師" />
         <p id="guide-text">沒關係，再看一次正確的字。</p>
       </div>
       <div id="toast" class="hidden"></div>
