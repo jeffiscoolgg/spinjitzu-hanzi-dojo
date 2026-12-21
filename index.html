@@ -18,8 +18,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-CFMW6rN-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CU4zT_GM.css">
+    <script type="module" crossorigin src="./assets/index-BGla4-ly.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C12fjibL.css">
   </head>
   <body>
     <div id="app">
@@ -32,14 +32,18 @@
       <button id="ult-btn" class="hidden" aria-label="施放大招">大招</button>
       <img id="fly-charm" class="hidden" alt="" />
       <div id="touch-zones" class="hidden">
-        <button class="zone left" data-dir="-1" aria-label="往左閃避">◀ 左</button>
-        <button class="zone hop" id="hop-btn" aria-label="跳躍閃避">跳</button>
-        <button class="zone right" data-dir="1" aria-label="往右閃避">右 ▶</button>
+        <button class="zone back" id="back-jump" aria-label="後跳">⬅️ 後跳</button>
+        <button class="zone hop" id="hop-btn" aria-label="高跳">⬆️ 跳</button>
+        <button class="zone fwd" id="fwd-jump" aria-label="前跳">➡️ 前跳</button>
       </div>
       <button id="shield-btn" class="hidden" aria-label="按住護盾">
-        <span>護盾</span>
+        <span>🛡️ 護盾</span>
         <i id="shield-meter"><b></b></i>
       </button>
+      <div id="shield-callout" class="hidden" aria-live="polite">
+        <span class="shield-ico">🛡️</span>
+        <strong>快招！按住護盾！</strong>
+      </div>
       <div id="screen"></div>
       <div id="confirm-bar" class="hidden">
         <p id="confirm-text" class="hidden"></p>
