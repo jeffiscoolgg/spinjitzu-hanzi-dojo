@@ -40,7 +40,7 @@
       "speakRepeat": "拍，拍手！",
       "speakRepeatZy": "ㄆㄞ ㄆㄞ ㄕㄡˇ",
       "distractors": [
-        "手",
+        "左",
         "找",
         "拉"
       ],
@@ -208,7 +208,7 @@
       "speakRepeat": "上，上下！",
       "speakRepeatZy": "ㄕㄤˋ ㄕㄤˋ ㄒㄧㄚˋ",
       "distractors": [
-        "下",
+        "拍",
         "山",
         "主"
       ],
@@ -232,7 +232,7 @@
       "speakRepeat": "下，上下！",
       "speakRepeatZy": "ㄒㄧㄚˋ ㄕㄤˋ ㄒㄧㄚˋ",
       "distractors": [
-        "上",
+        "拍",
         "不",
         "小"
       ],
@@ -354,7 +354,7 @@
       "distractors": [
         "你",
         "找",
-        "們"
+        "拍"
       ],
       "polyphone": false,
       "zhuyinNeedsReview": false,
@@ -425,7 +425,7 @@
       "speakRepeatZy": "˙ㄌㄜ ㄏㄠˇ ˙ㄌㄜ",
       "distractors": [
         "子",
-        "好",
+        "拍",
         "的"
       ],
       "polyphone": true,
@@ -474,7 +474,7 @@
       "distractors": [
         "朵",
         "大",
-        "好"
+        "拍"
       ],
       "polyphone": false,
       "zhuyinNeedsReview": false,
@@ -498,7 +498,7 @@
       "distractors": [
         "朵",
         "隻",
-        "子"
+        "拍"
       ],
       "polyphone": true,
       "zhuyinNeedsReview": false,
@@ -520,7 +520,7 @@
       "speakRepeat": "秋，秋千！",
       "speakRepeatZy": "ㄑㄧㄡ ㄑㄧㄡ ㄑㄧㄢ",
       "distractors": [
-        "千",
+        "拍",
         "和",
         "朋"
       ],
@@ -544,7 +544,7 @@
       "speakRepeat": "千，秋千！",
       "speakRepeatZy": "ㄑㄧㄢ ㄑㄧㄡ ㄑㄧㄢ",
       "distractors": [
-        "秋",
+        "拍",
         "山",
         "玩"
       ],
@@ -640,7 +640,7 @@
       "speakRepeat": "高，高山！",
       "speakRepeatZy": "ㄍㄠ ㄍㄠ ㄕㄢ",
       "distractors": [
-        "山",
+        "拍",
         "長",
         "頭"
       ],
@@ -664,7 +664,7 @@
       "speakRepeat": "山，高山！",
       "speakRepeatZy": "ㄕㄢ ㄍㄠ ㄕㄢ",
       "distractors": [
-        "高",
+        "拍",
         "上",
         "海"
       ],
@@ -737,7 +737,7 @@
       "speakRepeatZy": "ㄏㄞˇ ㄉㄚˋ ㄏㄞˇ",
       "distractors": [
         "山",
-        "大",
+        "拍",
         "玩"
       ],
       "polyphone": false,
@@ -760,7 +760,7 @@
       "speakRepeat": "朋，朋友！",
       "speakRepeatZy": "ㄆㄥˊ ㄆㄥˊ ㄧㄡˇ",
       "distractors": [
-        "友",
+        "拍",
         "有",
         "又"
       ],
@@ -809,7 +809,7 @@
       "speakRepeatZy": "˙ㄇㄣ ㄨㄛˇ ˙ㄇㄣ",
       "distractors": [
         "門",
-        "我",
+        "拍",
         "什"
       ],
       "polyphone": false,
@@ -928,7 +928,7 @@
       "speakRepeat": "兩，兩個！",
       "speakRepeatZy": "ㄌㄧㄤˇ ㄌㄧㄤˇ ˙ㄍㄜ",
       "distractors": [
-        "個",
+        "拍",
         "人",
         "從"
       ],
@@ -952,7 +952,7 @@
       "speakRepeat": "人，大人！",
       "speakRepeatZy": "ㄖㄣˊ ㄉㄚˋ ㄖㄣˊ",
       "distractors": [
-        "大",
+        "拍",
         "小",
         "個"
       ],
@@ -1097,7 +1097,7 @@
       "speakRepeatZy": "ㄨㄚ ㄑㄧㄥ ㄨㄚ",
       "distractors": [
         "花",
-        "青",
+        "拍",
         "玩"
       ],
       "polyphone": false,
@@ -1120,7 +1120,7 @@
       "speakRepeat": "開，開門！",
       "speakRepeatZy": "ㄎㄞ ㄎㄞ ㄇㄣˊ",
       "distractors": [
-        "門",
+        "拍",
         "心",
         "玩"
       ],
@@ -1145,7 +1145,7 @@
       "speakRepeatZy": "ㄒㄧㄣ ㄎㄞ ㄒㄧㄣ",
       "distractors": [
         "小",
-        "開",
+        "拍",
         "也"
       ],
       "polyphone": false,
@@ -1241,7 +1241,7 @@
       "speakRepeatZy": "ㄨㄞˋ ㄇㄣˊ ㄨㄞˋ",
       "distractors": [
         "裡",
-        "門",
+        "拍",
         "白"
       ],
       "polyphone": false,
@@ -1312,7 +1312,7 @@
       "speakRepeat": "麼，什麼！",
       "speakRepeatZy": "˙ㄇㄜ ㄕㄣˊ ˙ㄇㄜ",
       "distractors": [
-        "什",
+        "拍",
         "啊",
         "的"
       ],
@@ -1480,7 +1480,7 @@
       "speakRepeat": "又，又有！",
       "speakRepeatZy": "ㄧㄡˋ ㄧㄡˋ ㄧㄡˇ",
       "distractors": [
-        "有",
+        "拍",
         "友",
         "右"
       ],
@@ -1553,7 +1553,7 @@
       "speakRepeatZy": "ㄅㄞˊ ㄅㄞˊ ㄏㄨㄚ",
       "distractors": [
         "紅",
-        "花",
+        "拍",
         "比"
       ],
       "polyphone": false,
@@ -1577,7 +1577,7 @@
       "speakRepeatZy": "ㄏㄨㄚ ㄅㄞˊ ㄏㄨㄚ",
       "distractors": [
         "蛙",
-        "白",
+        "拍",
         "紅"
       ],
       "polyphone": false,
@@ -1600,7 +1600,7 @@
       "speakRepeat": "紅，紅花！",
       "speakRepeatZy": "ㄏㄨㄥˊ ㄏㄨㄥˊ ㄏㄨㄚ",
       "distractors": [
-        "花",
+        "拍",
         "青",
         "白"
       ],
@@ -1624,7 +1624,7 @@
       "speakRepeat": "走，走路！",
       "speakRepeatZy": "ㄗㄡˇ ㄗㄡˇ ㄌㄨˋ",
       "distractors": [
-        "路",
+        "拍",
         "起",
         "找"
       ],
@@ -1673,7 +1673,8 @@
       "speakRepeatZy": "ㄒㄧㄤˋ ㄒㄧㄤˋ ㄑㄧㄢˊ",
       "distractors": [
         "同",
-        "上"
+        "上",
+        "拍"
       ],
       "polyphone": false,
       "zhuyinNeedsReview": false,
@@ -1720,7 +1721,7 @@
       "speakRepeatZy": "ㄉㄨㄛˇ ㄏㄨㄚ ㄉㄨㄛˇ",
       "distractors": [
         "多",
-        "花",
+        "拍",
         "個"
       ],
       "polyphone": false,
