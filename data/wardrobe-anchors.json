@@ -1,0 +1,580 @@
+{
+  "version": "v6.1.0-wardrobe-3quarter",
+  "coordinateSystem": {
+    "canvasSize": 512,
+    "footBaselineY": 481,
+    "origin": "top-left",
+    "facing": "3/4-right",
+    "followHeadDelta": true,
+    "followNote": "逐幀位置 = 基準 + v5-gear 該角色該幀 headDelta；請恢復逐格頭部追蹤",
+    "heroReferences": "沿用線上版 ?v=607 sa 表各角色 headTop / headBand（512 座標）。energy 在程式中 id 為 green。",
+    "heroReferencePoints": {
+      "fire": {
+        "headTop": [
+          256,
+          199
+        ],
+        "headBand": [
+          258,
+          216
+        ]
+      },
+      "lightning": {
+        "headTop": [
+          268,
+          187
+        ],
+        "headBand": [
+          270,
+          204
+        ]
+      },
+      "ice": {
+        "headTop": [
+          255,
+          182
+        ],
+        "headBand": [
+          256,
+          198
+        ]
+      },
+      "earth": {
+        "headTop": [
+          248,
+          230
+        ],
+        "headBand": [
+          250,
+          244
+        ]
+      },
+      "energy": {
+        "alias": "green",
+        "headTop": [
+          268,
+          217
+        ],
+        "headBand": [
+          270,
+          222
+        ]
+      },
+      "pirate": {
+        "headTop": [
+          274,
+          196
+        ],
+        "headBand": [
+          276,
+          206
+        ]
+      },
+      "leaf": {
+        "headTop": [
+          268,
+          197
+        ],
+        "headBand": [
+          270,
+          214
+        ]
+      },
+      "zoro": {
+        "headTop": [260, 197],
+        "headBand": [262, 211]
+      },
+      "mihawk": {
+        "headTop": [248, 195],
+        "headBand": [250, 209]
+      },
+      "chopper": {
+        "headTop": [249, 195],
+        "headBand": [251, 209]
+      },
+      "sasuke": {
+        "headTop": [262, 196],
+        "headBand": [264, 210]
+      },
+      "itachi": {
+        "headTop": [251, 197],
+        "headBand": [253, 211]
+      }
+    },
+    "placementRule": "將圖示 pivot（256 icon 座標）對齊到「該角色 alignTo 參考點 + (dx, dy)」；再以 pivot 為中心先做 skewX（x2 = x + skewX*y），再順時針旋轉 rotateDeg；scale 相對 256px 圖示。",
+    "iconCenterEquivalentNote": "若引擎只能以圖示中心 (128,128) 定位：centerTarget = pivotTarget + scale * R(rotateDeg) * ([128,128]-pivot)，各項已附 iconCenterEquivalent。",
+    "engineWarning": "線上版 ht() 對 headgear 忽略 overlayAnchor 的 dx/dy/scale：hd-01~03 與 hd-08 被當成頭帶（headBand、scale 0.36、rotate -0.08rad），其他頭飾固定 headTop+8、scale 0.5、往上偏 22px。請改為讀取本檔每件裝備的錨點。"
+  },
+  "items": {
+    "hd-06": {
+      "id": "hd-06-leaf-protector",
+      "file": "hd-06.png",
+      "name": "木葉金屬護額",
+      "layer": "above_hero",
+      "zIndex": 41,
+      "pivot": [
+        150,
+        140
+      ],
+      "baseAnchor": {
+        "alignTo": "headBand",
+        "dx": 4,
+        "dy": 4,
+        "scale": 0.42,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "iconCenterEquivalent": {
+        "alignTo": "headBand",
+        "dx": -5.24,
+        "dy": -1.04,
+        "scale": 0.42,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "perHero": {
+        "fire": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "base OK"
+        },
+        "lightning": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "base OK"
+        },
+        "ice": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "base OK，護額貼在銀色頭盔額頭面"
+        },
+        "earth": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "base OK"
+        },
+        "energy": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "base OK（程式內角色 id 為 green）",
+          "codeId": "green"
+        },
+        "pirate": {
+          "override": {
+            "dy": 12
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "護額落在草帽帽身上、紅色帽帶上方，避免壓住帽簷"
+        },
+        "leaf": {
+          "override": {
+            "dy": 4
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 4,
+            "scale": 0.42,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "建議預設隱藏（鳴人原本就戴木葉護額，疊上會變雙護額）；若玩家強制裝備，疊在原護額上方",
+          "hideByDefault": true
+        }
+      },
+      "hideOnHeroes": [
+        "leaf"
+      ]
+    },
+    "hd-07": {
+      "id": "hd-07-shadow-mask",
+      "file": "hd-07.png",
+      "name": "夜忍月牙面罩",
+      "layer": "above_hero",
+      "zIndex": 41,
+      "pivot": [
+        150,
+        110
+      ],
+      "baseAnchor": {
+        "alignTo": "headBand",
+        "dx": 4,
+        "dy": 60,
+        "scale": 0.3,
+        "rotateDeg": 26,
+        "skewX": 0
+      },
+      "iconCenterEquivalent": {
+        "alignTo": "headBand",
+        "dx": -4.3,
+        "dy": 61.96,
+        "scale": 0.3,
+        "rotateDeg": 26,
+        "skewX": 0
+      },
+      "perHero": {
+        "fire": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        },
+        "lightning": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        },
+        "ice": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        },
+        "earth": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        },
+        "energy": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          },
+          "codeId": "green"
+        },
+        "pirate": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        },
+        "leaf": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 60,
+            "scale": 0.3,
+            "rotateDeg": 26,
+            "skewX": 0
+          }
+        }
+      }
+    },
+    "hd-08": {
+      "id": "hd-08-pirate-bandana",
+      "file": "hd-08.png",
+      "name": "海賊眼罩頭巾",
+      "layer": "above_hero",
+      "zIndex": 41,
+      "pivot": [
+        128,
+        110
+      ],
+      "baseAnchor": {
+        "alignTo": "headTop",
+        "dx": 4,
+        "dy": 20,
+        "scale": 0.46,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "iconCenterEquivalent": {
+        "alignTo": "headTop",
+        "dx": 4.0,
+        "dy": 28.28,
+        "scale": 0.46,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "perHero": {
+        "fire": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "lightning": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "ice": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "earth": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "energy": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "codeId": "green"
+        },
+        "pirate": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "note": "頭巾戴在草帽上方，眼罩落在臉前；可接受"
+        },
+        "leaf": {
+          "override": {},
+          "effective": {
+            "alignTo": "headTop",
+            "dx": 4,
+            "dy": 20,
+            "scale": 0.46,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        }
+      }
+    },
+    "hd-10": {
+      "id": "hd-10-dragon-helm",
+      "file": "hd-10.png",
+      "name": "黃金龍角戰盔",
+      "layer": "above_hero",
+      "zIndex": 41,
+      "pivot": [
+        128,
+        150
+      ],
+      "baseAnchor": {
+        "alignTo": "headBand",
+        "dx": 4,
+        "dy": 12,
+        "scale": 0.56,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "iconCenterEquivalent": {
+        "alignTo": "headBand",
+        "dx": 4.0,
+        "dy": -0.32,
+        "scale": 0.56,
+        "rotateDeg": 0,
+        "skewX": 0
+      },
+      "perHero": {
+        "fire": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "lightning": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "ice": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "earth": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "energy": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          },
+          "codeId": "green"
+        },
+        "pirate": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        },
+        "leaf": {
+          "override": {},
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 12,
+            "scale": 0.56,
+            "rotateDeg": 0,
+            "skewX": 0
+          }
+        }
+      }
+    }
+  },
+  "upcomingHeroes_v6_1_0": {
+    "sprites": "/workspace/spinjitzu-lego-assets/playable-heroes-5/individual/hero-<id>-idle-0.png（512x512，腳底 y=480）",
+    "idleTopY": {
+      "zoro": 191,
+      "mihawk": 189,
+      "chopper": 189,
+      "sasuke": 190,
+      "itachi": 191
+    },
+    "referenceEstimate": "headTop ≈ (頭部水平中心, idle 外框頂端 y + 6)，與現有 7 位角色 headTop 定義一致；headBand ≈ headTop + (2, 12~17)。正式整合前請以實際頭部量測並在 QA 圖上微調 ±4px。",
+    "zoro": {
+      "note": "綠髮、頭上無帽，4 件皆可用 base；hd-08 頭巾蓋住綠髮屬正常。"
+    },
+    "mihawk": {
+      "note": "戴寬簷黑帽：hd-06/hd-08/hd-10 會落在帽子上，建議 scale ×0.95 並 dy +4~8；hd-07 面罩照 base。"
+    },
+    "chopper": {
+      "note": "戴粉紅高帽＋鹿角：hd-10 龍角會與鹿角重疊，建議停用或改戴在帽上 scale ×0.9；hd-06/hd-08 落在帽身，dy +6；hd-07 面罩會蓋住藍色鼻子，建議下移 dy +6 或停用。"
+    },
+    "sasuke": {
+      "note": "深色刺蝟頭、頭上無帽，4 件皆可用 base。"
+    },
+    "itachi": {
+      "note": "長黑髮；若素材保留額頭護額，hd-06 建議比照 leaf 預設隱藏避免雙護額；其餘 base。"
+    }
+  }
+}
