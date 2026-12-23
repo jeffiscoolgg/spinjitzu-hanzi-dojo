@@ -1,5 +1,5 @@
 {
-  "version": "v6.1.0-wardrobe-3quarter",
+  "version": "v6.1.1-wardrobe-3quarter",
   "coordinateSystem": {
     "canvasSize": 512,
     "footBaselineY": 481,
@@ -81,24 +81,54 @@
         ]
       },
       "zoro": {
-        "headTop": [260, 197],
-        "headBand": [262, 211]
+        "headTop": [
+          260,
+          197
+        ],
+        "headBand": [
+          262,
+          211
+        ]
       },
       "mihawk": {
-        "headTop": [248, 195],
-        "headBand": [250, 209]
+        "headTop": [
+          248,
+          195
+        ],
+        "headBand": [
+          250,
+          209
+        ]
       },
       "chopper": {
-        "headTop": [249, 195],
-        "headBand": [251, 209]
+        "headTop": [
+          249,
+          195
+        ],
+        "headBand": [
+          251,
+          209
+        ]
       },
       "sasuke": {
-        "headTop": [262, 196],
-        "headBand": [264, 210]
+        "headTop": [
+          262,
+          196
+        ],
+        "headBand": [
+          264,
+          210
+        ]
       },
       "itachi": {
-        "headTop": [251, 197],
-        "headBand": [253, 211]
+        "headTop": [
+          251,
+          197
+        ],
+        "headBand": [
+          253,
+          211
+        ]
       }
     },
     "placementRule": "將圖示 pivot（256 icon 座標）對齊到「該角色 alignTo 參考點 + (dx, dy)」；再以 pivot 為中心先做 skewX（x2 = x + skewX*y），再順時針旋轉 rotateDeg；scale 相對 256px 圖示。",
@@ -119,7 +149,7 @@
       "baseAnchor": {
         "alignTo": "headBand",
         "dx": 4,
-        "dy": 4,
+        "dy": -1,
         "scale": 0.42,
         "rotateDeg": 0,
         "skewX": 0
@@ -127,7 +157,7 @@
       "iconCenterEquivalent": {
         "alignTo": "headBand",
         "dx": -5.24,
-        "dy": -1.04,
+        "dy": -6.04,
         "scale": 0.42,
         "rotateDeg": 0,
         "skewX": 0
@@ -138,7 +168,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -150,7 +180,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -162,7 +192,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -174,7 +204,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -186,7 +216,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -196,12 +226,12 @@
         },
         "pirate": {
           "override": {
-            "dy": 12
+            "dy": 7
           },
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": 7,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -210,12 +240,12 @@
         },
         "leaf": {
           "override": {
-            "dy": 4
+            "dy": -1
           },
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 4,
+            "dy": -1,
             "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
@@ -225,7 +255,8 @@
         }
       },
       "hideOnHeroes": [
-        "leaf"
+        "leaf",
+        "itachi"
       ]
     },
     "hd-07": {
@@ -241,17 +272,17 @@
       "baseAnchor": {
         "alignTo": "headBand",
         "dx": 4,
-        "dy": 60,
-        "scale": 0.3,
-        "rotateDeg": 26,
+        "dy": 98,
+        "scale": 0.24,
+        "rotateDeg": 18,
         "skewX": 0
       },
       "iconCenterEquivalent": {
         "alignTo": "headBand",
-        "dx": -4.3,
-        "dy": 61.96,
-        "scale": 0.3,
-        "rotateDeg": 26,
+        "dx": -2.36,
+        "dy": 98,
+        "scale": 0.24,
+        "rotateDeg": 18,
         "skewX": 0
       },
       "perHero": {
@@ -260,9 +291,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         },
@@ -271,9 +302,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         },
@@ -282,9 +313,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         },
@@ -293,9 +324,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         },
@@ -304,9 +335,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           },
           "codeId": "green"
@@ -316,9 +347,9 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         },
@@ -327,9 +358,74 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 60,
-            "scale": 0.3,
-            "rotateDeg": 26,
+            "dy": 98,
+            "scale": 0.24,
+            "rotateDeg": 18,
+            "skewX": 0
+          }
+        },
+        "zoro": {
+          "override": {
+            "dy": 78
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 78,
+            "scale": 0.24,
+            "rotateDeg": 18,
+            "skewX": 0
+          }
+        },
+        "mihawk": {
+          "override": {
+            "dy": 78
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 78,
+            "scale": 0.24,
+            "rotateDeg": 18,
+            "skewX": 0
+          }
+        },
+        "chopper": {
+          "override": {
+            "dy": 78
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 78,
+            "scale": 0.24,
+            "rotateDeg": 18,
+            "skewX": 0
+          }
+        },
+        "sasuke": {
+          "override": {
+            "dy": 78
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 78,
+            "scale": 0.24,
+            "rotateDeg": 18,
+            "skewX": 0
+          }
+        },
+        "itachi": {
+          "override": {
+            "dy": 78
+          },
+          "effective": {
+            "alignTo": "headBand",
+            "dx": 4,
+            "dy": 78,
+            "scale": 0.24,
+            "rotateDeg": 18,
             "skewX": 0
           }
         }
@@ -338,26 +434,26 @@
     "hd-08": {
       "id": "hd-08-pirate-bandana",
       "file": "hd-08.png",
-      "name": "海賊眼罩頭巾",
+      "name": "海賊船長三角帽",
       "layer": "above_hero",
       "zIndex": 41,
       "pivot": [
         128,
-        110
+        128
       ],
       "baseAnchor": {
         "alignTo": "headTop",
         "dx": 4,
-        "dy": 20,
-        "scale": 0.46,
+        "dy": 6,
+        "scale": 0.42,
         "rotateDeg": 0,
         "skewX": 0
       },
       "iconCenterEquivalent": {
         "alignTo": "headTop",
-        "dx": 4.0,
-        "dy": 28.28,
-        "scale": 0.46,
+        "dx": 4,
+        "dy": 6,
+        "scale": 0.42,
         "rotateDeg": 0,
         "skewX": 0
       },
@@ -367,81 +463,90 @@
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
-          }
+          },
+          "note": "三角帽戴在頭頂／髮頂，帽簷在眉毛上方，雙眼、眉毛、笑容完全露出"
         },
         "lightning": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
-          }
+          },
+          "note": "三角帽戴在頭頂／髮頂，帽簷在眉毛上方，雙眼、眉毛、笑容完全露出"
         },
         "ice": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
-          }
+          },
+          "note": "三角帽戴在頭頂／髮頂，帽簷在眉毛上方，雙眼、眉毛、笑容完全露出"
         },
         "earth": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
-          }
+          },
+          "note": "三角帽戴在頭頂／髮頂，帽簷在眉毛上方，雙眼、眉毛、笑容完全露出"
         },
         "energy": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
           },
-          "codeId": "green"
+          "codeId": "green",
+          "note": "三角帽戴在頭頂／髮頂，帽簷在眉毛上方，雙眼、眉毛、笑容完全露出"
         },
         "pirate": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
           },
-          "note": "頭巾戴在草帽上方，眼罩落在臉前；可接受"
+          "note": "三角帽疊在魯夫草帽的帽頂上方，俏皮的雙帽效果；臉部完全露出。若不想疊帽，可選擇隱藏草帽或本帽"
         },
         "leaf": {
           "override": {},
           "effective": {
             "alignTo": "headTop",
             "dx": 4,
-            "dy": 20,
-            "scale": 0.46,
+            "dy": 6,
+            "scale": 0.42,
             "rotateDeg": 0,
             "skewX": 0
-          }
+          },
+          "note": "三角帽戴在鳴人頭髮頂端、木葉護額上方，護額與雙眼完全露出"
         }
-      }
+      },
+      "description": "3D 亮面樂高黑色海賊船長三角帽：上翹帽簷鑲金邊，左後方紅色羽毛飾，正面帽簷有金色小星星徽章。",
+      "wardrobeJsonNote": "wardrobe.json 的 hd-08 顯示名稱為「海賊船長三角帽」。",
+      "replaces": "先前的海賊頭飾已改為三角帽"
     },
     "hd-10": {
       "id": "hd-10-dragon-helm",
@@ -456,7 +561,7 @@
       "baseAnchor": {
         "alignTo": "headBand",
         "dx": 4,
-        "dy": 12,
+        "dy": -16,
         "scale": 0.56,
         "rotateDeg": 0,
         "skewX": 0
@@ -464,7 +569,7 @@
       "iconCenterEquivalent": {
         "alignTo": "headBand",
         "dx": 4.0,
-        "dy": -0.32,
+        "dy": -16,
         "scale": 0.56,
         "rotateDeg": 0,
         "skewX": 0
@@ -475,7 +580,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -486,7 +591,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -497,7 +602,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -508,7 +613,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -519,7 +624,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -531,7 +636,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0
@@ -542,7 +647,7 @@
           "effective": {
             "alignTo": "headBand",
             "dx": 4,
-            "dy": 12,
+            "dy": -16,
             "scale": 0.56,
             "rotateDeg": 0,
             "skewX": 0

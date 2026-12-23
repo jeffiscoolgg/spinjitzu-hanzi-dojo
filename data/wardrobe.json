@@ -672,11 +672,11 @@
     },
     {
       "id": "hd-08-pirate-bandana",
-      "name": "海賊眼罩頭巾",
+      "name": "海賊船長三角帽",
       "slot": "headgear",
       "rarity": "rare",
       "priceCoins": 160,
-      "kidDescription": "海賊的黑色頭巾加眼罩，像在海上尋寶。",
+      "kidDescription": "黑色金邊紅羽毛樂高海賊船長三角帽，帥氣又不遮眼！",
       "statEffect": {
         "type": "coinBonusPct",
         "value": 6
@@ -689,12 +689,12 @@
       "overlayAnchor": {
         "x": 262,
         "y": 215,
-        "scale": 0.5,
+        "scale": 0.42,
         "zIndex": 40,
         "layer": "above_hero",
-        "alignTo": "headTopCenter",
-        "dx": 0,
-        "dy": 22
+        "alignTo": "headTop",
+        "dx": 4,
+        "dy": 6
       },
       "source": "generated v6 3x3 grid"
     },
