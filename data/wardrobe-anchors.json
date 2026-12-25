@@ -1,7 +1,9 @@
 {
-  "version": "v6.1.1-wardrobe-3quarter",
+  "version": "v6.1.2-wardrobe-3quarter",
   "coordinateSystem": {
     "canvasSize": 512,
+    "sourceFrameSize": 256,
+    "layoutNote": "Sprite sheets are stored at 256px frames. Anchors stay in the 512px layout box the renderer maps onto the drawn hero, so hat and weapon placement is unchanged.",
     "footBaselineY": 481,
     "origin": "top-left",
     "facing": "3/4-right",
