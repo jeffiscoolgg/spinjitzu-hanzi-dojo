@@ -1,12 +1,12 @@
 {
-  "version": "v5-20frames",
+  "version": "v6.1.2-20frames-half",
   "frameSize": [
-    512,
-    512
+    256,
+    256
   ],
   "framesPerAction": 5,
   "framesPerCharacter": 20,
-  "groundOffsetPx": 31,
+  "groundOffsetPx": 16,
   "recommendedPacing": {
     "idleFps": 6,
     "dodgeFps": 8,
@@ -20,16 +20,16 @@
   "layout": {
     "actionSheet": {
       "size": [
-        2560,
-        512
+        1280,
+        256
       ],
       "columns": 5,
       "order": "frame 0..4 left to right"
     },
     "gridSheet": {
       "size": [
-        2560,
-        2048
+        1280,
+        1024
       ],
       "columns": 5,
       "rows": 4,
@@ -40,7 +40,8 @@
     "Each frame bottom-aligned: lowest opaque pixel row is y=480, i.e. 31px above the bottom edge (same convention as the v4 frames).",
     "Scale is consistent within each character: every action strip is normalized to the body height of that character idle strip.",
     "Horizontal placement anchors each frame on the centre of its lower body (bottom 40%), so extended weapons do not shift the body.",
-    "Strips were generated at 16:9 (the widest ratio the image generator supports; 21:9 is unavailable)."
+    "Strips were generated at 16:9 (the widest ratio the image generator supports; 21:9 is unavailable).",
+    "v6.1.2 stores 20-frame grids at 1280x1024 (256px frames). Layout anchors remain in the 512px draw box."
   ],
   "characters": [
     {
@@ -53,7 +54,7 @@
         "attack",
         "ult"
       ],
-      "gridSheet": "sheet-hero-fire-20.png",
+      "gridSheet": "../unarmed/sheet-hero-kai-unarmed-20.png",
       "actionSheets": {
         "idle": "sheet-hero-fire-idle.png",
         "dodge": "sheet-hero-fire-dodge.png",
@@ -89,7 +90,8 @@
           "individual/hero-fire-ult-3.png",
           "individual/hero-fire-ult-4.png"
         ]
-      }
+      },
+      "armedSheetRemoved": true
     },
     {
       "id": "hero-lightning",
@@ -101,7 +103,7 @@
         "attack",
         "ult"
       ],
-      "gridSheet": "sheet-hero-lightning-20.png",
+      "gridSheet": "../unarmed/sheet-hero-jay-unarmed-20.png",
       "actionSheets": {
         "idle": "sheet-hero-lightning-idle.png",
         "dodge": "sheet-hero-lightning-dodge.png",
@@ -137,7 +139,8 @@
           "individual/hero-lightning-ult-3.png",
           "individual/hero-lightning-ult-4.png"
         ]
-      }
+      },
+      "armedSheetRemoved": true
     },
     {
       "id": "hero-ice",
@@ -149,7 +152,7 @@
         "attack",
         "ult"
       ],
-      "gridSheet": "sheet-hero-ice-20.png",
+      "gridSheet": "../unarmed/sheet-hero-zane-unarmed-20.png",
       "actionSheets": {
         "idle": "sheet-hero-ice-idle.png",
         "dodge": "sheet-hero-ice-dodge.png",
@@ -185,7 +188,8 @@
           "individual/hero-ice-ult-3.png",
           "individual/hero-ice-ult-4.png"
         ]
-      }
+      },
+      "armedSheetRemoved": true
     },
     {
       "id": "hero-earth",
@@ -197,7 +201,7 @@
         "attack",
         "ult"
       ],
-      "gridSheet": "sheet-hero-earth-20.png",
+      "gridSheet": "../unarmed/sheet-hero-cole-unarmed-20.png",
       "actionSheets": {
         "idle": "sheet-hero-earth-idle.png",
         "dodge": "sheet-hero-earth-dodge.png",
@@ -233,7 +237,8 @@
           "individual/hero-earth-ult-3.png",
           "individual/hero-earth-ult-4.png"
         ]
-      }
+      },
+      "armedSheetRemoved": true
     },
     {
       "id": "hero-energy",
@@ -245,7 +250,7 @@
         "attack",
         "ult"
       ],
-      "gridSheet": "sheet-hero-energy-20.png",
+      "gridSheet": "../unarmed/sheet-hero-lloyd-unarmed-20.png",
       "actionSheets": {
         "idle": "sheet-hero-energy-idle.png",
         "dodge": "sheet-hero-energy-dodge.png",
@@ -281,7 +286,8 @@
           "individual/hero-energy-ult-3.png",
           "individual/hero-energy-ult-4.png"
         ]
-      }
+      },
+      "armedSheetRemoved": true
     },
     {
       "id": "enemy-shadow",
