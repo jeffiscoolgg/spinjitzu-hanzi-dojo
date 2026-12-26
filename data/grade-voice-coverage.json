@@ -1,0 +1,20 @@
+{
+  "grade2.json": {
+    "characters": 428,
+    "stages": 75,
+    "charsWithVoice": 12,
+    "charsWithoutVoice": 416,
+    "words": 260,
+    "wordsWithVoice": 3,
+    "wordsWithoutVoice": 257
+  },
+  "grade3.json": {
+    "characters": 328,
+    "stages": 52,
+    "charsWithVoice": 4,
+    "charsWithoutVoice": 324,
+    "words": 228,
+    "wordsWithVoice": 1,
+    "wordsWithoutVoice": 227
+  }
+}
