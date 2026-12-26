@@ -1,0 +1,7791 @@
+{
+  "version": "grade3-v613",
+  "grade": 3,
+  "title": "三年級・木葉世界",
+  "arena": "bg-world-leaf-village-arena.jpg",
+  "semesters": [
+    "3上",
+    "3下"
+  ],
+  "zhuyinRules": {
+    "neutralTone": "輕聲點 ˙ 寫在注音符號前面，直排在字右側時顯示在最上方。",
+    "source": "康軒生字注音；詞語注音取自同年級詞表。"
+  },
+  "counts": {
+    "characters": 328,
+    "stages": 52,
+    "charsWithVoice": 4,
+    "charsWithoutVoice": 324,
+    "words": 228,
+    "wordsWithVoice": 1,
+    "wordsWithoutVoice": 227
+  },
+  "characters": [
+    {
+      "char": "字",
+      "zy": "ㄗˋ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "字",
+      "wordZy": "ㄗˋ",
+      "speakRepeat": "字",
+      "distractors": [
+        "萬",
+        "拆",
+        "負"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "舟",
+      "zy": "ㄓㄡ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "舟",
+      "wordZy": "ㄓㄡ",
+      "speakRepeat": "舟",
+      "distractors": [
+        "耀",
+        "訪",
+        "鋪"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "灑",
+      "zy": "ㄙㄚˇ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "灑",
+      "wordZy": "ㄙㄚˇ",
+      "speakRepeat": "灑",
+      "distractors": [
+        "資",
+        "結",
+        "料"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "載",
+      "zy": "ㄗㄞˋ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "載",
+      "wordZy": "ㄗㄞˋ",
+      "speakRepeat": "載",
+      "distractors": [
+        "求",
+        "整",
+        "踢"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "航",
+      "zy": "ㄏㄤˊ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "航行",
+      "wordZy": "ㄏㄤˊ ㄒㄧㄥˊ",
+      "speakRepeat": "航",
+      "distractors": [
+        "必",
+        "匠",
+        "練"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "忌",
+      "zy": "ㄐㄧˋ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "忌妒",
+      "wordZy": "ㄐㄧˋ ㄉㄨˋ",
+      "speakRepeat": "忌",
+      "distractors": [
+        "夠",
+        "盼",
+        "松"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "妒",
+      "zy": "ㄉㄨˋ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "忌妒",
+      "wordZy": "ㄐㄧˋ ㄉㄨˋ",
+      "speakRepeat": "妒",
+      "distractors": [
+        "縫",
+        "周",
+        "市"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "失",
+      "zy": "ㄕ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "消失",
+      "wordZy": "ㄒㄧㄠ ㄕ",
+      "speakRepeat": "失",
+      "distractors": [
+        "毒",
+        "壓",
+        "酸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "讓",
+      "zy": "ㄖㄤˋ",
+      "lessonId": "G3-3上-L1",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "semester": "3上",
+      "word": "讓",
+      "wordZy": "ㄖㄤˋ",
+      "speakRepeat": "讓",
+      "distractors": [
+        "拆",
+        "唉",
+        "漁"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "窗",
+      "zy": "ㄔㄨㄤ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "窗戶",
+      "wordZy": "ㄔㄨㄤ ㄏㄨˋ",
+      "speakRepeat": "窗",
+      "distractors": [
+        "察",
+        "倫",
+        "盛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "戶",
+      "zy": "ㄏㄨˋ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "窗戶",
+      "wordZy": "ㄔㄨㄤ ㄏㄨˋ",
+      "speakRepeat": "戶",
+      "distractors": [
+        "民",
+        "澡",
+        "感"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "名",
+      "zy": "ㄇㄧㄥˊ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "點名",
+      "wordZy": "ㄉㄧㄢˇ ㄇㄧㄥˊ",
+      "speakRepeat": "名",
+      "distractors": [
+        "球",
+        "雅",
+        "結"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "板",
+      "zy": "ㄅㄢˇ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "黑板",
+      "wordZy": "ㄏㄟ ㄅㄢˇ",
+      "speakRepeat": "板",
+      "distractors": [
+        "產",
+        "羨",
+        "願"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "答",
+      "zy": "ㄉㄚˊ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "答案",
+      "wordZy": "ㄉㄚˊ ㄢˋ",
+      "speakRepeat": "答",
+      "distractors": [
+        "液",
+        "平",
+        "陷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "案",
+      "zy": "ㄢˋ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "答案",
+      "wordZy": "ㄉㄚˊ ㄢˋ",
+      "speakRepeat": "案",
+      "distractors": [
+        "持",
+        "夕",
+        "懷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "專",
+      "zy": "ㄓㄨㄢ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "專心",
+      "wordZy": "ㄓㄨㄢ ㄒㄧㄣ",
+      "speakRepeat": "專",
+      "distractors": [
+        "餐",
+        "紗",
+        "鮮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "穫",
+      "zy": "ㄏㄨㄛˋ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "收穫",
+      "wordZy": "ㄕㄡ ㄏㄨㄛˋ",
+      "speakRepeat": "穫",
+      "distractors": [
+        "蒼",
+        "岬",
+        "淚"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "賽",
+      "zy": "ㄙㄞˋ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "比賽",
+      "wordZy": "ㄅㄧˇ ㄙㄞˋ",
+      "speakRepeat": "賽",
+      "distractors": [
+        "建",
+        "夏",
+        "跌"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "已",
+      "zy": "ㄧˇ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "已經",
+      "wordZy": "ㄧˇ ㄐㄧㄥ",
+      "speakRepeat": "已",
+      "distractors": [
+        "拾",
+        "平",
+        "妒"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "傘",
+      "zy": "ㄙㄢˇ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "雨傘",
+      "wordZy": "ㄩˇ ㄙㄢˇ",
+      "speakRepeat": "傘",
+      "distractors": [
+        "唉",
+        "包",
+        "澡"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "似",
+      "zy": "ㄕˋ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "飛也似的",
+      "wordZy": "ㄈㄟ ㄧㄝˇ ㄕˋ ˙ㄉㄜ",
+      "speakRepeat": "似",
+      "distractors": [
+        "史",
+        "謠",
+        "舒"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "追",
+      "zy": "ㄓㄨㄟ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "追",
+      "wordZy": "ㄓㄨㄟ",
+      "speakRepeat": "追",
+      "distractors": [
+        "陸",
+        "名",
+        "羽"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "喊",
+      "zy": "ㄏㄢˇ",
+      "lessonId": "G3-3上-L2",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "semester": "3上",
+      "word": "喊叫",
+      "wordZy": "ㄏㄢˇ ㄐㄧㄠˋ",
+      "speakRepeat": "喊",
+      "distractors": [
+        "踩",
+        "陡",
+        "資"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "由",
+      "zy": "ㄧㄡˊ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "由於",
+      "wordZy": "ㄧㄡˊ ㄨ",
+      "speakRepeat": "由",
+      "distractors": [
+        "瞭",
+        "盛",
+        "電"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "暴",
+      "zy": "ㄅㄠˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "風暴",
+      "wordZy": "ㄈㄥ ㄅㄠˋ",
+      "speakRepeat": "暴",
+      "distractors": [
+        "幕",
+        "答",
+        "桐"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "迷",
+      "zy": "ㄇㄧˊ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "迷失",
+      "wordZy": "ㄇㄧˊ ㄕ",
+      "speakRepeat": "迷",
+      "distractors": [
+        "察",
+        "撲",
+        "酸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "岸",
+      "zy": "ㄢˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "上岸",
+      "wordZy": "ㄕㄤˋ ㄢˋ",
+      "speakRepeat": "岸",
+      "distractors": [
+        "恩",
+        "持",
+        "製"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "撞",
+      "zy": "ㄓㄨㄤˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "撞",
+      "wordZy": "ㄓㄨㄤˋ",
+      "speakRepeat": "撞",
+      "distractors": [
+        "肩",
+        "披",
+        "雅"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "扶",
+      "zy": "ㄈㄨˊ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "扶",
+      "wordZy": "ㄈㄨˊ",
+      "speakRepeat": "扶",
+      "distractors": [
+        "冰",
+        "糟",
+        "便"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "店",
+      "zy": "ㄉㄧㄢˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "店",
+      "wordZy": "ㄉㄧㄢˋ",
+      "speakRepeat": "店",
+      "distractors": [
+        "斧",
+        "態",
+        "野"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "闆",
+      "zy": "ㄅㄢˇ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "老闆",
+      "wordZy": "ㄌㄠˇ ㄅㄢˇ",
+      "speakRepeat": "闆",
+      "distractors": [
+        "尺",
+        "毛",
+        "盪"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "機",
+      "zy": "ㄐㄧ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "飛機",
+      "wordZy": "ㄈㄟ ㄐㄧ",
+      "speakRepeat": "機",
+      "distractors": [
+        "布",
+        "暴",
+        "豆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "料",
+      "zy": "ㄌㄧㄠˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "史料",
+      "wordZy": "ㄕˇ ㄌㄧㄠˋ",
+      "speakRepeat": "料",
+      "distractors": [
+        "怕",
+        "伐",
+        "鑽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "實",
+      "zy": "ㄕˊ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "實在",
+      "wordZy": "ㄕˊ ㄗㄞˋ",
+      "speakRepeat": "實",
+      "distractors": [
+        "慶",
+        "取",
+        "頂"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "繞",
+      "zy": "ㄖㄠˋ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "繞口令",
+      "wordZy": "ㄖㄠˋ ㄎㄡˇ ㄌㄧㄥˋ",
+      "speakRepeat": "繞",
+      "distractors": [
+        "態",
+        "禮",
+        "愈"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "留",
+      "zy": "ㄌㄧㄡˊ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "停留",
+      "wordZy": "ㄊㄧㄥˊ ㄌㄧㄡˊ",
+      "speakRepeat": "留",
+      "distractors": [
+        "禮",
+        "股",
+        "措"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "觀",
+      "zy": "ㄍㄨㄢ",
+      "lessonId": "G3-3上-L3",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "semester": "3上",
+      "word": "參觀",
+      "wordZy": "ㄘㄢ ㄍㄨㄢ",
+      "speakRepeat": "觀",
+      "distractors": [
+        "盛",
+        "紛",
+        "語"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "擺",
+      "zy": "ㄅㄞˇ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "擺動",
+      "wordZy": "ㄅㄞˇ ㄉㄨㄥˋ",
+      "speakRepeat": "擺",
+      "distractors": [
+        "盆",
+        "案",
+        "鑽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "露",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "露出",
+      "wordZy": "ㄌㄨˋ ㄔㄨ",
+      "speakRepeat": "露",
+      "distractors": [
+        "野",
+        "悟",
+        "夫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "懷",
+      "zy": "ㄏㄨㄞˊ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "不懷好意",
+      "wordZy": "ㄅㄨˋ ㄏㄨㄞˊ ㄏㄠˇ ㄧˋ",
+      "speakRepeat": "懷",
+      "distractors": [
+        "描",
+        "總",
+        "扶"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "準",
+      "zy": "ㄓㄨㄣˇ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "準",
+      "wordZy": "ㄓㄨㄣˇ",
+      "speakRepeat": "準",
+      "distractors": [
+        "追",
+        "設",
+        "史"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "射",
+      "zy": "ㄕㄜˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "射",
+      "wordZy": "ㄕㄜˋ",
+      "speakRepeat": "射",
+      "distractors": [
+        "晨",
+        "整",
+        "結"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "刺",
+      "zy": "ㄘˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "刺",
+      "wordZy": "ㄘˋ",
+      "speakRepeat": "刺",
+      "distractors": [
+        "尺",
+        "善",
+        "盼"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "痛",
+      "zy": "ㄊㄨㄥˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "痛",
+      "wordZy": "ㄊㄨㄥˋ",
+      "speakRepeat": "痛",
+      "distractors": [
+        "築",
+        "區",
+        "非"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "使",
+      "zy": "ㄕˇ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "使",
+      "wordZy": "ㄕˇ",
+      "speakRepeat": "使",
+      "distractors": [
+        "板",
+        "史",
+        "穫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "毒",
+      "zy": "ㄉㄨˊ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "毒",
+      "wordZy": "ㄉㄨˊ",
+      "speakRepeat": "毒",
+      "distractors": [
+        "智",
+        "酸",
+        "型"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "欺",
+      "zy": "ㄑㄧ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "欺負",
+      "wordZy": "ㄑㄧ ㄈㄨˋ",
+      "speakRepeat": "欺",
+      "distractors": [
+        "築",
+        "灑",
+        "髮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "負",
+      "zy": "ㄈㄨˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "欺負",
+      "wordZy": "ㄑㄧ ㄈㄨˋ",
+      "speakRepeat": "負",
+      "distractors": [
+        "吵",
+        "染",
+        "撲"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "感",
+      "zy": "ㄍㄢˇ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "感動",
+      "wordZy": "ㄍㄢˇ ㄉㄨㄥˋ",
+      "speakRepeat": "感",
+      "distractors": [
+        "附",
+        "寬",
+        "味"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "遇",
+      "zy": "ㄩˋ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "遇到",
+      "wordZy": "ㄩˋ ㄉㄠˋ",
+      "speakRepeat": "遇",
+      "distractors": [
+        "液",
+        "撞",
+        "夕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "危",
+      "zy": "ㄨㄟ",
+      "lessonId": "G3-3上-L4",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "semester": "3上",
+      "word": "危險",
+      "wordZy": "ㄨㄟ ㄒㄧㄢˇ",
+      "speakRepeat": "危",
+      "distractors": [
+        "禮",
+        "程",
+        "夠"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "球",
+      "zy": "ㄑㄧㄡˊ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "地球",
+      "wordZy": "ㄉㄧˋ ㄑㄧㄡˊ",
+      "speakRepeat": "球",
+      "distractors": [
+        "幕",
+        "鴉",
+        "繞"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "練",
+      "zy": "ㄌㄧㄢˋ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "練習",
+      "wordZy": "ㄌㄧㄢˋ ㄒㄧˊ",
+      "speakRepeat": "練",
+      "distractors": [
+        "頂",
+        "盆",
+        "夫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "習",
+      "zy": "ㄒㄧˊ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "練習",
+      "wordZy": "ㄌㄧㄢˋ ㄒㄧˊ",
+      "speakRepeat": "習",
+      "distractors": [
+        "咬",
+        "岸",
+        "速"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "努",
+      "zy": "ㄋㄨˇ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "努力",
+      "wordZy": "ㄋㄨˇ ㄌㄧˋ",
+      "speakRepeat": "努",
+      "distractors": [
+        "助",
+        "禮",
+        "糕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "總",
+      "zy": "ㄗㄨㄥˇ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "總",
+      "wordZy": "ㄗㄨㄥˇ",
+      "speakRepeat": "總",
+      "distractors": [
+        "兵",
+        "婆",
+        "股"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "段",
+      "zy": "ㄉㄨㄢˋ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "段",
+      "wordZy": "ㄉㄨㄢˋ",
+      "speakRepeat": "段",
+      "distractors": [
+        "建",
+        "順",
+        "列"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "利",
+      "zy": "ㄌㄧˋ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "利用",
+      "wordZy": "ㄌㄧˋ ㄩㄥˋ",
+      "speakRepeat": "利",
+      "distractors": [
+        "徐",
+        "別",
+        "附"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "壓",
+      "zy": "ㄧㄚ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "壓住",
+      "wordZy": "ㄧㄚ ㄓㄨˋ",
+      "speakRepeat": "壓",
+      "distractors": [
+        "連",
+        "態",
+        "窗"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "秒",
+      "zy": "ㄇㄧㄠˇ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "秒針",
+      "wordZy": "ㄇㄧㄠˇ ㄓㄣ",
+      "speakRepeat": "秒",
+      "distractors": [
+        "憶",
+        "冰",
+        "包"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "整",
+      "zy": "ㄓㄥˇ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "整排",
+      "wordZy": "ㄓㄥˇ ㄆㄞˊ",
+      "speakRepeat": "整",
+      "distractors": [
+        "闆",
+        "料",
+        "兄"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "該",
+      "zy": "ㄍㄞ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "該",
+      "wordZy": "ㄍㄞ",
+      "speakRepeat": "該",
+      "distractors": [
+        "縫",
+        "別",
+        "紗"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "必",
+      "zy": "ㄅㄧˋ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "必定",
+      "wordZy": "ㄅㄧˋ ㄉㄧㄥˋ",
+      "speakRepeat": "必",
+      "distractors": [
+        "設",
+        "覺",
+        "拖"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "通",
+      "zy": "ㄊㄨㄥ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "通通",
+      "wordZy": "ㄊㄨㄥ ㄊㄨㄥ",
+      "speakRepeat": "通",
+      "distractors": [
+        "悟",
+        "漁",
+        "喊"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "場",
+      "zy": "ㄔㄤˇ",
+      "lessonId": "G3-3上-L5",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "semester": "3上",
+      "word": "操場",
+      "wordZy": "ㄘㄠ ㄔㄤˇ",
+      "speakRepeat": "場",
+      "distractors": [
+        "航",
+        "扶",
+        "溼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "非",
+      "zy": "ㄈㄟ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "非常",
+      "wordZy": "ㄈㄟ ㄔㄤˊ",
+      "speakRepeat": "非",
+      "distractors": [
+        "兵",
+        "兄",
+        "射"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "關",
+      "zy": "ㄍㄨㄢ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "關門",
+      "wordZy": "ㄍㄨㄢ ㄇㄣˊ",
+      "speakRepeat": "關",
+      "distractors": [
+        "祖",
+        "欺",
+        "免"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "澡",
+      "zy": "ㄗㄠˇ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "洗澡",
+      "wordZy": "ㄒㄧˇ ㄗㄠˇ",
+      "speakRepeat": "澡",
+      "distractors": [
+        "使",
+        "周",
+        "布"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "怕",
+      "zy": "ㄆㄚˋ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "哪怕",
+      "wordZy": "ㄋㄚˇ ㄆㄚˋ",
+      "speakRepeat": "怕",
+      "distractors": [
+        "穫",
+        "議",
+        "附"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "奮",
+      "zy": "ㄈㄣˋ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "奮力",
+      "wordZy": "ㄈㄣˋ ㄌㄧˋ",
+      "speakRepeat": "奮",
+      "distractors": [
+        "盼",
+        "律",
+        "愈"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "應",
+      "zy": "ㄧㄥ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "回應",
+      "wordZy": "ㄏㄨㄟˊ ㄧㄥ",
+      "speakRepeat": "應",
+      "distractors": [
+        "附",
+        "議",
+        "曲"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "平",
+      "zy": "ㄆㄧㄥˊ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "平時",
+      "wordZy": "ㄆㄧㄥˊ ㄕˊ",
+      "speakRepeat": "平",
+      "distractors": [
+        "漁",
+        "威",
+        "族"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "毛",
+      "zy": "ㄇㄠˊ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "羽毛",
+      "wordZy": "ㄩˇ ㄇㄠˊ",
+      "speakRepeat": "毛",
+      "distractors": [
+        "梢",
+        "逃",
+        "專"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "肚",
+      "zy": "ㄉㄨˋ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "肚子",
+      "wordZy": "ㄉㄨˋ ㄗˇ",
+      "speakRepeat": "肚",
+      "distractors": [
+        "古",
+        "鴉",
+        "悟"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "蓋",
+      "zy": "ㄍㄞˋ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "覆蓋",
+      "wordZy": "ㄈㄨˋ ㄍㄞˋ",
+      "speakRepeat": "蓋",
+      "distractors": [
+        "危",
+        "肺",
+        "平"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "柔",
+      "zy": "ㄖㄡˊ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "柔",
+      "wordZy": "ㄖㄡˊ",
+      "speakRepeat": "柔",
+      "distractors": [
+        "傘",
+        "賽",
+        "案"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "揉",
+      "zy": "ㄖㄡˊ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "揉",
+      "wordZy": "ㄖㄡˊ",
+      "speakRepeat": "揉",
+      "distractors": [
+        "繞",
+        "謠",
+        "解"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "副",
+      "zy": "ㄈㄨˋ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "一副",
+      "wordZy": "ㄧˊ ㄈㄨˋ",
+      "speakRepeat": "副",
+      "distractors": [
+        "負",
+        "結",
+        "鏡"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "膠",
+      "zy": "ㄐㄧㄠ",
+      "lessonId": "G3-3上-L6",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "semester": "3上",
+      "word": "膠水",
+      "wordZy": "ㄐㄧㄠ ㄕㄨㄟˇ",
+      "speakRepeat": "膠",
+      "distractors": [
+        "填",
+        "逃",
+        "塊"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "統",
+      "zy": "ㄊㄨㄥˇ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "傳統",
+      "wordZy": "ㄔㄨㄢˊ ㄊㄨㄥˇ",
+      "speakRepeat": "統",
+      "distractors": [
+        "決",
+        "助",
+        "追"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "商",
+      "zy": "ㄕㄤ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "商行",
+      "wordZy": "ㄕㄤ ㄏㄤˊ",
+      "speakRepeat": "商",
+      "distractors": [
+        "吵",
+        "釣",
+        "秒"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "古",
+      "zy": "ㄍㄨˇ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "古老",
+      "wordZy": "ㄍㄨˇ ㄌㄠˇ",
+      "speakRepeat": "古",
+      "distractors": [
+        "布",
+        "鮮",
+        "練"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "阿",
+      "zy": "ㄚ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "阿婆",
+      "wordZy": "ㄚ ㄆㄛˊ",
+      "speakRepeat": "阿",
+      "distractors": [
+        "柔",
+        "闆",
+        "勇"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "婆",
+      "zy": "ㄆㄛˊ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "阿婆",
+      "wordZy": "ㄚ ㄆㄛˊ",
+      "speakRepeat": "婆",
+      "distractors": [
+        "松",
+        "仙",
+        "周"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鐵",
+      "zy": "ㄊㄧㄝˇ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "鐵",
+      "wordZy": "ㄊㄧㄝˇ",
+      "speakRepeat": "鐵",
+      "distractors": [
+        "產",
+        "態",
+        "惱"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "硬",
+      "zy": "ㄧㄥˋ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "硬",
+      "wordZy": "ㄧㄥˋ",
+      "speakRepeat": "硬",
+      "distractors": [
+        "塊",
+        "爬",
+        "腰"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "愈",
+      "zy": "ㄩˋ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "愈",
+      "wordZy": "ㄩˋ",
+      "speakRepeat": "愈",
+      "distractors": [
+        "程",
+        "露",
+        "救"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "蒼",
+      "zy": "ㄘㄤ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "蒼老",
+      "wordZy": "ㄘㄤ ㄌㄠˇ",
+      "speakRepeat": "蒼",
+      "distractors": [
+        "願",
+        "區",
+        "求"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "坡",
+      "zy": "ㄆㄛ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "山坡",
+      "wordZy": "ㄕㄢ ㄆㄛ",
+      "speakRepeat": "坡",
+      "distractors": [
+        "填",
+        "肚",
+        "訪"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "憶",
+      "zy": "ㄧˋ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "回憶",
+      "wordZy": "ㄏㄨㄟˊ ㄧˋ",
+      "speakRepeat": "憶",
+      "distractors": [
+        "塊",
+        "傘",
+        "頂"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "夕",
+      "zy": "ㄒㄧ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "夕陽",
+      "wordZy": "ㄒㄧ ㄧㄤˊ",
+      "speakRepeat": "夕",
+      "distractors": [
+        "痛",
+        "毒",
+        "技"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "盪",
+      "zy": "ㄉㄤˋ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "搖盪",
+      "wordZy": "ㄧㄠˊ ㄉㄤˋ",
+      "speakRepeat": "盪",
+      "distractors": [
+        "已",
+        "坡",
+        "載"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "網",
+      "zy": "ㄨㄤˇ",
+      "lessonId": "G3-3上-L7",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "semester": "3上",
+      "word": "網",
+      "wordZy": "ㄨㄤˇ",
+      "speakRepeat": "網",
+      "distractors": [
+        "羽",
+        "泥",
+        "蒼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "育",
+      "zy": "ㄩˋ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "教育",
+      "wordZy": "ㄐㄧㄠˋ ㄩˋ",
+      "speakRepeat": "育",
+      "distractors": [
+        "射",
+        "術",
+        "案"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "博",
+      "zy": "ㄅㄛˊ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "博物館",
+      "wordZy": "ㄅㄛˊ ㄨˋ ㄍㄨㄢˇ",
+      "speakRepeat": "博",
+      "distractors": [
+        "糟",
+        "謠",
+        "載"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "史",
+      "zy": "ㄕˇ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "史料",
+      "wordZy": "ㄕˇ ㄌㄧㄠˋ",
+      "speakRepeat": "史",
+      "distractors": [
+        "黏",
+        "梢",
+        "兄"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "型",
+      "zy": "ㄒㄧㄥˊ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "模型",
+      "wordZy": "ㄇㄛˊ ㄒㄧㄥˊ",
+      "speakRepeat": "型",
+      "distractors": [
+        "糾",
+        "咬",
+        "順"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "功",
+      "zy": "ㄍㄨㄥ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "鄭成功",
+      "wordZy": "ㄓㄥˋ ㄔㄥˊ ㄍㄨㄥ",
+      "speakRepeat": "功",
+      "distractors": [
+        "板",
+        "遇",
+        "松"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "敗",
+      "zy": "ㄅㄞˋ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "打敗",
+      "wordZy": "ㄉㄚˇ ㄅㄞˋ",
+      "speakRepeat": "敗",
+      "distractors": [
+        "周",
+        "初",
+        "兵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "守",
+      "zy": "ㄕㄡˇ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "守護",
+      "wordZy": "ㄕㄡˇ ㄏㄨˋ",
+      "speakRepeat": "守",
+      "distractors": [
+        "豆",
+        "欺",
+        "製"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "護",
+      "zy": "ㄏㄨˋ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "守護",
+      "wordZy": "ㄕㄡˇ ㄏㄨˋ",
+      "speakRepeat": "護",
+      "distractors": [
+        "毛",
+        "智",
+        "鑽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "勇",
+      "zy": "ㄩㄥˇ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "勇敢",
+      "wordZy": "ㄩㄥˇ ㄍㄢˇ",
+      "speakRepeat": "勇",
+      "distractors": [
+        "改",
+        "怕",
+        "填"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "兵",
+      "zy": "ㄅㄧㄥ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "士兵",
+      "wordZy": "ㄕˋ ㄅㄧㄥ",
+      "speakRepeat": "兵",
+      "distractors": [
+        "壯",
+        "麻",
+        "優"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "附",
+      "zy": "ㄈㄨˋ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "附近",
+      "wordZy": "ㄈㄨˋ ㄐㄧㄣˋ",
+      "speakRepeat": "附",
+      "distractors": [
+        "胃",
+        "求",
+        "優"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "瞭",
+      "zy": "ㄌㄧㄠˋ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "瞭望臺",
+      "wordZy": "ㄌㄧㄠˋ ㄨㄤˋ ㄊㄞˊ",
+      "speakRepeat": "瞭",
+      "distractors": [
+        "市",
+        "訪",
+        "懷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "頂",
+      "zy": "ㄉㄧㄥˇ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "屋頂",
+      "wordZy": "ㄨ ㄉㄧㄥˇ",
+      "speakRepeat": "頂",
+      "distractors": [
+        "造",
+        "漁",
+        "伯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "標",
+      "zy": "ㄅㄧㄠ",
+      "lessonId": "G3-3上-L8",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "semester": "3上",
+      "word": "地標",
+      "wordZy": "ㄉㄧˋ ㄅㄧㄠ",
+      "speakRepeat": "標",
+      "distractors": [
+        "離",
+        "非",
+        "蒼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "蓮",
+      "zy": "ㄌㄧㄢˊ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "蓮",
+      "wordZy": "ㄌㄧㄢˊ",
+      "speakRepeat": "蓮",
+      "distractors": [
+        "習",
+        "岸",
+        "商"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "溼",
+      "zy": "ㄕ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "溼地",
+      "wordZy": "ㄕ ㄉㄧˋ",
+      "speakRepeat": "溼",
+      "distractors": [
+        "岸",
+        "紗",
+        "保"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "族",
+      "zy": "ㄗㄨˊ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "阿美族",
+      "wordZy": "ㄚ ㄇㄟˇ ㄗㄨˊ",
+      "speakRepeat": "族",
+      "distractors": [
+        "拆",
+        "坡",
+        "婦"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "別",
+      "zy": "ㄅㄧㄝˊ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "特別",
+      "wordZy": "ㄊㄜˋ ㄅㄧㄝˊ",
+      "speakRepeat": "別",
+      "distractors": [
+        "專",
+        "填",
+        "智"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "式",
+      "zy": "ㄕˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "方式",
+      "wordZy": "ㄈㄤ ㄕˋ",
+      "speakRepeat": "式",
+      "distractors": [
+        "棄",
+        "伐",
+        "羽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "造",
+      "zy": "ㄗㄠˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "打造",
+      "wordZy": "ㄉㄚˇ ㄗㄠˋ",
+      "speakRepeat": "造",
+      "distractors": [
+        "頂",
+        "涼",
+        "液"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "語",
+      "zy": "ㄩˇ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "語",
+      "wordZy": "ㄩˇ",
+      "speakRepeat": "語",
+      "distractors": [
+        "軟",
+        "拾",
+        "付"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "層",
+      "zy": "ㄘㄥˊ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "層",
+      "wordZy": "ㄘㄥˊ",
+      "speakRepeat": "層",
+      "distractors": [
+        "保",
+        "巢",
+        "毛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "植",
+      "zy": "ㄓˊ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "植物",
+      "wordZy": "ㄓˊ ㄨˋ",
+      "speakRepeat": "植",
+      "distractors": [
+        "救",
+        "愈",
+        "覺"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "或",
+      "zy": "ㄏㄨㄛˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "或",
+      "wordZy": "ㄏㄨㄛˋ",
+      "speakRepeat": "或",
+      "distractors": [
+        "值",
+        "伯",
+        "鹿"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "釣",
+      "zy": "ㄉㄧㄠˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "釣魚",
+      "wordZy": "ㄉㄧㄠˋ ㄩˊ",
+      "speakRepeat": "釣",
+      "distractors": [
+        "費",
+        "願",
+        "夫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "智",
+      "zy": "ㄓˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "智慧",
+      "wordZy": "ㄓˋ ㄏㄨㄟˋ",
+      "speakRepeat": "智",
+      "distractors": [
+        "聊",
+        "板",
+        "雕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "慧",
+      "zy": "ㄏㄨㄟˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "智慧",
+      "wordZy": "ㄓˋ ㄏㄨㄟˋ",
+      "speakRepeat": "慧",
+      "distractors": [
+        "糾",
+        "逃",
+        "離"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "態",
+      "zy": "ㄊㄞˋ",
+      "lessonId": "G3-3上-L9",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "semester": "3上",
+      "word": "生態",
+      "wordZy": "ㄕㄥ ㄊㄞˋ",
+      "speakRepeat": "態",
+      "distractors": [
+        "涼",
+        "覺",
+        "酸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "狐",
+      "zy": "ㄏㄨˊ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "狐狸",
+      "wordZy": "ㄏㄨˊ ˙ㄌㄧ",
+      "speakRepeat": "狐",
+      "distractors": [
+        "市",
+        "扶",
+        "慕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "里",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "萬里",
+      "wordZy": "ㄨㄢˋ ㄌㄧˇ",
+      "speakRepeat": "里",
+      "distractors": [
+        "目",
+        "奮",
+        "初"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "兄",
+      "zy": "ㄒㄩㄥ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "兄弟",
+      "wordZy": "ㄒㄩㄥ ㄉㄧˋ",
+      "speakRepeat": "兄",
+      "distractors": [
+        "破",
+        "暴",
+        "椅"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "密",
+      "zy": "ㄇㄧˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "密碼",
+      "wordZy": "ㄇㄧˋ ㄇㄚˇ",
+      "speakRepeat": "密",
+      "distractors": [
+        "縫",
+        "程",
+        "餐"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "呀",
+      "zy": "˙ㄧㄚ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "呀",
+      "wordZy": "˙ㄧㄚ",
+      "speakRepeat": "呀",
+      "distractors": [
+        "敗",
+        "泥",
+        "雅"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "踢",
+      "zy": "ㄊㄧ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "踢",
+      "wordZy": "ㄊㄧ",
+      "speakRepeat": "踢",
+      "distractors": [
+        "傘",
+        "喊",
+        "陷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "泥",
+      "zy": "ㄋㄧˊ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "泥",
+      "wordZy": "ㄋㄧˊ",
+      "speakRepeat": "泥",
+      "distractors": [
+        "枯",
+        "危",
+        "里"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "棄",
+      "zy": "ㄑㄧˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "放棄",
+      "wordZy": "ㄈㄤˋ ㄑㄧˋ",
+      "speakRepeat": "棄",
+      "distractors": [
+        "糕",
+        "餐",
+        "敗"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "酸",
+      "zy": "ㄙㄨㄢ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "酸",
+      "wordZy": "ㄙㄨㄢ",
+      "speakRepeat": "酸",
+      "distractors": [
+        "欺",
+        "影",
+        "別"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鴉",
+      "zy": "ㄧㄚ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "烏鴉",
+      "wordZy": "ㄨ ㄧㄚ",
+      "speakRepeat": "鴉",
+      "distractors": [
+        "標",
+        "掌",
+        "塑"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "肉",
+      "zy": "ㄖㄡˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "肉",
+      "wordZy": "ㄖㄡˋ",
+      "speakRepeat": "肉",
+      "distractors": [
+        "追",
+        "副",
+        "敵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "塊",
+      "zy": "ㄎㄨㄞˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "塊",
+      "wordZy": "ㄎㄨㄞˋ",
+      "speakRepeat": "塊",
+      "distractors": [
+        "痛",
+        "決",
+        "通"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "計",
+      "zy": "ㄐㄧˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "妙計",
+      "wordZy": "ㄇㄧㄠˋ ㄐㄧˋ",
+      "speakRepeat": "計",
+      "distractors": [
+        "露",
+        "訪",
+        "拾"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "壯",
+      "zy": "ㄓㄨㄤˋ",
+      "lessonId": "G3-3上-L10",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "semester": "3上",
+      "word": "強壯",
+      "wordZy": "ㄑㄧㄤˊ ㄓㄨㄤˋ",
+      "speakRepeat": "壯",
+      "distractors": [
+        "建",
+        "危",
+        "損"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "曲",
+      "zy": "ㄑㄩˇ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "曲尺",
+      "wordZy": "ㄑㄩˇ ㄔˇ",
+      "speakRepeat": "曲",
+      "distractors": [
+        "提",
+        "段",
+        "負"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "悅",
+      "zy": "ㄩㄝˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "愉悅",
+      "wordZy": "ㄩˊ ㄩㄝˋ",
+      "speakRepeat": "悅",
+      "distractors": [
+        "野",
+        "夫",
+        "資"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "拜",
+      "zy": "ㄅㄞˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "拜訪",
+      "wordZy": "ㄅㄞˋ ㄈㄤˇ",
+      "speakRepeat": "拜",
+      "distractors": [
+        "律",
+        "字",
+        "夕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "訪",
+      "zy": "ㄈㄤˇ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "拜訪",
+      "wordZy": "ㄅㄞˋ ㄈㄤˇ",
+      "speakRepeat": "訪",
+      "distractors": [
+        "惱",
+        "讓",
+        "踢"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "免",
+      "zy": "ㄇㄧㄢˇ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "免得",
+      "wordZy": "ㄇㄧㄢˇ ˙ㄉㄜ",
+      "speakRepeat": "免",
+      "distractors": [
+        "智",
+        "功",
+        "善"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "離",
+      "zy": "ㄌㄧˊ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "離開",
+      "wordZy": "ㄌㄧˊ ㄎㄞ",
+      "speakRepeat": "離",
+      "distractors": [
+        "布",
+        "肚",
+        "澡"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "漫",
+      "zy": "ㄇㄢˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "漫長",
+      "wordZy": "ㄇㄢˋ ㄔㄤˊ",
+      "speakRepeat": "漫",
+      "distractors": [
+        "費",
+        "餐",
+        "答"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "盼",
+      "zy": "ㄆㄢˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "盼",
+      "wordZy": "ㄆㄢˋ",
+      "speakRepeat": "盼",
+      "distractors": [
+        "免",
+        "速",
+        "鮮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "枯",
+      "zy": "ㄎㄨ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "乾枯",
+      "wordZy": "ㄑㄧㄢˊ ㄎㄨ",
+      "speakRepeat": "枯",
+      "distractors": [
+        "初",
+        "羽",
+        "周"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鑽",
+      "zy": "ㄗㄨㄢ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "鑽",
+      "wordZy": "ㄗㄨㄢ",
+      "speakRepeat": "鑽",
+      "distractors": [
+        "智",
+        "製",
+        "習"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "悟",
+      "zy": "ㄨˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "恍然大悟",
+      "wordZy": "ㄏㄨㄤˇ ㄖㄢˊ ㄉㄚˋ ㄨˋ",
+      "speakRepeat": "悟",
+      "distractors": [
+        "離",
+        "槍",
+        "縫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "拆",
+      "zy": "ㄔㄞ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "拆除",
+      "wordZy": "ㄔㄞ ㄔㄨˊ",
+      "speakRepeat": "拆",
+      "distractors": [
+        "已",
+        "段",
+        "揮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "盛",
+      "zy": "ㄕㄥˋ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "盛開",
+      "wordZy": "ㄕㄥˋ ㄎㄞ",
+      "speakRepeat": "盛",
+      "distractors": [
+        "澡",
+        "秒",
+        "麻"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "隨",
+      "zy": "ㄙㄨㄟˊ",
+      "lessonId": "G3-3上-L11",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "semester": "3上",
+      "word": "隨",
+      "wordZy": "ㄙㄨㄟˊ",
+      "speakRepeat": "隨",
+      "distractors": [
+        "影",
+        "智",
+        "羽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "農",
+      "zy": "ㄋㄨㄥˊ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "農場",
+      "wordZy": "ㄋㄨㄥˊ ㄔㄤˇ",
+      "speakRepeat": "農",
+      "distractors": [
+        "徐",
+        "恩",
+        "蒼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "羨",
+      "zy": "ㄒㄧㄢˋ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "羨慕",
+      "wordZy": "ㄒㄧㄢˋ ㄇㄨˋ",
+      "speakRepeat": "羨",
+      "distractors": [
+        "肚",
+        "習",
+        "軟"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "慕",
+      "zy": "ㄇㄨˋ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "羨慕",
+      "wordZy": "ㄒㄧㄢˋ ㄇㄨˋ",
+      "speakRepeat": "慕",
+      "distractors": [
+        "盼",
+        "仿",
+        "字"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "仿",
+      "zy": "ㄈㄤˇ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "模仿",
+      "wordZy": "ㄇㄛˊ ㄈㄤˇ",
+      "speakRepeat": "仿",
+      "distractors": [
+        "液",
+        "語",
+        "券"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "冠",
+      "zy": "ㄍㄨㄢ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "雞冠",
+      "wordZy": "ㄐㄧ ㄍㄨㄢ",
+      "speakRepeat": "冠",
+      "distractors": [
+        "提",
+        "徐",
+        "繞"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "優",
+      "zy": "ㄧㄡ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "優雅",
+      "wordZy": "ㄧㄡ ㄧㄚˇ",
+      "speakRepeat": "優",
+      "distractors": [
+        "球",
+        "初",
+        "股"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "雅",
+      "zy": "ㄧㄚˇ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "優雅",
+      "wordZy": "ㄧㄡ ㄧㄚˇ",
+      "speakRepeat": "雅",
+      "distractors": [
+        "狐",
+        "觀",
+        "岬"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "救",
+      "zy": "ㄐㄧㄡˋ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "救",
+      "wordZy": "ㄐㄧㄡˋ",
+      "speakRepeat": "救",
+      "distractors": [
+        "秒",
+        "設",
+        "專"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "淚",
+      "zy": "ㄌㄟˋ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "眼淚",
+      "wordZy": "ㄧㄢˇ ㄌㄟˋ",
+      "speakRepeat": "淚",
+      "distractors": [
+        "陷",
+        "改",
+        "包"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "松",
+      "zy": "ㄙㄨㄥ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "松鼠",
+      "wordZy": "ㄙㄨㄥ ㄕㄨˇ",
+      "speakRepeat": "松",
+      "distractors": [
+        "質",
+        "措",
+        "察"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "咬",
+      "zy": "ㄧㄠˇ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "咬",
+      "wordZy": "ㄧㄠˇ",
+      "speakRepeat": "咬",
+      "distractors": [
+        "員",
+        "桐",
+        "縫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "羽",
+      "zy": "ㄩˇ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "羽毛",
+      "wordZy": "ㄩˇ ㄇㄠˊ",
+      "speakRepeat": "羽",
+      "distractors": [
+        "威",
+        "耀",
+        "爛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "易",
+      "zy": "ㄧˋ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "容易",
+      "wordZy": "ㄖㄨㄥˊ ㄧˋ",
+      "speakRepeat": "易",
+      "distractors": [
+        "戶",
+        "岩",
+        "關"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "揮",
+      "zy": "ㄏㄨㄟ",
+      "lessonId": "G3-3上-L12",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "semester": "3上",
+      "word": "發揮",
+      "wordZy": "ㄈㄚ ㄏㄨㄟ",
+      "speakRepeat": "揮",
+      "distractors": [
+        "軟",
+        "毒",
+        "盛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "願",
+      "zy": "ㄩㄢˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "許願",
+      "wordZy": "ㄒㄩ ㄩㄢˋ",
+      "speakRepeat": "願",
+      "distractors": [
+        "觀",
+        "巢",
+        "應"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "晨",
+      "zy": "ㄔㄣˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "晨光",
+      "wordZy": "ㄔㄣˊ ㄍㄨㄤ",
+      "speakRepeat": "晨",
+      "distractors": [
+        "球",
+        "付",
+        "整"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "苗",
+      "zy": "ㄇㄧㄠˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "樹苗",
+      "wordZy": "ㄕㄨˋ ㄇㄧㄠˊ",
+      "speakRepeat": "苗",
+      "distractors": [
+        "布",
+        "應",
+        "蒼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "徐",
+      "zy": "ㄒㄩˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "徐徐",
+      "wordZy": "ㄒㄩˊ ㄒㄩˊ",
+      "speakRepeat": "徐",
+      "distractors": [
+        "付",
+        "硬",
+        "槍"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "嫩",
+      "zy": "ㄋㄣˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "嫩",
+      "wordZy": "ㄋㄣˋ",
+      "speakRepeat": "嫩",
+      "distractors": [
+        "準",
+        "迷",
+        "溼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "築",
+      "zy": "ㄓㄨˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "築",
+      "wordZy": "ㄓㄨˋ",
+      "speakRepeat": "築",
+      "distractors": [
+        "蓋",
+        "毛",
+        "育"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "巢",
+      "zy": "ㄔㄠˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "巢",
+      "wordZy": "ㄔㄠˊ",
+      "speakRepeat": "巢",
+      "distractors": [
+        "費",
+        "易",
+        "別"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "虔",
+      "zy": "ㄑㄧㄢˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "虔誠",
+      "wordZy": "ㄑㄧㄢˊ ㄔㄥˊ",
+      "speakRepeat": "虔",
+      "distractors": [
+        "措",
+        "糾",
+        "利"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "誠",
+      "zy": "ㄔㄥˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "虔誠",
+      "wordZy": "ㄑㄧㄢˊ ㄔㄥˊ",
+      "speakRepeat": "誠",
+      "distractors": [
+        "紛",
+        "救",
+        "統"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "爛",
+      "zy": "ㄌㄢˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "燦爛",
+      "wordZy": "ㄘㄢˋ ㄌㄢˋ",
+      "speakRepeat": "爛",
+      "distractors": [
+        "斧",
+        "戶",
+        "似"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "杜",
+      "zy": "ㄉㄨˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "杜鵑花",
+      "wordZy": "ㄉㄨˋ ㄐㄧㄢ ㄏㄨㄚ",
+      "speakRepeat": "杜",
+      "distractors": [
+        "層",
+        "程",
+        "兵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鮮",
+      "zy": "ㄒㄧㄢ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "鮮豔",
+      "wordZy": "ㄒㄧㄢ ㄧㄢˋ",
+      "speakRepeat": "鮮",
+      "distractors": [
+        "功",
+        "機",
+        "救"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "耀",
+      "zy": "ㄧㄠˋ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "耀眼",
+      "wordZy": "ㄧㄠˋ ㄧㄢˇ",
+      "speakRepeat": "耀",
+      "distractors": [
+        "涼",
+        "準",
+        "式"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "翔",
+      "zy": "ㄒㄧㄤˊ",
+      "lessonId": "G3-3下-L1",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "semester": "3下",
+      "word": "飛翔",
+      "wordZy": "ㄈㄟ ㄒㄧㄤˊ",
+      "speakRepeat": "翔",
+      "distractors": [
+        "準",
+        "慶",
+        "讓"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "披",
+      "zy": "ㄆㄧ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "披",
+      "wordZy": "ㄆㄧ",
+      "speakRepeat": "披",
+      "distractors": [
+        "椅",
+        "或",
+        "垂"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "紗",
+      "zy": "ㄕㄚ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "輕紗",
+      "wordZy": "ㄑㄧㄥ ㄕㄚ",
+      "speakRepeat": "紗",
+      "distractors": [
+        "別",
+        "壯",
+        "揮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "順",
+      "zy": "ㄕㄨㄣˋ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "順",
+      "wordZy": "ㄕㄨㄣˋ",
+      "speakRepeat": "順",
+      "distractors": [
+        "議",
+        "功",
+        "肺"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "垂",
+      "zy": "ㄔㄨㄟˊ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "垂掛",
+      "wordZy": "ㄔㄨㄟˊ ㄍㄨㄚˋ",
+      "speakRepeat": "垂",
+      "distractors": [
+        "拖",
+        "覺",
+        "敵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "股",
+      "zy": "ㄍㄨˇ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "一股",
+      "wordZy": "ㄧˋ ㄍㄨˇ",
+      "speakRepeat": "股",
+      "distractors": [
+        "痛",
+        "助",
+        "隨"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "涼",
+      "zy": "ㄌㄧㄤˊ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "清涼",
+      "wordZy": "ㄑㄧㄥ ㄌㄧㄤˊ",
+      "speakRepeat": "涼",
+      "distractors": [
+        "淚",
+        "編",
+        "平"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "覺",
+      "zy": "ㄐㄩㄝˊ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "感覺",
+      "wordZy": "ㄍㄢˇ ㄐㄩㄝˊ",
+      "speakRepeat": "覺",
+      "distractors": [
+        "唉",
+        "泥",
+        "理"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "舒",
+      "zy": "ㄕㄨ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "舒服",
+      "wordZy": "ㄕㄨ ㄈㄨˊ",
+      "speakRepeat": "舒",
+      "distractors": [
+        "已",
+        "壓",
+        "割"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "味",
+      "zy": "ㄨㄟˋ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "味道",
+      "wordZy": "ㄨㄟˋ ㄉㄠˋ",
+      "speakRepeat": "味",
+      "distractors": [
+        "慕",
+        "聊",
+        "拆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "軟",
+      "zy": "ㄖㄨㄢˇ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "軟",
+      "wordZy": "ㄖㄨㄢˇ",
+      "speakRepeat": "軟",
+      "distractors": [
+        "羽",
+        "賽",
+        "肉"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "踩",
+      "zy": "ㄘㄞˇ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "踩",
+      "wordZy": "ㄘㄞˇ",
+      "speakRepeat": "踩",
+      "distractors": [
+        "球",
+        "周",
+        "悟"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "陷",
+      "zy": "ㄒㄧㄢˋ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "陷",
+      "wordZy": "ㄒㄧㄢˋ",
+      "speakRepeat": "陷",
+      "distractors": [
+        "冰",
+        "築",
+        "苗"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "連",
+      "zy": "ㄌㄧㄢˊ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "連忙",
+      "wordZy": "ㄌㄧㄢˊ ㄇㄤˊ",
+      "speakRepeat": "連",
+      "distractors": [
+        "隆",
+        "踢",
+        "梢"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "摺",
+      "zy": "ㄓㄜˊ",
+      "lessonId": "G3-3下-L2",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "semester": "3下",
+      "word": "摺",
+      "wordZy": "ㄓㄜˊ",
+      "speakRepeat": "摺",
+      "distractors": [
+        "阿",
+        "守",
+        "態"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "髮",
+      "zy": "ㄈㄚˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "短髮",
+      "wordZy": "ㄉㄨㄢˇ ㄈㄚˋ",
+      "speakRepeat": "髮",
+      "distractors": [
+        "已",
+        "塊",
+        "慧"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鏡",
+      "zy": "ㄐㄧㄥˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "眼鏡",
+      "wordZy": "ㄧㄢˇ ㄐㄧㄥˋ",
+      "speakRepeat": "鏡",
+      "distractors": [
+        "冠",
+        "坡",
+        "技"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "架",
+      "zy": "ㄐㄧㄚˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "書架",
+      "wordZy": "ㄕㄨ ㄐㄧㄚˋ",
+      "speakRepeat": "架",
+      "distractors": [
+        "案",
+        "虎",
+        "護"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "拾",
+      "zy": "ㄕˊ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "收拾",
+      "wordZy": "ㄕㄡ ㄕˊ",
+      "speakRepeat": "拾",
+      "distractors": [
+        "挖",
+        "或",
+        "童"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "區",
+      "zy": "ㄑㄩ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "區",
+      "wordZy": "ㄑㄩ",
+      "speakRepeat": "區",
+      "distractors": [
+        "鮮",
+        "隨",
+        "腰"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "吵",
+      "zy": "ㄔㄠˇ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "吵鬧",
+      "wordZy": "ㄔㄠˇ ㄋㄠˋ",
+      "speakRepeat": "吵",
+      "distractors": [
+        "守",
+        "鐵",
+        "酸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "麻",
+      "zy": "ㄇㄚˊ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "麻雀",
+      "wordZy": "ㄇㄚˊ ㄑㄩㄝˋ",
+      "speakRepeat": "麻",
+      "distractors": [
+        "翔",
+        "拖",
+        "鹿"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "腦",
+      "zy": "ㄋㄠˇ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "腦子",
+      "wordZy": "ㄋㄠˇ ㄗˇ",
+      "speakRepeat": "腦",
+      "distractors": [
+        "取",
+        "覺",
+        "宮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "電",
+      "zy": "ㄉㄧㄢˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "電腦",
+      "wordZy": "ㄉㄧㄢˋ ㄋㄠˇ",
+      "speakRepeat": "電",
+      "distractors": [
+        "技",
+        "岬",
+        "產"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "展",
+      "zy": "ㄓㄢˇ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "展",
+      "wordZy": "ㄓㄢˇ",
+      "speakRepeat": "展",
+      "distractors": [
+        "育",
+        "博",
+        "類"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "術",
+      "zy": "ㄕㄨˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "魔術",
+      "wordZy": "ㄇㄛˊ ㄕㄨˋ",
+      "speakRepeat": "術",
+      "distractors": [
+        "擺",
+        "保",
+        "架"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "助",
+      "zy": "ㄓㄨˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "幫助",
+      "wordZy": "ㄅㄤ ㄓㄨˋ",
+      "speakRepeat": "助",
+      "distractors": [
+        "婦",
+        "解",
+        "釣"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "製",
+      "zy": "ㄓˋ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "特製",
+      "wordZy": "ㄊㄜˋ ㄓˋ",
+      "speakRepeat": "製",
+      "distractors": [
+        "黏",
+        "律",
+        "揉"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "椅",
+      "zy": "ㄧˇ",
+      "lessonId": "G3-3下-L3",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "semester": "3下",
+      "word": "椅",
+      "wordZy": "ㄧˇ",
+      "speakRepeat": "椅",
+      "distractors": [
+        "或",
+        "智",
+        "程"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "匠",
+      "zy": "ㄐㄧㄤˋ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "工匠",
+      "wordZy": "ㄍㄨㄥ ㄐㄧㄤˋ",
+      "speakRepeat": "匠",
+      "distractors": [
+        "市",
+        "感",
+        "字"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "祖",
+      "zy": "ㄗㄨˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "祖",
+      "wordZy": "ㄗㄨˇ",
+      "speakRepeat": "祖",
+      "distractors": [
+        "總",
+        "盛",
+        "仿"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "宮",
+      "zy": "ㄍㄨㄥ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "王宮",
+      "wordZy": "ㄨㄤˊ ㄍㄨㄥ",
+      "speakRepeat": "宮",
+      "distractors": [
+        "膠",
+        "機",
+        "似"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "惱",
+      "zy": "ㄋㄠˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "苦惱",
+      "wordZy": "ㄎㄨˇ ㄋㄠˇ",
+      "speakRepeat": "惱",
+      "distractors": [
+        "造",
+        "態",
+        "非"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "便",
+      "zy": "ㄅㄧㄢˋ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "便",
+      "wordZy": "ㄅㄧㄢˋ",
+      "speakRepeat": "便",
+      "distractors": [
+        "秒",
+        "語",
+        "翔"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "解",
+      "zy": "ㄐㄧㄝˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "了解",
+      "wordZy": "ㄌㄧㄠˇ ㄐㄧㄝˇ",
+      "speakRepeat": "解",
+      "distractors": [
+        "古",
+        "字",
+        "取"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "斧",
+      "zy": "ㄈㄨˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "斧頭",
+      "wordZy": "ㄈㄨˇ ㄊㄡˊ",
+      "speakRepeat": "斧",
+      "distractors": [
+        "陷",
+        "撲",
+        "隨"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "割",
+      "zy": "ㄍㄜ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "割",
+      "wordZy": "ㄍㄜ",
+      "speakRepeat": "割",
+      "distractors": [
+        "杜",
+        "報",
+        "肚"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鋒",
+      "zy": "ㄈㄥ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "鋒利",
+      "wordZy": "ㄈㄥ ㄌㄧˋ",
+      "speakRepeat": "鋒",
+      "distractors": [
+        "胃",
+        "初",
+        "塊"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "速",
+      "zy": "ㄙㄨˋ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "速度",
+      "wordZy": "ㄙㄨˋ ㄉㄨˋ",
+      "speakRepeat": "速",
+      "distractors": [
+        "板",
+        "撲",
+        "盪"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "善",
+      "zy": "ㄕㄢˋ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "善於",
+      "wordZy": "ㄕㄢˋ ㄨ",
+      "speakRepeat": "善",
+      "distractors": [
+        "舒",
+        "撲",
+        "倫"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "察",
+      "zy": "ㄔㄚˊ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "觀察",
+      "wordZy": "ㄍㄨㄢ ㄔㄚˊ",
+      "speakRepeat": "察",
+      "distractors": [
+        "窗",
+        "便",
+        "揉"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "考",
+      "zy": "ㄎㄠˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "思考",
+      "wordZy": "ㄙ ㄎㄠˇ",
+      "speakRepeat": "考",
+      "distractors": [
+        "阿",
+        "漁",
+        "議"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "尺",
+      "zy": "ㄔˇ",
+      "lessonId": "G3-3下-L4",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "semester": "3下",
+      "word": "曲尺",
+      "wordZy": "ㄑㄩˇ ㄔˇ",
+      "speakRepeat": "尺",
+      "distractors": [
+        "考",
+        "隨",
+        "鑽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "市",
+      "zy": "ㄕˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "城市",
+      "wordZy": "ㄔㄥˊ ㄕˋ",
+      "speakRepeat": "市",
+      "distractors": [
+        "隆",
+        "破",
+        "布"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "倫",
+      "zy": "ㄌㄨㄣˊ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "倫敦",
+      "wordZy": "ㄌㄨㄣˊ ㄉㄨㄣ",
+      "speakRepeat": "倫",
+      "distractors": [
+        "悅",
+        "舒",
+        "暴"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "決",
+      "zy": "ㄐㄩㄝˊ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "解決",
+      "wordZy": "ㄐㄧㄝˇ ㄐㄩㄝˊ",
+      "speakRepeat": "決",
+      "distractors": [
+        "關",
+        "準",
+        "蓮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "糾",
+      "zy": "ㄐㄧㄡ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "糾紛",
+      "wordZy": "ㄐㄧㄡ ㄈㄣ",
+      "speakRepeat": "糾",
+      "distractors": [
+        "壓",
+        "腦",
+        "統"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "紛",
+      "zy": "ㄈㄣ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "糾紛",
+      "wordZy": "ㄐㄧㄡ ㄈㄣ",
+      "speakRepeat": "紛",
+      "distractors": [
+        "胃",
+        "守",
+        "免"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "律",
+      "zy": "ㄌㄩˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "律師",
+      "wordZy": "ㄌㄩˋ ㄕ",
+      "speakRepeat": "律",
+      "distractors": [
+        "球",
+        "涼",
+        "逃"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "改",
+      "zy": "ㄍㄞˇ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "改善",
+      "wordZy": "ㄍㄞˇ ㄕㄢˋ",
+      "speakRepeat": "改",
+      "distractors": [
+        "似",
+        "商",
+        "免"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "挖",
+      "zy": "ㄨㄚ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "挖",
+      "wordZy": "ㄨㄚ",
+      "speakRepeat": "挖",
+      "distractors": [
+        "割",
+        "爛",
+        "羨"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "設",
+      "zy": "ㄕㄜˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "設計",
+      "wordZy": "ㄕㄜˋ ㄐㄧˋ",
+      "speakRepeat": "設",
+      "distractors": [
+        "關",
+        "該",
+        "童"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "議",
+      "zy": "ㄧˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "建議",
+      "wordZy": "ㄐㄧㄢˋ ㄧˋ",
+      "speakRepeat": "議",
+      "distractors": [
+        "由",
+        "漫",
+        "陷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "員",
+      "zy": "ㄩㄢˊ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "議員",
+      "wordZy": "ㄧˋ ㄩㄢˊ",
+      "speakRepeat": "員",
+      "distractors": [
+        "別",
+        "跌",
+        "鋒"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "付",
+      "zy": "ㄈㄨˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "付",
+      "wordZy": "ㄈㄨˋ",
+      "speakRepeat": "付",
+      "distractors": [
+        "改",
+        "寬",
+        "護"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "費",
+      "zy": "ㄈㄟˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "費用",
+      "wordZy": "ㄈㄟˋ ㄩㄥˋ",
+      "speakRepeat": "費",
+      "distractors": [
+        "努",
+        "悟",
+        "答"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "建",
+      "zy": "ㄐㄧㄢˋ",
+      "lessonId": "G3-3下-L5",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "semester": "3下",
+      "word": "建議",
+      "wordZy": "ㄐㄧㄢˋ ㄧˋ",
+      "speakRepeat": "建",
+      "distractors": [
+        "肉",
+        "願",
+        "隆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "慶",
+      "zy": "ㄑㄧㄥˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "校慶",
+      "wordZy": "ㄒㄧㄠˋ ㄑㄧㄥˋ",
+      "speakRepeat": "慶",
+      "distractors": [
+        "應",
+        "奮",
+        "破"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "描",
+      "zy": "ㄇㄧㄠˊ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "掃描",
+      "wordZy": "ㄙㄠˇ ㄇㄧㄠˊ",
+      "speakRepeat": "描",
+      "distractors": [
+        "造",
+        "忌",
+        "婆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "目",
+      "zy": "ㄇㄨˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "節目",
+      "wordZy": "ㄐㄧㄝˊ ㄇㄨˋ",
+      "speakRepeat": "目",
+      "distractors": [
+        "澡",
+        "易",
+        "巢"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "程",
+      "zy": "ㄔㄥˊ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "流程",
+      "wordZy": "ㄌㄧㄡˊ ㄔㄥˊ",
+      "speakRepeat": "程",
+      "distractors": [
+        "整",
+        "史",
+        "柳"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "結",
+      "zy": "ㄐㄧㄝˊ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "連結",
+      "wordZy": "ㄌㄧㄢˊ ㄐㄧㄝˊ",
+      "speakRepeat": "結",
+      "distractors": [
+        "岬",
+        "夕",
+        "刺"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "資",
+      "zy": "ㄗ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "資料",
+      "wordZy": "ㄗ ㄌㄧㄠˋ",
+      "speakRepeat": "資",
+      "distractors": [
+        "標",
+        "椅",
+        "繞"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "影",
+      "zy": "ㄧㄥˇ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "影音",
+      "wordZy": "ㄧㄥˇ ㄧㄣ",
+      "speakRepeat": "影",
+      "distractors": [
+        "潤",
+        "善",
+        "胃"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "周",
+      "zy": "ㄓㄡ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "周圍",
+      "wordZy": "ㄓㄡ ㄨㄟˊ",
+      "speakRepeat": "周",
+      "distractors": [
+        "肉",
+        "婆",
+        "利"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "例",
+      "zy": "ㄌㄧˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "例如",
+      "wordZy": "ㄌㄧˋ ㄖㄨˊ",
+      "speakRepeat": "例",
+      "distractors": [
+        "聊",
+        "拖",
+        "展"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "產",
+      "zy": "ㄔㄢˇ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "生產",
+      "wordZy": "ㄕㄥ ㄔㄢˇ",
+      "speakRepeat": "產",
+      "distractors": [
+        "椅",
+        "悅",
+        "兄"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "券",
+      "zy": "ㄑㄩㄢˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "優待券",
+      "wordZy": "ㄧㄡ ㄉㄞˋ ㄑㄩㄢˋ",
+      "speakRepeat": "券",
+      "distractors": [
+        "別",
+        "影",
+        "或"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "包",
+      "zy": "ㄅㄠ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "錢包",
+      "wordZy": "ㄑㄧㄢˊ ㄅㄠ",
+      "speakRepeat": "包",
+      "distractors": [
+        "斧",
+        "謠",
+        "匠"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "類",
+      "zy": "ㄌㄟˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "人類",
+      "wordZy": "ㄖㄣˊ ㄌㄟˋ",
+      "speakRepeat": "類",
+      "distractors": [
+        "應",
+        "改",
+        "遇"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "技",
+      "zy": "ㄐㄧˋ",
+      "lessonId": "G3-3下-L6",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "semester": "3下",
+      "word": "科技",
+      "wordZy": "ㄎㄜ ㄐㄧˋ",
+      "speakRepeat": "技",
+      "distractors": [
+        "逃",
+        "柳",
+        "敵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "桐",
+      "zy": "ㄊㄨㄥˊ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "油桐",
+      "wordZy": "ㄧㄡˊ ㄊㄨㄥˊ",
+      "speakRepeat": "桐",
+      "distractors": [
+        "爬",
+        "糟",
+        "博"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "初",
+      "zy": "ㄔㄨ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "初夏",
+      "wordZy": "ㄔㄨ ㄒㄧㄚˋ",
+      "speakRepeat": "初",
+      "distractors": [
+        "製",
+        "狐",
+        "拜"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "夏",
+      "zy": "ㄒㄧㄚˋ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "初夏",
+      "wordZy": "ㄔㄨ ㄒㄧㄚˋ",
+      "speakRepeat": "夏",
+      "distractors": [
+        "糟",
+        "標",
+        "味"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "腰",
+      "zy": "ㄧㄠ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "山腰",
+      "wordZy": "ㄕㄢ ㄧㄠ",
+      "speakRepeat": "腰",
+      "distractors": [
+        "拾",
+        "層",
+        "措"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "取",
+      "zy": "ㄑㄩˇ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "取",
+      "wordZy": "ㄑㄩˇ",
+      "speakRepeat": "取",
+      "distractors": [
+        "宮",
+        "撲",
+        "費"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "抬",
+      "zy": "ㄊㄞˊ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "抬頭",
+      "wordZy": "ㄊㄞˊ ㄊㄡˊ",
+      "speakRepeat": "抬",
+      "distractors": [
+        "解",
+        "夏",
+        "吵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "梢",
+      "zy": "ㄕㄠ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "樹梢",
+      "wordZy": "ㄕㄨˋ ㄕㄠ",
+      "speakRepeat": "梢",
+      "distractors": [
+        "揮",
+        "里",
+        "利"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "禮",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "禮服",
+      "wordZy": "ㄌㄧˇ ㄈㄨˊ",
+      "speakRepeat": "禮",
+      "distractors": [
+        "膠",
+        "伯",
+        "咬"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "肩",
+      "zy": "ㄐㄧㄢ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "肩頭",
+      "wordZy": "ㄐㄧㄢ ㄊㄡˊ",
+      "speakRepeat": "肩",
+      "distractors": [
+        "雕",
+        "雅",
+        "標"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "掌",
+      "zy": "ㄓㄤˇ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "巴掌",
+      "wordZy": "ㄅㄚ ㄓㄤˇ",
+      "speakRepeat": "掌",
+      "distractors": [
+        "考",
+        "編",
+        "枯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "瓣",
+      "zy": "ㄅㄢˋ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "花瓣",
+      "wordZy": "ㄏㄨㄚ ㄅㄢˋ",
+      "speakRepeat": "瓣",
+      "distractors": [
+        "愈",
+        "斧",
+        "阿"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鋪",
+      "zy": "ㄆㄨ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "鋪",
+      "wordZy": "ㄆㄨ",
+      "speakRepeat": "鋪",
+      "distractors": [
+        "訪",
+        "愈",
+        "易"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "童",
+      "zy": "ㄊㄨㄥˊ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "童話",
+      "wordZy": "ㄊㄨㄥˊ ㄏㄨㄚˋ",
+      "speakRepeat": "童",
+      "distractors": [
+        "苗",
+        "通",
+        "闆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "染",
+      "zy": "ㄖㄢˇ",
+      "lessonId": "G3-3下-L7",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "semester": "3下",
+      "word": "染",
+      "wordZy": "ㄖㄢˇ",
+      "speakRepeat": "染",
+      "distractors": [
+        "槍",
+        "寬",
+        "費"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "野",
+      "zy": "ㄧㄝˇ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "野柳",
+      "wordZy": "ㄧㄝˇ ㄌㄧㄡˇ",
+      "speakRepeat": "野",
+      "distractors": [
+        "值",
+        "咬",
+        "計"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "柳",
+      "zy": "ㄌㄧㄡˇ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "野柳",
+      "wordZy": "ㄧㄝˇ ㄌㄧㄡˇ",
+      "speakRepeat": "柳",
+      "distractors": [
+        "虎",
+        "露",
+        "槍"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "質",
+      "zy": "ㄓˋ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "地質",
+      "wordZy": "ㄉㄧˋ ㄓˋ",
+      "speakRepeat": "質",
+      "distractors": [
+        "值",
+        "斧",
+        "虔"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "岬",
+      "zy": "ㄐㄧㄚˇ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "岬",
+      "wordZy": "ㄐㄧㄚˇ",
+      "speakRepeat": "岬",
+      "distractors": [
+        "字",
+        "苗",
+        "餐"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "趴",
+      "zy": "ㄆㄚ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "趴",
+      "wordZy": "ㄆㄚ",
+      "speakRepeat": "趴",
+      "distractors": [
+        "蒼",
+        "密",
+        "提"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "仙",
+      "zy": "ㄒㄧㄢ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "仙女",
+      "wordZy": "ㄒㄧㄢ ㄋㄩˇ",
+      "speakRepeat": "仙",
+      "distractors": [
+        "徐",
+        "盛",
+        "網"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "列",
+      "zy": "ㄌㄧㄝˋ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "排列",
+      "wordZy": "ㄆㄞˊ ㄌㄧㄝˋ",
+      "speakRepeat": "列",
+      "distractors": [
+        "層",
+        "拆",
+        "伯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "潤",
+      "zy": "ㄖㄨㄣˋ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "圓潤",
+      "wordZy": "ㄩㄢˊ ㄖㄨㄣˋ",
+      "speakRepeat": "潤",
+      "distractors": [
+        "密",
+        "免",
+        "統"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "岩",
+      "zy": "ㄧㄢˊ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "岩石",
+      "wordZy": "ㄧㄢˊ ㄕˊ",
+      "speakRepeat": "岩",
+      "distractors": [
+        "敵",
+        "感",
+        "陷"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "菇",
+      "zy": "ㄍㄨ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "香菇",
+      "wordZy": "ㄒㄧㄤ ㄍㄨ",
+      "speakRepeat": "菇",
+      "distractors": [
+        "電",
+        "建",
+        "酸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "豆",
+      "zy": "ㄉㄡˋ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "豆腐",
+      "wordZy": "ㄉㄡˋ ˙ㄈㄨ",
+      "speakRepeat": "豆",
+      "distractors": [
+        "考",
+        "童",
+        "民"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "雕",
+      "zy": "ㄉㄧㄠ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "雕塑",
+      "wordZy": "ㄉㄧㄠ ㄙㄨˋ",
+      "speakRepeat": "雕",
+      "distractors": [
+        "毒",
+        "措",
+        "周"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "塑",
+      "zy": "ㄙㄨˋ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "雕塑",
+      "wordZy": "ㄉㄧㄠ ㄙㄨˋ",
+      "speakRepeat": "塑",
+      "distractors": [
+        "杜",
+        "鐵",
+        "肩"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鬼",
+      "zy": "ㄍㄨㄟˇ",
+      "lessonId": "G3-3下-L8",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "semester": "3下",
+      "word": "鬼斧神工",
+      "wordZy": "ㄍㄨㄟˇ ㄈㄨˇ ㄕㄣˊ ㄍㄨㄥ",
+      "speakRepeat": "鬼",
+      "distractors": [
+        "黏",
+        "議",
+        "農"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "灣",
+      "zy": "ㄨㄢ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "臺灣",
+      "wordZy": "ㄊㄞˊ ㄨㄢ",
+      "speakRepeat": "灣",
+      "distractors": [
+        "鑽",
+        "晨",
+        "威"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "冰",
+      "zy": "ㄅㄧㄥ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "冰河",
+      "wordZy": "ㄅㄧㄥ ㄏㄜˊ",
+      "speakRepeat": "冰",
+      "distractors": [
+        "似",
+        "胃",
+        "愈"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "爬",
+      "zy": "ㄆㄚˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "爬",
+      "wordZy": "ㄆㄚˊ",
+      "speakRepeat": "爬",
+      "distractors": [
+        "已",
+        "抬",
+        "坡"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "陸",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "陸地",
+      "wordZy": "ㄌㄨˋ ㄉㄧˋ",
+      "speakRepeat": "陸",
+      "distractors": [
+        "漁",
+        "椅",
+        "軟"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "肺",
+      "zy": "ㄈㄟˋ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "肺",
+      "wordZy": "ㄈㄟˋ",
+      "speakRepeat": "肺",
+      "distractors": [
+        "釣",
+        "隨",
+        "員"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "膚",
+      "zy": "ㄈㄨ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "皮膚",
+      "wordZy": "ㄆㄧˊ ㄈㄨ",
+      "speakRepeat": "膚",
+      "distractors": [
+        "恩",
+        "願",
+        "盆"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "黏",
+      "zy": "ㄋㄧㄢˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "黏人",
+      "wordZy": "ㄋㄧㄢˊ ㄖㄣˊ",
+      "speakRepeat": "黏",
+      "distractors": [
+        "染",
+        "舟",
+        "盛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "液",
+      "zy": "ㄧㄝˋ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "黏液",
+      "wordZy": "ㄋㄧㄢˊ ㄧㄝˋ",
+      "speakRepeat": "液",
+      "distractors": [
+        "善",
+        "伐",
+        "冰"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "保",
+      "zy": "ㄅㄠˇ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "保持",
+      "wordZy": "ㄅㄠˇ ㄔˊ",
+      "speakRepeat": "保",
+      "distractors": [
+        "膚",
+        "助",
+        "農"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "持",
+      "zy": "ㄔˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "保持",
+      "wordZy": "ㄅㄠˇ ㄔˊ",
+      "speakRepeat": "持",
+      "distractors": [
+        "觀",
+        "農",
+        "妒"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "敵",
+      "zy": "ㄉㄧˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "敵人",
+      "wordZy": "ㄉㄧˊ ㄖㄣˊ",
+      "speakRepeat": "敵",
+      "distractors": [
+        "救",
+        "遇",
+        "菇"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "縫",
+      "zy": "ㄈㄥˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "縫隙",
+      "wordZy": "ㄈㄥˊ ㄒㄧˋ",
+      "speakRepeat": "縫",
+      "distractors": [
+        "計",
+        "決",
+        "鬼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "伐",
+      "zy": "ㄈㄚˊ",
+      "lessonId": "G3-3下-L9",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "semester": "3下",
+      "word": "砍伐",
+      "wordZy": "ㄎㄢˇ ㄈㄚˊ",
+      "speakRepeat": "伐",
+      "distractors": [
+        "員",
+        "潤",
+        "蒼"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "漁",
+      "zy": "ㄩˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "漁夫",
+      "wordZy": "ㄩˊ ㄈㄨ",
+      "speakRepeat": "漁",
+      "distractors": [
+        "婦",
+        "築",
+        "壯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "夫",
+      "zy": "ㄈㄨ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "夫婦",
+      "wordZy": "ㄈㄨ ㄈㄨˋ",
+      "speakRepeat": "夫",
+      "distractors": [
+        "拜",
+        "利",
+        "賽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "婦",
+      "zy": "ㄈㄨˋ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "夫婦",
+      "wordZy": "ㄈㄨ ㄈㄨˋ",
+      "speakRepeat": "婦",
+      "distractors": [
+        "幕",
+        "寬",
+        "載"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "拖",
+      "zy": "ㄊㄨㄛ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "拖",
+      "wordZy": "ㄊㄨㄛ",
+      "speakRepeat": "拖",
+      "distractors": [
+        "破",
+        "型",
+        "露"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "求",
+      "zy": "ㄑㄧㄡˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "求",
+      "wordZy": "ㄑㄧㄡˊ",
+      "speakRepeat": "求",
+      "distractors": [
+        "民",
+        "載",
+        "抬"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "恩",
+      "zy": "ㄣ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "恩情",
+      "wordZy": "ㄣ ㄑㄧㄥˊ",
+      "speakRepeat": "恩",
+      "distractors": [
+        "戶",
+        "拾",
+        "壯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "報",
+      "zy": "ㄅㄠˋ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "回報",
+      "wordZy": "ㄏㄨㄟˊ ㄅㄠˋ",
+      "speakRepeat": "報",
+      "distractors": [
+        "岬",
+        "鏡",
+        "悟"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "盆",
+      "zy": "ㄆㄣˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "盆",
+      "wordZy": "ㄆㄣˊ",
+      "speakRepeat": "盆",
+      "distractors": [
+        "怕",
+        "倫",
+        "惱"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "值",
+      "zy": "ㄓˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "值",
+      "wordZy": "ㄓˊ",
+      "speakRepeat": "值",
+      "distractors": [
+        "惱",
+        "虎",
+        "速"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "寬",
+      "zy": "ㄎㄨㄢ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "寬",
+      "wordZy": "ㄎㄨㄢ",
+      "speakRepeat": "寬",
+      "distractors": [
+        "擺",
+        "仿",
+        "岸"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "聊",
+      "zy": "ㄌㄧㄠˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "無聊",
+      "wordZy": "ㄨˊ ㄌㄧㄠˊ",
+      "speakRepeat": "聊",
+      "distractors": [
+        "盛",
+        "恩",
+        "硬"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "隆",
+      "zy": "ㄌㄨㄥˊ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "轟隆",
+      "wordZy": "ㄏㄨㄥ ㄌㄨㄥˊ",
+      "speakRepeat": "隆",
+      "distractors": [
+        "議",
+        "別",
+        "拜"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "破",
+      "zy": "ㄆㄛˋ",
+      "lessonId": "G3-3下-L10",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "semester": "3下",
+      "word": "破",
+      "wordZy": "ㄆㄛˋ",
+      "speakRepeat": "破",
+      "distractors": [
+        "鴉",
+        "敗",
+        "擺"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "鹿",
+      "zy": "ㄌㄨˋ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "鹿",
+      "wordZy": "ㄌㄨˋ",
+      "speakRepeat": "鹿",
+      "distractors": [
+        "措",
+        "岩",
+        "整"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "幕",
+      "zy": "ㄇㄨˋ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "布幕",
+      "wordZy": "ㄅㄨˋ ㄇㄨˋ",
+      "speakRepeat": "幕",
+      "distractors": [
+        "理",
+        "慕",
+        "曲"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "虎",
+      "zy": "ㄏㄨˇ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "老虎",
+      "wordZy": "ㄌㄠˇ ㄏㄨˇ",
+      "speakRepeat": "虎",
+      "distractors": [
+        "決",
+        "糾",
+        "電"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "布",
+      "zy": "ㄅㄨˋ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "布幕",
+      "wordZy": "ㄅㄨˋ ㄇㄨˋ",
+      "speakRepeat": "布",
+      "distractors": [
+        "菇",
+        "棄",
+        "雕"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "夠",
+      "zy": "ㄍㄡˋ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "不夠",
+      "wordZy": "ㄅㄨˊ ㄍㄡˋ",
+      "speakRepeat": "夠",
+      "distractors": [
+        "已",
+        "婆",
+        "柔"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "損",
+      "zy": "ㄙㄨㄣˇ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "損",
+      "wordZy": "ㄙㄨㄣˇ",
+      "speakRepeat": "損",
+      "distractors": [
+        "撲",
+        "垂",
+        "灑"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "威",
+      "zy": "ㄨㄟ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "威風",
+      "wordZy": "ㄨㄟ ㄈㄥ",
+      "speakRepeat": "威",
+      "distractors": [
+        "追",
+        "揮",
+        "由"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "餐",
+      "zy": "ㄘㄢ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "晚餐",
+      "wordZy": "ㄨㄢˇ ㄘㄢ",
+      "speakRepeat": "餐",
+      "distractors": [
+        "割",
+        "桐",
+        "痛"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "填",
+      "zy": "ㄊㄧㄢˊ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "填",
+      "wordZy": "ㄊㄧㄢˊ",
+      "speakRepeat": "填",
+      "distractors": [
+        "頂",
+        "恩",
+        "壓"
+      ],
+      "zhuyinNeedsReview": true
+    },
+    {
+      "char": "理",
+      "zy": "ㄌㄧˇ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "道理",
+      "wordZy": "ㄉㄠˋ ㄌㄧˇ",
+      "speakRepeat": "理",
+      "distractors": [
+        "族",
+        "鑽",
+        "語"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "胃",
+      "zy": "ㄨㄟˋ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "胃口",
+      "wordZy": "ㄨㄟˋ ㄎㄡˇ",
+      "speakRepeat": "胃",
+      "distractors": [
+        "揮",
+        "割",
+        "鏡"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "撲",
+      "zy": "ㄆㄨ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "撲",
+      "wordZy": "ㄆㄨ",
+      "speakRepeat": "撲",
+      "distractors": [
+        "離",
+        "民",
+        "層"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "槍",
+      "zy": "ㄑㄧㄤ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "槍",
+      "wordZy": "ㄑㄧㄤ",
+      "speakRepeat": "槍",
+      "distractors": [
+        "建",
+        "傘",
+        "胃"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "逃",
+      "zy": "ㄊㄠˊ",
+      "lessonId": "G3-3下-L11",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "semester": "3下",
+      "word": "逃跑",
+      "wordZy": "ㄊㄠˊ ㄆㄠˇ",
+      "speakRepeat": "逃",
+      "distractors": [
+        "非",
+        "胃",
+        "鐵"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "跌",
+      "zy": "ㄉㄧㄝ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "跌跤",
+      "wordZy": "ㄉㄧㄝ ㄐㄧㄠ",
+      "speakRepeat": "跌",
+      "distractors": [
+        "球",
+        "灣",
+        "壯"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "陡",
+      "zy": "ㄉㄡˇ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "陡",
+      "wordZy": "ㄉㄡˇ",
+      "speakRepeat": "陡",
+      "distractors": [
+        "鋒",
+        "決",
+        "液"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "民",
+      "zy": "ㄇㄧㄣˊ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "村民",
+      "wordZy": "ㄘㄨㄣ ㄇㄧㄣˊ",
+      "speakRepeat": "民",
+      "distractors": [
+        "附",
+        "守",
+        "持"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "措",
+      "zy": "ㄘㄨㄛˋ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "驚慌失措",
+      "wordZy": "ㄐㄧㄥ ㄏㄨㄤ ㄕ ㄘㄨㄛˋ",
+      "speakRepeat": "措",
+      "distractors": [
+        "求",
+        "惱",
+        "速"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "編",
+      "zy": "ㄅㄧㄢ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "編",
+      "wordZy": "ㄅㄧㄢ",
+      "speakRepeat": "編",
+      "distractors": [
+        "披",
+        "悟",
+        "杜"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "謠",
+      "zy": "ㄧㄠˊ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "歌謠",
+      "wordZy": "ㄍㄜ ㄧㄠˊ",
+      "speakRepeat": "謠",
+      "distractors": [
+        "味",
+        "損",
+        "杜"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "提",
+      "zy": "ㄊㄧˊ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "提醒",
+      "wordZy": "ㄊㄧˊ ㄒㄧㄥˇ",
+      "speakRepeat": "提",
+      "distractors": [
+        "暴",
+        "苗",
+        "傘"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "伯",
+      "zy": "ㄅㄛˊ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "老伯",
+      "wordZy": "ㄌㄠˇ ㄅㄛˊ",
+      "speakRepeat": "伯",
+      "distractors": [
+        "市",
+        "怕",
+        "禮"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "萬",
+      "zy": "ㄨㄢˋ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "千萬",
+      "wordZy": "ㄑㄧㄢ ㄨㄢˋ",
+      "speakRepeat": "萬",
+      "distractors": [
+        "糾",
+        "潤",
+        "逃"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "糟",
+      "zy": "ㄗㄠ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "糟糕",
+      "wordZy": "ㄗㄠ ㄍㄠ",
+      "speakRepeat": "糟",
+      "distractors": [
+        "板",
+        "塑",
+        "賽"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "糕",
+      "zy": "ㄍㄠ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "糟糕",
+      "wordZy": "ㄗㄠ ㄍㄠ",
+      "speakRepeat": "糕",
+      "distractors": [
+        "危",
+        "舟",
+        "揉"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "唉",
+      "zy": "ㄞˋ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "唉聲嘆氣",
+      "wordZy": "ㄞˋ ㄕㄥ ㄊㄢˋ ㄑㄧˋ",
+      "speakRepeat": "唉",
+      "distractors": [
+        "陸",
+        "架",
+        "描"
+      ],
+      "zhuyinNeedsReview": false
+    },
+    {
+      "char": "毫",
+      "zy": "ㄏㄠˊ",
+      "lessonId": "G3-3下-L12",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "semester": "3下",
+      "word": "毫無",
+      "wordZy": "ㄏㄠˊ ㄨˊ",
+      "speakRepeat": "毫",
+      "distractors": [
+        "踢",
+        "忌",
+        "律"
+      ],
+      "zhuyinNeedsReview": false
+    }
+  ],
+  "stages": [
+    {
+      "stageId": "w5-l01-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "字的小旅行",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "字",
+        "舟",
+        "灑",
+        "載",
+        "航"
+      ],
+      "characterIds": [
+        "字",
+        "舟",
+        "灑",
+        "載",
+        "航"
+      ]
+    },
+    {
+      "stageId": "w5-l01-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "字的小旅行",
+      "lesson": 1,
+      "lessonTitle": "字的小旅行",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "忌",
+        "妒",
+        "失",
+        "讓"
+      ],
+      "characterIds": [
+        "忌",
+        "妒",
+        "失",
+        "讓"
+      ]
+    },
+    {
+      "stageId": "w5-l02-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "妙故事點點名",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "窗",
+        "戶",
+        "名",
+        "板",
+        "答",
+        "案",
+        "專"
+      ],
+      "characterIds": [
+        "窗",
+        "戶",
+        "名",
+        "板",
+        "答",
+        "案",
+        "專"
+      ]
+    },
+    {
+      "stageId": "w5-l02-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "妙故事點點名",
+      "lesson": 2,
+      "lessonTitle": "妙故事點點名",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "穫",
+        "賽",
+        "已",
+        "傘",
+        "似",
+        "追",
+        "喊"
+      ],
+      "characterIds": [
+        "穫",
+        "賽",
+        "已",
+        "傘",
+        "似",
+        "追",
+        "喊"
+      ]
+    },
+    {
+      "stageId": "w5-l03-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "繞口令村",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "由",
+        "暴",
+        "迷",
+        "岸",
+        "撞",
+        "扶",
+        "店"
+      ],
+      "characterIds": [
+        "由",
+        "暴",
+        "迷",
+        "岸",
+        "撞",
+        "扶",
+        "店"
+      ]
+    },
+    {
+      "stageId": "w5-l03-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "繞口令村",
+      "lesson": 3,
+      "lessonTitle": "繞口令村",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "闆",
+        "機",
+        "料",
+        "實",
+        "繞",
+        "留",
+        "觀"
+      ],
+      "characterIds": [
+        "闆",
+        "機",
+        "料",
+        "實",
+        "繞",
+        "留",
+        "觀"
+      ]
+    },
+    {
+      "stageId": "w5-l04-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "小丑魚和海葵",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "擺",
+        "露",
+        "懷",
+        "準",
+        "射",
+        "刺",
+        "痛"
+      ],
+      "characterIds": [
+        "擺",
+        "露",
+        "懷",
+        "準",
+        "射",
+        "刺",
+        "痛"
+      ]
+    },
+    {
+      "stageId": "w5-l04-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "小丑魚和海葵",
+      "lesson": 4,
+      "lessonTitle": "小丑魚和海葵",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "使",
+        "毒",
+        "欺",
+        "負",
+        "感",
+        "遇",
+        "危"
+      ],
+      "characterIds": [
+        "使",
+        "毒",
+        "欺",
+        "負",
+        "感",
+        "遇",
+        "危"
+      ]
+    },
+    {
+      "stageId": "w5-l05-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "飛舞的絲帶",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "球",
+        "練",
+        "習",
+        "努",
+        "總",
+        "段",
+        "利"
+      ],
+      "characterIds": [
+        "球",
+        "練",
+        "習",
+        "努",
+        "總",
+        "段",
+        "利"
+      ]
+    },
+    {
+      "stageId": "w5-l05-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "飛舞的絲帶",
+      "lesson": 5,
+      "lessonTitle": "飛舞的絲帶",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "壓",
+        "秒",
+        "整",
+        "該",
+        "必",
+        "通",
+        "場"
+      ],
+      "characterIds": [
+        "壓",
+        "秒",
+        "整",
+        "該",
+        "必",
+        "通",
+        "場"
+      ]
+    },
+    {
+      "stageId": "w5-l06-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "小女生",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "非",
+        "關",
+        "澡",
+        "怕",
+        "奮",
+        "應",
+        "平"
+      ],
+      "characterIds": [
+        "非",
+        "關",
+        "澡",
+        "怕",
+        "奮",
+        "應",
+        "平"
+      ]
+    },
+    {
+      "stageId": "w5-l06-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "小女生",
+      "lesson": 6,
+      "lessonTitle": "小女生",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "毛",
+        "肚",
+        "蓋",
+        "柔",
+        "揉",
+        "副",
+        "膠"
+      ],
+      "characterIds": [
+        "毛",
+        "肚",
+        "蓋",
+        "柔",
+        "揉",
+        "副",
+        "膠"
+      ]
+    },
+    {
+      "stageId": "w5-midboss",
+      "kind": "midboss",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "古城石像兵",
+      "lesson": 6,
+      "lessonTitle": "古城石像兵",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 6,
+      "reviewPool": [
+        "字",
+        "舟",
+        "灑",
+        "載",
+        "航",
+        "忌",
+        "妒",
+        "失",
+        "讓",
+        "窗",
+        "戶",
+        "名",
+        "板",
+        "答",
+        "案",
+        "專",
+        "穫",
+        "賽",
+        "已",
+        "傘",
+        "似",
+        "追",
+        "喊",
+        "由",
+        "暴",
+        "迷",
+        "岸",
+        "撞",
+        "扶",
+        "店",
+        "闆",
+        "機",
+        "料",
+        "實",
+        "繞",
+        "留",
+        "觀",
+        "擺",
+        "露",
+        "懷",
+        "準",
+        "射",
+        "刺",
+        "痛",
+        "使",
+        "毒",
+        "欺",
+        "負",
+        "感",
+        "遇",
+        "危",
+        "球",
+        "練",
+        "習",
+        "努",
+        "總",
+        "段",
+        "利",
+        "壓",
+        "秒",
+        "整",
+        "該",
+        "必",
+        "通",
+        "場",
+        "非",
+        "關",
+        "澡",
+        "怕",
+        "奮",
+        "應",
+        "平",
+        "毛",
+        "肚",
+        "蓋",
+        "柔",
+        "揉",
+        "副",
+        "膠"
+      ],
+      "boss": true
+    },
+    {
+      "stageId": "w5-l07-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "淡水小鎮",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "統",
+        "商",
+        "古",
+        "阿",
+        "婆",
+        "鐵",
+        "硬"
+      ],
+      "characterIds": [
+        "統",
+        "商",
+        "古",
+        "阿",
+        "婆",
+        "鐵",
+        "硬"
+      ]
+    },
+    {
+      "stageId": "w5-l07-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "淡水小鎮",
+      "lesson": 7,
+      "lessonTitle": "淡水小鎮",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "愈",
+        "蒼",
+        "坡",
+        "憶",
+        "夕",
+        "盪",
+        "網"
+      ],
+      "characterIds": [
+        "愈",
+        "蒼",
+        "坡",
+        "憶",
+        "夕",
+        "盪",
+        "網"
+      ]
+    },
+    {
+      "stageId": "w5-l08-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "安平古堡參觀記",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "育",
+        "博",
+        "史",
+        "型",
+        "功",
+        "敗",
+        "守"
+      ],
+      "characterIds": [
+        "育",
+        "博",
+        "史",
+        "型",
+        "功",
+        "敗",
+        "守"
+      ]
+    },
+    {
+      "stageId": "w5-l08-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "安平古堡參觀記",
+      "lesson": 8,
+      "lessonTitle": "安平古堡參觀記",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "護",
+        "勇",
+        "兵",
+        "附",
+        "瞭",
+        "頂",
+        "標"
+      ],
+      "characterIds": [
+        "護",
+        "勇",
+        "兵",
+        "附",
+        "瞭",
+        "頂",
+        "標"
+      ]
+    },
+    {
+      "stageId": "w5-l09-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "馬太鞍的巴拉告",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "蓮",
+        "溼",
+        "族",
+        "別",
+        "式",
+        "造",
+        "語"
+      ],
+      "characterIds": [
+        "蓮",
+        "溼",
+        "族",
+        "別",
+        "式",
+        "造",
+        "語"
+      ]
+    },
+    {
+      "stageId": "w5-l09-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "馬太鞍的巴拉告",
+      "lesson": 9,
+      "lessonTitle": "馬太鞍的巴拉告",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "層",
+        "植",
+        "或",
+        "釣",
+        "智",
+        "慧",
+        "態"
+      ],
+      "characterIds": [
+        "層",
+        "植",
+        "或",
+        "釣",
+        "智",
+        "慧",
+        "態"
+      ]
+    },
+    {
+      "stageId": "w5-l10-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "狐狸的故事",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "狐",
+        "里",
+        "兄",
+        "密",
+        "呀",
+        "踢",
+        "泥"
+      ],
+      "characterIds": [
+        "狐",
+        "里",
+        "兄",
+        "密",
+        "呀",
+        "踢",
+        "泥"
+      ]
+    },
+    {
+      "stageId": "w5-l10-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "狐狸的故事",
+      "lesson": 10,
+      "lessonTitle": "狐狸的故事",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "棄",
+        "酸",
+        "鴉",
+        "肉",
+        "塊",
+        "計",
+        "壯"
+      ],
+      "characterIds": [
+        "棄",
+        "酸",
+        "鴉",
+        "肉",
+        "塊",
+        "計",
+        "壯"
+      ]
+    },
+    {
+      "stageId": "w5-l11-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "巨人的花園",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "曲",
+        "悅",
+        "拜",
+        "訪",
+        "免",
+        "離",
+        "漫"
+      ],
+      "characterIds": [
+        "曲",
+        "悅",
+        "拜",
+        "訪",
+        "免",
+        "離",
+        "漫"
+      ]
+    },
+    {
+      "stageId": "w5-l11-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "巨人的花園",
+      "lesson": 11,
+      "lessonTitle": "巨人的花園",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "盼",
+        "枯",
+        "鑽",
+        "悟",
+        "拆",
+        "盛",
+        "隨"
+      ],
+      "characterIds": [
+        "盼",
+        "枯",
+        "鑽",
+        "悟",
+        "拆",
+        "盛",
+        "隨"
+      ]
+    },
+    {
+      "stageId": "w5-l12-a",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "模仿貓",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "農",
+        "羨",
+        "慕",
+        "仿",
+        "冠",
+        "優",
+        "雅"
+      ],
+      "characterIds": [
+        "農",
+        "羨",
+        "慕",
+        "仿",
+        "冠",
+        "優",
+        "雅"
+      ]
+    },
+    {
+      "stageId": "w5-l12-b",
+      "kind": "combat",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "模仿貓",
+      "lesson": 12,
+      "lessonTitle": "模仿貓",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "救",
+        "淚",
+        "松",
+        "咬",
+        "羽",
+        "易",
+        "揮"
+      ],
+      "characterIds": [
+        "救",
+        "淚",
+        "松",
+        "咬",
+        "羽",
+        "易",
+        "揮"
+      ]
+    },
+    {
+      "stageId": "w5-boss",
+      "kind": "worldboss",
+      "semester": "3上",
+      "world": 5,
+      "worldName": "古城水道・安平港",
+      "name": "伽瑪當",
+      "lesson": 1,
+      "lessonTitle": "伽瑪當",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 6,
+      "reviewPool": [
+        "字",
+        "舟",
+        "灑",
+        "載",
+        "航",
+        "忌",
+        "妒",
+        "失",
+        "讓",
+        "窗",
+        "戶",
+        "名",
+        "板",
+        "答",
+        "案",
+        "專",
+        "穫",
+        "賽",
+        "已",
+        "傘",
+        "似",
+        "追",
+        "喊",
+        "由",
+        "暴",
+        "迷",
+        "岸",
+        "撞",
+        "扶",
+        "店",
+        "闆",
+        "機",
+        "料",
+        "實",
+        "繞",
+        "留",
+        "觀",
+        "擺",
+        "露",
+        "懷",
+        "準",
+        "射",
+        "刺",
+        "痛",
+        "使",
+        "毒",
+        "欺",
+        "負",
+        "感",
+        "遇",
+        "危",
+        "球",
+        "練",
+        "習",
+        "努",
+        "總",
+        "段",
+        "利",
+        "壓",
+        "秒",
+        "整",
+        "該",
+        "必",
+        "通",
+        "場",
+        "非",
+        "關",
+        "澡",
+        "怕",
+        "奮",
+        "應",
+        "平",
+        "毛",
+        "肚",
+        "蓋",
+        "柔",
+        "揉",
+        "副",
+        "膠",
+        "統",
+        "商",
+        "古",
+        "阿",
+        "婆",
+        "鐵",
+        "硬",
+        "愈",
+        "蒼",
+        "坡",
+        "憶",
+        "夕",
+        "盪",
+        "網",
+        "育",
+        "博",
+        "史",
+        "型",
+        "功",
+        "敗",
+        "守",
+        "護",
+        "勇",
+        "兵",
+        "附",
+        "瞭",
+        "頂",
+        "標",
+        "蓮",
+        "溼",
+        "族",
+        "別",
+        "式",
+        "造",
+        "語",
+        "層",
+        "植",
+        "或",
+        "釣",
+        "智",
+        "慧",
+        "態",
+        "狐",
+        "里",
+        "兄",
+        "密",
+        "呀",
+        "踢",
+        "泥",
+        "棄",
+        "酸",
+        "鴉",
+        "肉",
+        "塊",
+        "計",
+        "壯",
+        "曲",
+        "悅",
+        "拜",
+        "訪",
+        "免",
+        "離",
+        "漫",
+        "盼",
+        "枯",
+        "鑽",
+        "悟",
+        "拆",
+        "盛",
+        "隨",
+        "農",
+        "羨",
+        "慕",
+        "仿",
+        "冠",
+        "優",
+        "雅",
+        "救",
+        "淚",
+        "松",
+        "咬",
+        "羽",
+        "易",
+        "揮"
+      ],
+      "boss": true
+    },
+    {
+      "stageId": "w6-l01-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "許願",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "願",
+        "晨",
+        "苗",
+        "徐",
+        "嫩",
+        "築",
+        "巢"
+      ],
+      "characterIds": [
+        "願",
+        "晨",
+        "苗",
+        "徐",
+        "嫩",
+        "築",
+        "巢"
+      ]
+    },
+    {
+      "stageId": "w6-l01-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "許願",
+      "lesson": 1,
+      "lessonTitle": "許願",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "虔",
+        "誠",
+        "爛",
+        "杜",
+        "鮮",
+        "耀",
+        "翔"
+      ],
+      "characterIds": [
+        "虔",
+        "誠",
+        "爛",
+        "杜",
+        "鮮",
+        "耀",
+        "翔"
+      ]
+    },
+    {
+      "stageId": "w6-l02-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "下雨的時候",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "披",
+        "紗",
+        "順",
+        "垂",
+        "股",
+        "涼",
+        "覺"
+      ],
+      "characterIds": [
+        "披",
+        "紗",
+        "順",
+        "垂",
+        "股",
+        "涼",
+        "覺"
+      ]
+    },
+    {
+      "stageId": "w6-l02-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "下雨的時候",
+      "lesson": 2,
+      "lessonTitle": "下雨的時候",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "舒",
+        "味",
+        "軟",
+        "踩",
+        "陷",
+        "連",
+        "摺"
+      ],
+      "characterIds": [
+        "舒",
+        "味",
+        "軟",
+        "踩",
+        "陷",
+        "連",
+        "摺"
+      ]
+    },
+    {
+      "stageId": "w6-l03-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "遇見美如奶奶",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "髮",
+        "鏡",
+        "架",
+        "拾",
+        "區",
+        "吵",
+        "麻"
+      ],
+      "characterIds": [
+        "髮",
+        "鏡",
+        "架",
+        "拾",
+        "區",
+        "吵",
+        "麻"
+      ]
+    },
+    {
+      "stageId": "w6-l03-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "遇見美如奶奶",
+      "lesson": 3,
+      "lessonTitle": "遇見美如奶奶",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "腦",
+        "電",
+        "展",
+        "術",
+        "助",
+        "製",
+        "椅"
+      ],
+      "characterIds": [
+        "腦",
+        "電",
+        "展",
+        "術",
+        "助",
+        "製",
+        "椅"
+      ]
+    },
+    {
+      "stageId": "w6-l04-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "工匠之祖",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "匠",
+        "祖",
+        "宮",
+        "惱",
+        "便",
+        "解",
+        "斧"
+      ],
+      "characterIds": [
+        "匠",
+        "祖",
+        "宮",
+        "惱",
+        "便",
+        "解",
+        "斧"
+      ]
+    },
+    {
+      "stageId": "w6-l04-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "工匠之祖",
+      "lesson": 4,
+      "lessonTitle": "工匠之祖",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "割",
+        "鋒",
+        "速",
+        "善",
+        "察",
+        "考",
+        "尺"
+      ],
+      "characterIds": [
+        "割",
+        "鋒",
+        "速",
+        "善",
+        "察",
+        "考",
+        "尺"
+      ]
+    },
+    {
+      "stageId": "w6-l05-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "學田鼠開路",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "市",
+        "倫",
+        "決",
+        "糾",
+        "紛",
+        "律",
+        "改"
+      ],
+      "characterIds": [
+        "市",
+        "倫",
+        "決",
+        "糾",
+        "紛",
+        "律",
+        "改"
+      ]
+    },
+    {
+      "stageId": "w6-l05-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "學田鼠開路",
+      "lesson": 5,
+      "lessonTitle": "學田鼠開路",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "挖",
+        "設",
+        "議",
+        "員",
+        "付",
+        "費",
+        "建"
+      ],
+      "characterIds": [
+        "挖",
+        "設",
+        "議",
+        "員",
+        "付",
+        "費",
+        "建"
+      ]
+    },
+    {
+      "stageId": "w6-l06-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "神奇密碼",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "慶",
+        "描",
+        "目",
+        "程",
+        "結",
+        "資",
+        "影"
+      ],
+      "characterIds": [
+        "慶",
+        "描",
+        "目",
+        "程",
+        "結",
+        "資",
+        "影"
+      ]
+    },
+    {
+      "stageId": "w6-l06-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "神奇密碼",
+      "lesson": 6,
+      "lessonTitle": "神奇密碼",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "周",
+        "例",
+        "產",
+        "券",
+        "包",
+        "類",
+        "技"
+      ],
+      "characterIds": [
+        "周",
+        "例",
+        "產",
+        "券",
+        "包",
+        "類",
+        "技"
+      ]
+    },
+    {
+      "stageId": "w6-midboss",
+      "kind": "midboss",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "風暴海妖",
+      "lesson": 6,
+      "lessonTitle": "風暴海妖",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 6,
+      "reviewPool": [
+        "願",
+        "晨",
+        "苗",
+        "徐",
+        "嫩",
+        "築",
+        "巢",
+        "虔",
+        "誠",
+        "爛",
+        "杜",
+        "鮮",
+        "耀",
+        "翔",
+        "披",
+        "紗",
+        "順",
+        "垂",
+        "股",
+        "涼",
+        "覺",
+        "舒",
+        "味",
+        "軟",
+        "踩",
+        "陷",
+        "連",
+        "摺",
+        "髮",
+        "鏡",
+        "架",
+        "拾",
+        "區",
+        "吵",
+        "麻",
+        "腦",
+        "電",
+        "展",
+        "術",
+        "助",
+        "製",
+        "椅",
+        "匠",
+        "祖",
+        "宮",
+        "惱",
+        "便",
+        "解",
+        "斧",
+        "割",
+        "鋒",
+        "速",
+        "善",
+        "察",
+        "考",
+        "尺",
+        "市",
+        "倫",
+        "決",
+        "糾",
+        "紛",
+        "律",
+        "改",
+        "挖",
+        "設",
+        "議",
+        "員",
+        "付",
+        "費",
+        "建",
+        "慶",
+        "描",
+        "目",
+        "程",
+        "結",
+        "資",
+        "影",
+        "周",
+        "例",
+        "產",
+        "券",
+        "包",
+        "類",
+        "技"
+      ],
+      "boss": true
+    },
+    {
+      "stageId": "w6-l07-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "油桐花．五月雪",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "桐",
+        "初",
+        "夏",
+        "腰",
+        "取",
+        "抬",
+        "梢"
+      ],
+      "characterIds": [
+        "桐",
+        "初",
+        "夏",
+        "腰",
+        "取",
+        "抬",
+        "梢"
+      ]
+    },
+    {
+      "stageId": "w6-l07-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "油桐花．五月雪",
+      "lesson": 7,
+      "lessonTitle": "油桐花．五月雪",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "禮",
+        "肩",
+        "掌",
+        "瓣",
+        "鋪",
+        "童",
+        "染"
+      ],
+      "characterIds": [
+        "禮",
+        "肩",
+        "掌",
+        "瓣",
+        "鋪",
+        "童",
+        "染"
+      ]
+    },
+    {
+      "stageId": "w6-l08-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "大自然的美術館",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "野",
+        "柳",
+        "質",
+        "岬",
+        "趴",
+        "仙",
+        "列"
+      ],
+      "characterIds": [
+        "野",
+        "柳",
+        "質",
+        "岬",
+        "趴",
+        "仙",
+        "列"
+      ]
+    },
+    {
+      "stageId": "w6-l08-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "大自然的美術館",
+      "lesson": 8,
+      "lessonTitle": "大自然的美術館",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "潤",
+        "岩",
+        "菇",
+        "豆",
+        "雕",
+        "塑",
+        "鬼"
+      ],
+      "characterIds": [
+        "潤",
+        "岩",
+        "菇",
+        "豆",
+        "雕",
+        "塑",
+        "鬼"
+      ]
+    },
+    {
+      "stageId": "w6-l09-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "臺灣的山椒魚",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "灣",
+        "冰",
+        "爬",
+        "陸",
+        "肺",
+        "膚",
+        "黏"
+      ],
+      "characterIds": [
+        "灣",
+        "冰",
+        "爬",
+        "陸",
+        "肺",
+        "膚",
+        "黏"
+      ]
+    },
+    {
+      "stageId": "w6-l09-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "臺灣的山椒魚",
+      "lesson": 9,
+      "lessonTitle": "臺灣的山椒魚",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "液",
+        "保",
+        "持",
+        "敵",
+        "縫",
+        "伐",
+        "球"
+      ],
+      "characterIds": [
+        "液",
+        "保",
+        "持",
+        "敵",
+        "縫",
+        "伐",
+        "球"
+      ]
+    },
+    {
+      "stageId": "w6-l10-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "漁夫和金魚",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "漁",
+        "夫",
+        "婦",
+        "拖",
+        "求",
+        "恩",
+        "報"
+      ],
+      "characterIds": [
+        "漁",
+        "夫",
+        "婦",
+        "拖",
+        "求",
+        "恩",
+        "報"
+      ]
+    },
+    {
+      "stageId": "w6-l10-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "漁夫和金魚",
+      "lesson": 10,
+      "lessonTitle": "漁夫和金魚",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "盆",
+        "值",
+        "寬",
+        "暴",
+        "聊",
+        "隆",
+        "破"
+      ],
+      "characterIds": [
+        "盆",
+        "值",
+        "寬",
+        "暴",
+        "聊",
+        "隆",
+        "破"
+      ]
+    },
+    {
+      "stageId": "w6-l11-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "聰明的鼠鹿",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "鹿",
+        "幕",
+        "虎",
+        "布",
+        "夠",
+        "損",
+        "威"
+      ],
+      "characterIds": [
+        "鹿",
+        "幕",
+        "虎",
+        "布",
+        "夠",
+        "損",
+        "威"
+      ]
+    },
+    {
+      "stageId": "w6-l11-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "聰明的鼠鹿",
+      "lesson": 11,
+      "lessonTitle": "聰明的鼠鹿",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "餐",
+        "填",
+        "理",
+        "胃",
+        "撲",
+        "槍",
+        "逃"
+      ],
+      "characterIds": [
+        "餐",
+        "填",
+        "理",
+        "胃",
+        "撲",
+        "槍",
+        "逃"
+      ]
+    },
+    {
+      "stageId": "w6-l12-a",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "還要跌幾次",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "A",
+      "newChars": [
+        "跌",
+        "陡",
+        "民",
+        "措",
+        "編",
+        "謠",
+        "提"
+      ],
+      "characterIds": [
+        "跌",
+        "陡",
+        "民",
+        "措",
+        "編",
+        "謠",
+        "提"
+      ]
+    },
+    {
+      "stageId": "w6-l12-b",
+      "kind": "combat",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "還要跌幾次",
+      "lesson": 12,
+      "lessonTitle": "還要跌幾次",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 5,
+      "stage": "B",
+      "newChars": [
+        "伯",
+        "萬",
+        "糟",
+        "糕",
+        "唉",
+        "救",
+        "毫"
+      ],
+      "characterIds": [
+        "伯",
+        "萬",
+        "糟",
+        "糕",
+        "唉",
+        "救",
+        "毫"
+      ]
+    },
+    {
+      "stageId": "w6-boss",
+      "kind": "worldboss",
+      "semester": "3下",
+      "world": 6,
+      "worldName": "山海雲頂・天空神殿",
+      "name": "混沌巨龍",
+      "lesson": 1,
+      "lessonTitle": "混沌巨龍",
+      "questionTypes": [
+        "listen",
+        "match"
+      ],
+      "questionsPerStage": 6,
+      "reviewPool": [
+        "願",
+        "晨",
+        "苗",
+        "徐",
+        "嫩",
+        "築",
+        "巢",
+        "虔",
+        "誠",
+        "爛",
+        "杜",
+        "鮮",
+        "耀",
+        "翔",
+        "披",
+        "紗",
+        "順",
+        "垂",
+        "股",
+        "涼",
+        "覺",
+        "舒",
+        "味",
+        "軟",
+        "踩",
+        "陷",
+        "連",
+        "摺",
+        "髮",
+        "鏡",
+        "架",
+        "拾",
+        "區",
+        "吵",
+        "麻",
+        "腦",
+        "電",
+        "展",
+        "術",
+        "助",
+        "製",
+        "椅",
+        "匠",
+        "祖",
+        "宮",
+        "惱",
+        "便",
+        "解",
+        "斧",
+        "割",
+        "鋒",
+        "速",
+        "善",
+        "察",
+        "考",
+        "尺",
+        "市",
+        "倫",
+        "決",
+        "糾",
+        "紛",
+        "律",
+        "改",
+        "挖",
+        "設",
+        "議",
+        "員",
+        "付",
+        "費",
+        "建",
+        "慶",
+        "描",
+        "目",
+        "程",
+        "結",
+        "資",
+        "影",
+        "周",
+        "例",
+        "產",
+        "券",
+        "包",
+        "類",
+        "技",
+        "桐",
+        "初",
+        "夏",
+        "腰",
+        "取",
+        "抬",
+        "梢",
+        "禮",
+        "肩",
+        "掌",
+        "瓣",
+        "鋪",
+        "童",
+        "染",
+        "野",
+        "柳",
+        "質",
+        "岬",
+        "趴",
+        "仙",
+        "列",
+        "潤",
+        "岩",
+        "菇",
+        "豆",
+        "雕",
+        "塑",
+        "鬼",
+        "灣",
+        "冰",
+        "爬",
+        "陸",
+        "肺",
+        "膚",
+        "黏",
+        "液",
+        "保",
+        "持",
+        "敵",
+        "縫",
+        "伐",
+        "球",
+        "漁",
+        "夫",
+        "婦",
+        "拖",
+        "求",
+        "恩",
+        "報",
+        "盆",
+        "值",
+        "寬",
+        "暴",
+        "聊",
+        "隆",
+        "破",
+        "鹿",
+        "幕",
+        "虎",
+        "布",
+        "夠",
+        "損",
+        "威",
+        "餐",
+        "填",
+        "理",
+        "胃",
+        "撲",
+        "槍",
+        "逃",
+        "跌",
+        "陡",
+        "民",
+        "措",
+        "編",
+        "謠",
+        "提",
+        "伯",
+        "萬",
+        "糟",
+        "糕",
+        "唉",
+        "救",
+        "毫"
+      ],
+      "boss": true
+    }
+  ]
+}
